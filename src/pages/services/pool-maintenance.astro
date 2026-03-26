@@ -1,0 +1,123 @@
+---
+import Layout from "../../layouts/Layout.astro";
+---
+
+<Layout>
+  <main class="w-full flex flex-col items-center">
+    
+    <!-- Mini-Hero Section -->
+    <section class="relative w-full h-[40dvh] flex items-center justify-center mt-[8dvh] overflow-hidden">
+      <!-- Background Image & Dark Overlay -->
+      <div class="absolute inset-0 z-0">
+        <img 
+          src="/pool.webp" 
+          alt="Pool Maintenance Background" 
+          class="w-full h-full object-cover object-center scale-105"
+        />
+        <div class="absolute inset-0 bg-gradient-to-t from-dark via-dark/80 to-dark/60"></div>
+      </div>
+      
+      <!-- Content -->
+      <div class="relative z-10 text-center px-6">
+        <h1 class="text-4xl md:text-5xl font-bold text-white mb-4 shadow-sm animate-fade-in-up">Weekly Pool Maintenance</h1>
+        <p class="text-lg text-gray-200 font-light max-w-2xl animate-fade-in-up" style="animation-delay: 0.2s; animation-fill-mode: forwards; opacity: 0;">
+          Consistent, professional care to keep your pool crystal clear and safe all year round.
+        </p>
+      </div>
+    </section>
+
+    <!-- Details Section -->
+    <section class="max-w-6xl w-full px-6 md:px-12 py-20 flex flex-col gap-12">
+      <div class="text-center">
+        <h2 class="text-3xl font-bold text-dark">What we do <span class="text-primary">every week</span></h2>
+        <p class="text-gray-500 font-light mt-4 max-w-xl mx-auto">Our thorough weekly process guarantees your pool stays in pristine condition, protecting your family and your equipment.</p>
+      </div>
+
+      <!-- Process Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        
+        <!-- Step 1 -->
+        <div class="bg-white rounded-3xl p-8 border border-gray-100 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+          <div class="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center text-primary mb-6">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-8 h-8">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z" />
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-dark mb-3">Water Testing</h3>
+          <p class="text-gray-600 font-light">We test the water chemistry to perfectly balance chlorine, pH, alkalinity, and calcium levels.</p>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="bg-white rounded-3xl p-8 border border-gray-100 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+          <div class="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center text-primary mb-6">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-8 h-8">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6A2.25 2.25 0 0 1 6 3.75h2.25A2.25 2.25 0 0 1 10.5 6v2.25a2.25 2.25 0 0 1-2.25 2.25H6a2.25 2.25 0 0 1-2.25-2.25V6ZM3.75 15.75A2.25 2.25 0 0 1 6 13.5h2.25a2.25 2.25 0 0 1 2.25 2.25V18a2.25 2.25 0 0 1-2.25 2.25H6A2.25 2.25 0 0 1 3.75 18v-2.25ZM13.5 6a2.25 2.25 0 0 1 2.25-2.25H18A2.25 2.25 0 0 1 20.25 6v2.25A2.25 2.25 0 0 1 18 10.5h-2.25a2.25 2.25 0 0 1-2.25-2.25V6ZM13.5 15.75a2.25 2.25 0 0 1 2.25-2.25H18a2.25 2.25 0 0 1 2.25 2.25V18A2.25 2.25 0 0 1 18 20.25h-2.25A2.25 2.25 0 0 1 13.5 18v-2.25Z" />
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-dark mb-3">Skimming & Baskets</h3>
+          <p class="text-gray-600 font-light">We remove all floating leaves and debris from the surface, and empty the skimmer and pump baskets.</p>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="bg-white rounded-3xl p-8 border border-gray-100 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+          <div class="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center text-primary mb-6">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-8 h-8">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M11.42 15.17L17.25 21A2.652 2.652 0 0021 17.25l-5.83-5.83M11.42 15.17l-3.535 3.535a.5.5 0 01-.707 0l-3.536-3.535a.5.5 0 010-.707l3.536-3.535a.5.5 0 01.707 0l3.535 3.535m0 0l5.83-5.83a2.652 2.652 0 00-3.75-3.75L7.885 9.885" />
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-dark mb-3">Brushing</h3>
+          <p class="text-gray-600 font-light">We scrub the walls, steps, and benches to prevent algae buildup and maintain the aesthetic finish.</p>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="bg-white rounded-3xl p-8 border border-gray-100 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+          <div class="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center text-primary mb-6">
+             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-8 h-8">
+               <path stroke-linecap="round" stroke-linejoin="round" d="M3 3v1.5a2.25 2.25 0 002.25 2.25h13.5A2.25 2.25 0 0021 4.5V3m-18 0h18M3 3v18h18V3m-9 9v4.5m-3-1.5h6" />
+             </svg>
+          </div>
+          <h3 class="text-xl font-bold text-dark mb-3">Vacuuming</h3>
+          <p class="text-gray-600 font-light">We carefully vacuum the pool floor to remove dirt, sand, and sunken debris that the skimmer misses.</p>
+        </div>
+
+        <!-- Step 5 -->
+        <div class="bg-white rounded-3xl p-8 border border-gray-100 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+          <div class="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center text-primary mb-6">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-8 h-8">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12a7.5 7.5 0 0 1 15 0m-15 0a7.5 7.5 0 1 1 15 0m-15 0H3m16.5 0H21m-1.5 0a7.5 7.5 0 1 0-15 0m15 0a7.5 7.5 0 1 1-15 0m15 0H3" />
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-dark mb-3">Equipment Check</h3>
+          <p class="text-gray-600 font-light">We inspect the pump, filter, and plumbing lines to ensure everything is functioning efficiently.</p>
+        </div>
+        
+        <!-- CTA -->
+        <div class="flex items-center justify-center bg-transparent border-2 border-dashed border-gray-300 rounded-3xl p-8 hover:bg-gray-50 transition-colors duration-300">
+          <a href="/#contact-us" class="flex flex-col items-center text-primary hover:text-dark transition-colors duration-300">
+            <span class="text-2xl font-bold mb-2">Schedule Now</span>
+            <span class="font-light underline">Contact us for pricing</span>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+</Layout>
+
+<style>
+  @keyframes fade-in-up {
+    0% {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  .animate-fade-in-up {
+    animation-name: fade-in-up;
+    animation-duration: 0.8s;
+  }
+</style>

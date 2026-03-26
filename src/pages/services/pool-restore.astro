@@ -1,0 +1,123 @@
+---
+import Layout from "../../layouts/Layout.astro";
+---
+
+<Layout>
+  <main class="w-full flex flex-col items-center">
+    
+    <!-- Mini-Hero Section -->
+    <section class="relative w-full h-[40dvh] flex items-center justify-center mt-[8dvh] overflow-hidden">
+      <!-- Background Image & Dark Overlay -->
+      <div class="absolute inset-0 z-0">
+        <img 
+          src="/pool-restore.webp" 
+          alt="Pool Restoration" 
+          class="w-full h-full object-cover object-center scale-105"
+        />
+        <div class="absolute inset-0 bg-gradient-to-t from-dark via-dark/80 to-dark/60"></div>
+      </div>
+      
+      <!-- Content -->
+      <div class="relative z-10 text-center px-6">
+        <h1 class="text-4xl md:text-5xl font-bold text-white mb-4 shadow-sm animate-fade-in-up">Complete Pool Restoration</h1>
+        <p class="text-lg text-gray-200 font-light max-w-2xl animate-fade-in-up" style="animation-delay: 0.2s; animation-fill-mode: forwards; opacity: 0;">
+          Bring your old or damaged pool back to its original breathtaking beauty.
+        </p>
+      </div>
+    </section>
+
+    <!-- Details Section -->
+    <section class="max-w-6xl w-full px-6 md:px-12 py-20 flex flex-col gap-12">
+      <div class="text-center">
+        <h2 class="text-3xl font-bold text-dark">Our restoration <span class="text-primary">process</span></h2>
+        <p class="text-gray-500 font-light mt-4 max-w-xl mx-auto">From stain removal to complete resurfacing, our team handles severe issues to make your pool feel brand new.</p>
+      </div>
+
+      <!-- Process Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        
+        <!-- Step 1 -->
+        <div class="bg-white rounded-3xl p-8 border border-gray-100 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+          <div class="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center text-primary mb-6">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-8 h-8">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z" />
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-dark mb-3">Assessment & Draining</h3>
+          <p class="text-gray-600 font-light">We first assess structural damage and safely pump out the water down to the street or natural drain lines.</p>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="bg-white rounded-3xl p-8 border border-gray-100 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+          <div class="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center text-primary mb-6">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-8 h-8">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9.75 3.104v5.714a2.25 2.25 0 0 1-.659 1.591L5 14.5M9.75 3.104c-.251.023-.501.05-.75.082m.75-.082a24.301 24.301 0 0 1 4.5 0m0 0v5.714c0 .597.237 1.17.659 1.591L19.8 15.3M14.25 3.104c.251.023.501.05.75.082M19.8 15.3l-1.57.392c-.703.176-1.424.282-2.154.318m-2.81 0A25.953 25.953 0 0 1 12 16.5c-1.33 0-2.618-.112-3.858-.32m-2.81 0l-1.57-.392M19.8 15.3l.05.012c.767.19 1.488.5 2.14.904.3.185.342.603.076.845a9.28 9.28 0 0 1-5.066 3.036V21a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1-.75-.75v-1.127a9.28 9.28 0 0 1-5.066-3.036c-.266-.242-.224-.66.076-.845.652-.404 1.373-.714 2.14-.904l.05-.012" />
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-dark mb-3">Acid Washing</h3>
+          <p class="text-gray-600 font-light">An intense acidic solution is scrubbed onto the walls to strip away tough stains, calcium deposits, and severe algae.</p>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="bg-white rounded-3xl p-8 border border-gray-100 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+          <div class="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center text-primary mb-6">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-8 h-8">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M11.42 15.17L17.25 21A2.652 2.652 0 0021 17.25l-5.83-5.83M11.42 15.17l-3.535 3.535a.5.5 0 01-.707 0l-3.536-3.535a.5.5 0 010-.707l3.536-3.535a.5.5 0 01.707 0l3.535 3.535m0 0l5.83-5.83a2.652 2.652 0 00-3.75-3.75L7.885 9.885" />
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-dark mb-3">Tile & Plaster Repair</h3>
+          <p class="text-gray-600 font-light">We chip away and patch structural defects, re-grout missing tiles, and restore the shell integrity.</p>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="bg-white rounded-3xl p-8 border border-gray-100 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+          <div class="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center text-primary mb-6">
+             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-8 h-8">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 3v1.5a2.25 2.25 0 002.25 2.25h13.5A2.25 2.25 0 0021 4.5V3m-18 0h18M3 3v18h18V3m-9 9v4.5m-3-1.5h6" />
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-dark mb-3">Refilling & Shock</h3>
+          <p class="text-gray-600 font-light">Fresh, clean water is injected back in. We immediately run a high-chlorine hyper-chlorination cycle.</p>
+        </div>
+
+        <!-- Step 5 -->
+        <div class="bg-white rounded-3xl p-8 border border-gray-100 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300">
+          <div class="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center text-primary mb-6">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-8 h-8">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M11.48 3.499a.562.562 0 0 1 1.04 0l2.125 5.111a.563.563 0 0 0 .475.345l5.518.442c.499.04.701.663.321.988l-4.204 3.602a.563.563 0 0 0-.182.557l1.285 5.385a.562.562 0 0 1-.84.61l-4.725-2.885a.562.562 0 0 0-.586 0L6.982 20.54a.562.562 0 0 1-.84-.61l1.285-5.386a.562.562 0 0 0-.182-.557l-4.204-3.602a.562.562 0 0 1 .321-.988l5.518-.442a.563.563 0 0 0 .475-.345L11.48 3.5Z" />
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-dark mb-3">Polishing & Balancing</h3>
+          <p class="text-gray-600 font-light">We carefully adjust water chemistry over a few visits to cure the plaster and polish the water to perfection.</p>
+        </div>
+
+        <!-- CTA -->
+        <div class="flex items-center justify-center bg-transparent border-2 border-dashed border-gray-300 rounded-3xl p-8 hover:bg-gray-50 transition-colors duration-300">
+           <a href="/#contact-us" class="flex flex-col items-center text-primary hover:text-dark transition-colors duration-300">
+            <span class="text-2xl font-bold mb-2">Evaluate your pool</span>
+            <span class="font-light underline">Call us for an estimate</span>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+</Layout>
+
+<style>
+  @keyframes fade-in-up {
+    0% {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  .animate-fade-in-up {
+    animation-name: fade-in-up;
+    animation-duration: 0.8s;
+  }
+</style>
