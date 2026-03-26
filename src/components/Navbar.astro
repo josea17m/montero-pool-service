@@ -1,100 +1,86 @@
 <script>
   const menuBurger = document.getElementById("menuBurger");
-  const menu = document.querySelector(".menu-off");
-  const menuLinks = document.querySelectorAll("a");
+  const menu = document.querySelector(".menu-mobile-container");
+  const menuLinks = document.querySelectorAll(".menu-link-mobile");
+
+  // Keep state matching CSS max-height or opacity
+  let isMenuOpen = false;
 
   menuBurger.addEventListener("click", () => {
-    menu.classList.toggle("menu-on");
+    isMenuOpen = !isMenuOpen;
+    if (isMenuOpen) {
+      menu.classList.remove("pointer-events-none", "opacity-0", "translate-y-[-10px]");
+      menu.classList.add("pointer-events-auto", "opacity-100", "translate-y-0");
+    } else {
+      menu.classList.add("pointer-events-none", "opacity-0", "translate-y-[-10px]");
+      menu.classList.remove("pointer-events-auto", "opacity-100", "translate-y-0");
+    }
   });
 
   menuLinks.forEach((link) => {
     link.addEventListener("click", () => {
-      console.log("click");
-      menu.classList.remove("menu-on");
+      isMenuOpen = false;
+      menu.classList.add("pointer-events-none", "opacity-0", "translate-y-[-10px]");
+      menu.classList.remove("pointer-events-auto", "opacity-100", "translate-y-0");
     });
   });
 </script>
 
-<nav class="shadow-md z-50 px-6 md:px-[5rem] xl:px-[8rem]">
-  <a href="/">
-    <div class="flex items-center gap-2">
-      <img src="/logo.png" alt="Icon Image" /><span
-        class="text-2xl md:text-xl xl:text-2xl">M&T Pool Service</span
-      >
+<nav class="fixed top-0 w-full z-50 h-[8dvh] px-6 md:px-[5rem] xl:px-[8rem] bg-white/85 backdrop-blur-md shadow-sm border-b border-gray-100 flex justify-between items-center transition-all duration-300">
+  <a href="/" class="group">
+    <div class="flex items-center gap-3">
+      <img src="/logo.png" alt="Icon Image" class="h-9 w-auto group-hover:scale-105 transition-transform duration-300" />
+      <span class="text-xl md:text-xl xl:text-2xl font-light text-dark group-hover:text-primary transition-colors duration-300">
+        M&T Pool Service
+      </span>
     </div>
   </a>
 
   <!-- Menu Desktop -->
-  <div class="hidden md:flex">
+  <div class="hidden md:flex items-center gap-2">
     <a
-      class="duration-200 hover:bg-[#1766ce0e] text-lg hover:text-[#1765ce] px-5 py-1"
+      class="rounded-full px-5 py-2 text-[1.1rem] font-light text-dark hover:bg-primary/10 hover:text-primary transition-all duration-300"
       href="/#services">Services</a
     >
     <a
-      class="duration-200 hover:bg-[#1766ce0e] text-lg hover:text-[#1765ce] border-y-0 border-x-[1px] px-5 py-1"
+      class="rounded-full px-5 py-2 text-[1.1rem] font-light text-dark hover:bg-primary/10 hover:text-primary transition-all duration-300"
       href="/#contact-us">Contact</a
     >
     <a
-      class="duration-200 hover:bg-[#1766ce0e] text-lg hover:text-[#1765ce] px-5 py-1"
+      class="rounded-full px-5 py-2 text-[1.1rem] font-light text-dark hover:bg-primary/10 hover:text-primary transition-all duration-300"
       href="/gallery">Gallery</a
     >
   </div>
 
-  <!-- Menu Mobile -->
-  <div id="menuBurger" class="md:hidden">
-    <svg width="35" height="35" fill="#093062" viewBox="0 0 16 16">
+  <!-- Menu Mobile Burger -->
+  <button id="menuBurger" class="md:hidden p-2 rounded-lg hover:bg-gray-100 transition-colors focus:outline-none cursor-pointer">
+    <svg width="28" height="28" fill="currentColor" class="text-dark" viewBox="0 0 16 16">
       <path
         fill-rule="evenodd"
         d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5z"
       ></path>
     </svg>
-  </div>
+  </button>
 </nav>
 
-<div
-  class="menu-off duration-200 md:hidden fixed h-[92dvh] mt-[8dvh] w-full bg-white"
->
-  <div class="flex flex-col items-center justify-center h-full">
-    <a
-      href="/#services"
-      class="w-[50%] py-6 border-b-2 font-light text-5xl text-center"
-      >Services</a
-    >
-    <a
-      href="/#contact-us"
-      class="w-[50%] border-b-2 py-6 font-light text-5xl text-center"
-      >Contact</a
-    >
-    <a href="/gallery" class="w-[50%] py-6 font-light text-5xl text-center"
-      >Gallery</a
-    >
+<!-- Mobile Menu Dropdown -->
+<div class="menu-mobile-container md:hidden fixed top-[8dvh] left-0 w-full bg-white/95 backdrop-blur-lg shadow-xl border-b border-gray-100 transform translate-y-[-10px] opacity-0 pointer-events-none transition-all duration-300 z-40">
+  <div class="flex flex-col items-center justify-center py-8 gap-4">
+    <a href="/#services" class="menu-link-mobile w-[80%] py-4 rounded-xl font-light text-3xl text-center text-dark hover:bg-primary/10 hover:text-primary transition-all duration-300">
+      Services
+    </a>
+    <a href="/#contact-us" class="menu-link-mobile w-[80%] py-4 rounded-xl font-light text-3xl text-center text-dark hover:bg-primary/10 hover:text-primary transition-all duration-300">
+      Contact
+    </a>
+    <a href="/gallery" class="menu-link-mobile w-[80%] py-4 rounded-xl font-light text-3xl text-center text-dark hover:bg-primary/10 hover:text-primary transition-all duration-300">
+      Gallery
+    </a>
   </div>
 </div>
 
 <style>
-  nav {
-    height: 8dvh;
-    width: 100vw;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    position: fixed;
-    background-color: #fff;
-  }
-  img {
-    height: 35px;
-    width: 45px;
-  }
   span,
   a {
     font-family: Fredoka, sans-serif;
-    font-weight: 100;
-  }
-
-  .menu-off {
-    left: 500px;
-  }
-  .menu-on {
-    left: 0px;
   }
 </style>

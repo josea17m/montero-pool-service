@@ -1,88 +1,86 @@
-<section class="flex gap-10 w-full mb-20">
-  <article class="flex flex-col">
-    <p class="text-2xl">
-      M&T Pool Service provides expert pool maintenance and repair services,
-      ensuring a <span>safe</span> and <span>enjoyable</span> experience. Our dedicated
-      team ensures <span>cleanliness</span> and <span>efficiency</span>,
-      allowing you to relax without concerns.
-    </p>
-
-    <div id="services">
-      <div class="border-b-2 py-6 mt-10 mb-10">
-        <h2 class="text-4xl text-[#176cce]">Services</h2>
-      </div>
-      <ul class="flex gap-10 flex-col md:flex-row">
-        <li class="shadow-xl hover:scale-105 flex-1 font-medium">
-          <div>
-            <img loading="lazy" src="pool.webp" alt="" />
-            <p class="text-[#176cce] text-xl xl:text-2xl">Pool Maintenance</p>
-            <p class="text-base xl:text-lg">
-              Chemical balance. Brushing walls. Vacuuming.
-            </p>
-          </div>
-          <a href="#contact-us">Get info</a>
-        </li>
-        <li class="shadow-xl hover:scale-105 flex-1 font-medium">
-          <div>
-            <img loading="lazy" src="filter-beforeafter.webp" alt="" />
-            <p class="text-[#176cce] text-xl xl:text-2xl">Filter Cleaning</p>
-            <p class="text-base xl:text-lg">
-              Filter cleaning, repair and replacement. System check. Plumbing.
-            </p>
-          </div>
-          <a href="#contact-us">Get info</a>
-        </li>
-        <li class="shadow-xl hover:scale-105 flex-1 font-medium">
-          <div>
-            <img loading="lazy" src="pool-restore.webp" alt="" />
-            <p class="text-[#176cce] text-xl xl:text-2xl">Pool Restore</p>
-            <p class="text-base xl:text-lg">
-              Acid wash. Tile cleaning. Plaster repair. Leak detection.
-            </p>
-          </div>
-          <a href="#contact-us">Get info</a>
-        </li>
-      </ul>
+<section class="w-full mb-28 scroll-mt-24" id="services">
+  <div class="flex flex-col gap-16">
+    <!-- Section Header -->
+    <div class="flex flex-col md:flex-row gap-8 lg:gap-16 items-start md:items-center justify-between border-b pb-8 border-gray-200">
+      <h2 class="text-4xl md:text-5xl font-bold text-dark w-full md:w-1/3">
+        Our <span class="text-primary">Services</span>
+      </h2>
+      <p class="text-lg md:text-xl text-gray-600 font-light w-full md:w-2/3 leading-relaxed">
+        M&T Pool Service provides expert pool maintenance and repair services,
+        ensuring a <span class="text-primary font-medium">safe</span> and
+        <span class="text-primary font-medium">enjoyable</span> experience. Our dedicated
+        team ensures <span class="text-primary font-medium">cleanliness</span> and
+        <span class="text-primary font-medium">efficiency</span>,
+        allowing you to relax without concerns.
+      </p>
     </div>
-  </article>
+
+    <!-- Cards -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-6 lg:gap-10">
+      
+      <!-- Card 1 -->
+      <a href="#contact-us" class="group bg-white flex flex-col justify-between rounded-3xl p-6 border border-gray-100 shadow-sm hover:shadow-2xl hover:shadow-primary/10 hover:-translate-y-2 transition-all duration-300">
+        <div class="flex flex-col gap-6">
+          <div class="overflow-hidden rounded-2xl h-56 w-full">
+            <img loading="lazy" src="pool.webp" alt="Pool Maintenance" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+          </div>
+          <div>
+            <h3 class="text-2xl font-semibold text-dark mb-3 group-hover:text-primary transition-colors duration-300">Pool Maintenance</h3>
+            <p class="text-gray-600 font-light text-base lg:text-lg">
+              Chemical balance, brushing walls, and thorough vacuuming to keep your pool spotless and safe.
+            </p>
+          </div>
+        </div>
+        <div class="mt-8 flex items-center justify-between text-primary font-medium">
+          <span>Get Quote</span>
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 transform group-hover:translate-x-1 transition-transform duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+          </svg>
+        </div>
+      </a>
+
+      <!-- Card 2 -->
+      <a href="#contact-us" class="group bg-white flex flex-col justify-between rounded-3xl p-6 border border-gray-100 shadow-sm hover:shadow-2xl hover:shadow-primary/10 hover:-translate-y-2 transition-all duration-300 relative">
+        <div class="flex flex-col gap-6">
+          <div class="overflow-hidden rounded-2xl h-56 w-full">
+            <img loading="lazy" src="filter-beforeafter.webp" alt="Filter Cleaning" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+          </div>
+          <div>
+            <h3 class="text-2xl font-semibold text-dark mb-3 group-hover:text-primary transition-colors duration-300">Filter Cleaning</h3>
+            <p class="text-gray-600 font-light text-base lg:text-lg">
+              Expert filter cleaning, repair, and replacement. We also handle system checks and plumbing.
+            </p>
+          </div>
+        </div>
+        <div class="mt-8 flex items-center justify-between text-primary font-medium">
+          <span>Get info</span>
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 transform group-hover:translate-x-1 transition-transform duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+          </svg>
+        </div>
+      </a>
+
+      <!-- Card 3 -->
+      <a href="#contact-us" class="group bg-white flex flex-col justify-between rounded-3xl p-6 border border-gray-100 shadow-sm hover:shadow-2xl hover:shadow-primary/10 hover:-translate-y-2 transition-all duration-300">
+        <div class="flex flex-col gap-6">
+          <div class="overflow-hidden rounded-2xl h-56 w-full">
+            <img loading="lazy" src="pool-restore.webp" alt="Pool Restore" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+          </div>
+          <div>
+            <h3 class="text-2xl font-semibold text-dark mb-3 group-hover:text-primary transition-colors duration-300">Pool Restore</h3>
+            <p class="text-gray-600 font-light text-base lg:text-lg">
+              Acid wash, tile cleaning, plaster repair, and precise leak detection to bring your pool back to life.
+            </p>
+          </div>
+        </div>
+        <div class="mt-8 flex items-center justify-between text-primary font-medium">
+          <span>Get info</span>
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 transform group-hover:translate-x-1 transition-transform duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+          </svg>
+        </div>
+      </a>
+
+    </div>
+  </div>
 </section>
-
-<style>
-  span {
-    color: #176cce;
-    font-weight: 500;
-  }
-
-  li {
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    height: 500px;
-    padding: 1.5rem;
-    border-radius: 1rem;
-    border-width: 1px;
-    border-color: #e2e8f0;
-    gap: 1rem;
-    transition: all 0.2s ease-in-out;
-  }
-  img {
-    border-radius: 10px;
-    width: 100%;
-    height: 250px;
-    object-fit: cover;
-  }
-  li > div {
-    display: flex;
-    flex-direction: column;
-    gap: 1rem;
-  }
-  a {
-    text-align: center;
-    padding: 0.5rem;
-    border-radius: 0.5rem;
-    background-color: #176cce;
-    color: #fff;
-    font-weight: 400;
-    font-size: 1.2rem;
-  }
-</style>

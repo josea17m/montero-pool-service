@@ -1,164 +1,127 @@
-<section class="grid grid-cols-1 group lg:grid-cols-2 gap-10">
-  <form
-    action="https://formspree.io/f/xjvnwzaw"
-    method="POST"
-    class="rounded-3xl border-[1px] border-[#176cce] p-5 flex flex-col justify-between"
-  >
-    <input
-      type="text"
-      placeholder="Name*"
-      required=""
-      name="name"
-      class="w-full border-[1px] border-gray-300 focus:bg-[#eeeeee7e] rounded-md p-3 mt-5 focus:border-b-[#176cce] duration-150"
-    />
-    <input
-      type="email"
-      placeholder="Email*"
-      name="email"
-      required=""
-      class="w-full border-[1px] border-gray-300 focus:bg-[#eeeeee7e] rounded-md p-3 mt-5 focus:border-b-[#176cce] duration-150"
-    />
-    <input
-      type="number"
-      placeholder="Phone number"
-      name="number"
-      class="w-full border-[1px] border-gray-300 focus:bg-[#eeeeee7e] rounded-md p-3 mt-5 focus:border-b-[#176cce] duration-150"
-    />
-    <textarea
-      cols="30"
-      rows="10"
-      placeholder="Message"
-      name="message"
-      class="w-full border-[1px] border-gray-300 focus:bg-[#eeeeee7e] rounded-md p-3 mt-5 focus:border-b-[#176cce] duration-150"
-    ></textarea>
-    <input
-      type="submit"
-      value="Send"
-      class="w-full font-semibold border-gray-300 cursor-pointer border-[1px] duration-200 hover:border-[#176cce] text-[#176cce] p-3 mt-5 rounded-2xl"
-    />
-  </form>
-  <article
-    class="lg:grid row-start-1 lg:row-start-auto flex flex-col lg:grid-cols-2 gap-10"
-  >
-    <div class="col-span-2 flex flex-col gap-5">
-      <h2 class="text-3xl md:text-5xl text-[#176cce] text-left">
-        Get in touch with us
-      </h2>
-      <p class="text-xl text-left">
-        We are here to help you with any questions or concerns you may have.
-        Please feel free to contact us at any time.
-      </p>
-    </div>
-    <div
-      class="border-[1px] border-[#176cce] flex flex-col justify-between rounded-2xl p-5 md:text-xs lg:text-sm"
-    >
-      <div class="flex justify-between border-b-[1px] pb-1">
-        <span class="text-[#176cce]">Monday</span><p
-          class="font-semibold text-xs"
-        >
-          7am - 6pm
+<section class="mb-32">
+  <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20">
+    
+    <!-- Left Column: Info & Hours -->
+    <article class="flex flex-col gap-10">
+      <div class="flex flex-col gap-4">
+        <h2 class="text-4xl md:text-5xl font-bold text-dark">
+          Get in <span class="text-primary">touch</span> with us
+        </h2>
+        <p class="text-lg md:text-xl text-gray-600 font-light leading-relaxed">
+          We are here to help you with any questions or concerns you may have.
+          Please feel free to contact us at any time to schedule a service or get a free quote.
         </p>
       </div>
-      <div class="flex justify-between border-b-[1px] pt-3 pb-1">
-        <span class="text-[#176cce]">Tuesday</span><p
-          class="font-semibold text-xs"
-        >
-          7am - 6pm
-        </p>
-      </div>
-      <div class="flex justify-between border-b-[1px] pt-3 pb-1">
-        <span class="text-[#176cce]">Wednesday</span><p
-          class="font-semibold text-xs"
-        >
-          7am - 6pm
-        </p>
-      </div>
-      <div class="flex justify-between border-b-[1px] pt-3 pb-1">
-        <span class="text-[#176cce]">Thursday</span><p
-          class="font-semibold text-xs"
-        >
-          7am - 6pm
-        </p>
-      </div>
-      <div class="flex justify-between border-b-[1px] pt-3 pb-1">
-        <span class="text-[#176cce]">Friday</span><p
-          class="font-semibold text-xs"
-        >
-          7am - 6pm
-        </p>
-      </div>
-      <div class="flex justify-between border-b-[1px] pt-3 pb-1">
-        <span class="text-[#176cce]">Saturday</span><p
-          class="font-semibold text-xs"
-        >
-          9am - 5pm
-        </p>
-      </div>
-      <div class="flex justify-between border-b-[1px] pt-3 pb-1">
-        <span class="text-[#176cce]">Sunday</span><p
-          class="font-semibold text-xs"
-        >
-          Closed
-        </p>
-      </div>
-    </div>
-    <div id="contact-us" class="flex flex-col justify-start">
-      <div
-        class="border-[1px] md:text-xs lg:text-sm rounded-2xl pl-5 py-3 flex flex-col justify-center gap-5 border-[#176cce]"
-      >
-        <p class="text-xl text-[#176cce]">Contact Info</p>
-        <p>
-          <span>Phone:</span>
-          <a
-            class="underline text-[#176cce]"
-            href="tel:+13214049902"
-            title="Call us!">+1 (321) 404-9902</a
-          >
-
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 h-full items-stretch">
+        <!-- Hours -->
+        <div class="bg-white border border-gray-100 shadow-sm rounded-3xl p-6 flex flex-col h-full">
+          <h3 class="text-xl font-medium text-dark border-b border-gray-100 pb-3 mb-4">Business Hours</h3>
+          <ul class="flex flex-col flex-grow justify-between text-sm lg:text-base">
+            <li class="flex justify-between items-center"><span class="text-gray-500">Monday</span><span class="font-medium text-dark">7am - 6pm</span></li>
+            <li class="flex justify-between items-center"><span class="text-gray-500">Tuesday</span><span class="font-medium text-dark">7am - 6pm</span></li>
+            <li class="flex justify-between items-center"><span class="text-gray-500">Wednesday</span><span class="font-medium text-dark">7am - 6pm</span></li>
+            <li class="flex justify-between items-center"><span class="text-gray-500">Thursday</span><span class="font-medium text-dark">7am - 6pm</span></li>
+            <li class="flex justify-between items-center"><span class="text-gray-500">Friday</span><span class="font-medium text-dark">7am - 6pm</span></li>
+            <li class="flex justify-between items-center"><span class="text-gray-500">Saturday</span><span class="font-medium text-dark">9am - 5pm</span></li>
+            <li class="flex justify-between items-center text-primary"><span class="font-medium">Sunday</span><span class="font-bold">Closed</span></li>
+          </ul>
+        </div>
+        
+        <!-- Contact Info -->
+        <div id="contact-us" class="bg-white border border-gray-100 shadow-sm rounded-3xl p-6 flex flex-col h-full">
+          <h3 class="text-xl font-medium text-dark border-b border-gray-100 pb-3 mb-4">Contact Info</h3>
           
-          <span class="text-xs">Click to call</span>
-        </p>
-        <p>
-          <span>Email:{" "}</span><a
-            class="underline text-[#176cce]"
-            href="mailto:mntpoolservice@gmail.com">mntpoolservice@gmail.com</a
-          >
-        </p>
+          <div class="flex flex-col flex-grow justify-evenly py-4">
+            <div class="flex flex-col gap-1">
+              <span class="text-gray-500 text-sm">Phone</span>
+              <a class="text-lg font-medium text-primary hover:text-dark transition-colors duration-200" href="tel:+13214049902" title="Call us!">
+                +1 (321) 404-9902
+              </a>
+              <span class="text-xs text-gray-400">Click to call</span>
+            </div>
+            
+            <div class="flex flex-col gap-1">
+              <span class="text-gray-500 text-sm">Email</span>
+              <a class="text-lg font-medium text-primary hover:text-dark transition-colors duration-200" href="mailto:mntpoolservice@gmail.com">
+                mntpoolservice@gmail.com
+              </a>
+            </div>
+          </div>
+        </div>
       </div>
-    </div>
-    <div class="flex items-center gap-5 w-full col-span-2">
-      <a
-        href="https://wa.me/+13214049902"
-        rel="noopener noreferrer"
-        target="_blank"
-        class="py-3 text-center w-full md:w-3/4 rounded-2xl bg-[#176cce] text-white border-[1px] text-xl duration-200 hover:scale-105 flex items-center justify-evenly border-gray-300 hover:shadow-md shadow-sm"
-      >
-        <span class="text-[#fff]">Chat with us</span>
-        <img
-          class="w-[40px] h-[40px]"
-          src="/whatsapp.webp"
-          alt="whatsapp-logo"
-        />
-      </a>
-      <svg
-        xmlns="http://www.w3.org/2000/svg"
-        fill="none"
-        viewBox="0 0 24 24"
-        stroke="#176cce"
-        class="h-7 animate-slide-right hidden md:block duration-200"
-      >
-        <path
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          stroke-width="2"
-          d="M10 19l-7-7m0 0l7-7m-7 7h18"></path>
-      </svg>
-    </div>
-  </article>
-</section>
 
-<style>
-  span {
-    font-weight: 500;
-  }
-</style>
+      <!-- Chat with Us CTA -->
+      <div>
+        <a
+          href="https://wa.me/+13214049902"
+          rel="noopener noreferrer"
+          target="_blank"
+          class="group py-4 px-8 w-full md:w-auto inline-flex items-center justify-center gap-4 rounded-full bg-green-500 text-white font-medium text-lg hover:bg-green-600 hover:shadow-lg shadow-sm transition-all duration-300 hover:-translate-y-1"
+        >
+          <span>Chat on WhatsApp</span>
+          <img class="w-7 h-7 group-hover:scale-110 transition-transform duration-300" src="/whatsapp.webp" alt="whatsapp-logo" />
+        </a>
+      </div>
+    </article>
+
+    <!-- Right Column: Form -->
+    <article class="h-full">
+      <form
+        action="https://formspree.io/f/xjvnwzaw"
+        method="POST"
+        class="bg-white rounded-3xl border border-gray-100 shadow-xl p-8 lg:p-10 flex flex-col gap-6 h-full justify-between"
+      >
+        <div class="flex flex-col gap-2">
+          <h3 class="text-2xl font-semibold text-dark mb-4">Send us a message</h3>
+          <div class="flex flex-col gap-4">
+            <div class="relative">
+              <input
+                type="text"
+                placeholder="Full Name *"
+                required
+                name="name"
+                class="w-full bg-gray-50 border border-gray-200 focus:bg-white rounded-xl p-4 outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all duration-300 text-dark placeholder-gray-400"
+              />
+            </div>
+            <div class="relative">
+              <input
+                type="email"
+                placeholder="Email Address *"
+                name="email"
+                required
+                class="w-full bg-gray-50 border border-gray-200 focus:bg-white rounded-xl p-4 outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all duration-300 text-dark placeholder-gray-400"
+              />
+            </div>
+            <div class="relative">
+              <input
+                type="tel"
+                placeholder="Phone Number"
+                name="number"
+                class="w-full bg-gray-50 border border-gray-200 focus:bg-white rounded-xl p-4 outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all duration-300 text-dark placeholder-gray-400"
+              />
+            </div>
+            <div class="relative">
+              <textarea
+                cols="30"
+                rows="5"
+                placeholder="How can we help you?"
+                name="message"
+                required
+                class="w-full bg-gray-50 border border-gray-200 focus:bg-white rounded-xl p-4 outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all duration-300 text-dark placeholder-gray-400 resize-none"
+              ></textarea>
+            </div>
+          </div>
+        </div>
+        
+        <button
+          type="submit"
+          class="w-full font-medium text-lg bg-primary text-white py-4 rounded-xl hover:bg-secondary hover:shadow-md transition-all duration-300 mt-4"
+        >
+          Send Message
+        </button>
+      </form>
+    </article>
+    
+  </div>
+</section>
