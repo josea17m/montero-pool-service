@@ -1,89 +1,113 @@
-<section class="w-full mb-28 scroll-mt-24" id="services">
-  <div class="flex flex-col gap-16">
-    <!-- Section Header -->
-    <div class="flex flex-col md:flex-row gap-8 lg:gap-16 items-start md:items-center justify-between border-b pb-8 border-gray-200">
-      <h2 class="text-4xl md:text-5xl font-bold text-dark w-full md:w-1/3">
-        Our <span class="text-primary">Services</span>
+<section class="py-28 px-6 md:px-[5rem] xl:px-[8rem] bg-[#f7f8fb]" id="services">
+
+  <!-- Header -->
+  <div class="max-w-6xl mx-auto">
+    <div class="mb-16" data-reveal>
+      <span class="section-label">Our Services</span>
+      <h2 class="mt-5 text-4xl md:text-5xl xl:text-6xl font-black tracking-tight text-deep leading-tight">
+        Everything your pool<br class="hidden md:block"/> needs, <span class="gradient-text">handled.</span>
       </h2>
-      <p class="text-lg md:text-xl text-gray-600 font-light w-full md:w-2/3 leading-relaxed">
-        M&T Pool Service provides expert pool maintenance and repair services,
-        ensuring a <span class="text-primary font-medium">safe</span> and
-        <span class="text-primary font-medium">enjoyable</span> experience. Our dedicated
-        team ensures <span class="text-primary font-medium">cleanliness</span> and
-        <span class="text-primary font-medium">efficiency</span>,
-        allowing you to relax without concerns.
+      <p class="mt-5 text-gray-500 text-lg md:text-xl font-light max-w-xl leading-relaxed">
+        From routine maintenance to full restoration — one team, total care.
       </p>
     </div>
 
     <!-- Cards -->
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-6 lg:gap-10">
-      
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
       <!-- Card 1 -->
-      <a href="/services/pool-maintenance" class="group bg-white flex flex-col justify-between rounded-3xl p-6 border border-gray-100 shadow-sm hover:shadow-2xl hover:shadow-primary/10 hover:-translate-y-2 transition-all duration-300">
-        <div class="flex flex-col gap-6">
-          <div class="overflow-hidden rounded-2xl h-56 w-full">
-            <img loading="lazy" src="/pool.webp" alt="Pool Maintenance" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
-          </div>
-          <div>
-            <h3 class="text-2xl font-semibold text-dark mb-3 group-hover:text-primary transition-colors duration-300">Pool Maintenance</h3>
-            <p class="text-gray-600 font-light text-base lg:text-lg">
-              Chemical balance, brushing walls, and thorough vacuuming to keep your pool spotless and safe.
-            </p>
-          </div>
+      <a href="/services/pool-maintenance" class="gradient-border group flex flex-col bg-white rounded-2xl overflow-hidden shadow-card hover:shadow-card-hover hover:-translate-y-1 transition-all duration-300" data-reveal data-delay="0">
+        <div class="h-52 overflow-hidden">
+          <img loading="lazy" src="/pool.webp" alt="Pool Maintenance Houston TX" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" />
         </div>
-        <div class="mt-8">
-          <span class="inline-flex items-center gap-2 px-6 py-3 bg-primary text-white rounded-full font-medium group-hover:bg-secondary group-hover:scale-105 transition-all duration-300">
-            Learn More
-            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 transform group-hover:translate-x-1 transition-transform duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+        <div class="p-8 flex flex-col flex-1 justify-between">
+          <div>
+            <div class="inline-flex items-center justify-center w-11 h-11 rounded-xl mb-5" style="background:linear-gradient(135deg,rgba(23,101,206,0.1),rgba(14,165,233,0.1))">
+              <svg class="w-5 h-5 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386-1.591 1.591M21 12h-2.25m-.386 6.364-1.591-1.591M12 18.75V21m-4.773-4.227-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0Z" />
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-deep mb-2 group-hover:gradient-text transition-all">Pool Maintenance</h3>
+            <p class="text-gray-500 font-light text-sm leading-relaxed">Weekly chemical balancing, brushing, vacuuming, and equipment checks — so your pool stays perfect year-round.</p>
+          </div>
+          <div class="mt-6 flex items-center gap-2 text-primary font-semibold text-sm group-hover:gap-3 transition-all">
+            Learn more
+            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
             </svg>
-          </span>
+          </div>
         </div>
       </a>
 
       <!-- Card 2 -->
-      <a href="/services/filter-cleaning" class="group bg-white flex flex-col justify-between rounded-3xl p-6 border border-gray-100 shadow-sm hover:shadow-2xl hover:shadow-primary/10 hover:-translate-y-2 transition-all duration-300 relative">
-        <div class="flex flex-col gap-6">
-          <div class="overflow-hidden rounded-2xl h-56 w-full">
-            <img loading="lazy" src="/filter-beforeafter.webp" alt="Filter Cleaning" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
-          </div>
-          <div>
-            <h3 class="text-2xl font-semibold text-dark mb-3 group-hover:text-primary transition-colors duration-300">Filter Cleaning</h3>
-            <p class="text-gray-600 font-light text-base lg:text-lg">
-              Expert filter cleaning, repair, and replacement. We also handle system checks and plumbing.
-            </p>
-          </div>
+      <a href="/services/filter-cleaning" class="gradient-border group flex flex-col bg-white rounded-2xl overflow-hidden shadow-card hover:shadow-card-hover hover:-translate-y-1 transition-all duration-300" data-reveal data-delay="80">
+        <div class="h-52 overflow-hidden">
+          <img loading="lazy" src="/filter-beforeafter.webp" alt="Pool Filter Cleaning Houston TX" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" />
         </div>
-        <div class="mt-8">
-          <span class="inline-flex items-center gap-2 px-6 py-3 bg-primary text-white rounded-full font-medium group-hover:bg-secondary group-hover:scale-105 transition-all duration-300">
-            Learn More
-            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 transform group-hover:translate-x-1 transition-transform duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+        <div class="p-8 flex flex-col flex-1 justify-between">
+          <div>
+            <div class="inline-flex items-center justify-center w-11 h-11 rounded-xl mb-5" style="background:linear-gradient(135deg,rgba(23,101,206,0.1),rgba(14,165,233,0.1))">
+              <svg class="w-5 h-5 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 3c2.755 0 5.455.232 8.083.678.533.09.917.556.917 1.096v1.044a2.25 2.25 0 0 1-.659 1.591l-5.432 5.432a2.25 2.25 0 0 0-.659 1.591v2.927a2.25 2.25 0 0 1-1.244 2.013L9.75 21v-6.568a2.25 2.25 0 0 0-.659-1.591L3.659 7.409A2.25 2.25 0 0 1 3 5.818V4.774c0-.54.384-1.006.917-1.096A48.32 48.32 0 0 1 12 3Z" />
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-deep mb-2">Filter Cleaning</h3>
+            <p class="text-gray-500 font-light text-sm leading-relaxed">Deep filter disassembly, pressure washing, O-ring lubrication, and full system check to maximize filtration efficiency.</p>
+          </div>
+          <div class="mt-6 flex items-center gap-2 text-primary font-semibold text-sm group-hover:gap-3 transition-all">
+            Learn more
+            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
             </svg>
-          </span>
+          </div>
         </div>
       </a>
 
       <!-- Card 3 -->
-      <a href="/services/pool-restore" class="group bg-white flex flex-col justify-between rounded-3xl p-6 border border-gray-100 shadow-sm hover:shadow-2xl hover:shadow-primary/10 hover:-translate-y-2 transition-all duration-300">
-        <div class="flex flex-col gap-6">
-          <div class="overflow-hidden rounded-2xl h-56 w-full">
-            <img loading="lazy" src="/pool-restore.webp" alt="Pool Restore" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
-          </div>
+      <a href="/services/pool-restore" class="gradient-border group flex flex-col bg-white rounded-2xl overflow-hidden shadow-card hover:shadow-card-hover hover:-translate-y-1 transition-all duration-300" data-reveal data-delay="160">
+        <div class="h-52 overflow-hidden">
+          <img loading="lazy" src="/pool-restore.webp" alt="Pool Restoration Acid Wash Houston TX" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" />
+        </div>
+        <div class="p-8 flex flex-col flex-1 justify-between">
           <div>
-            <h3 class="text-2xl font-semibold text-dark mb-3 group-hover:text-primary transition-colors duration-300">Pool Restore</h3>
-            <p class="text-gray-600 font-light text-base lg:text-lg">
-              Acid wash, tile cleaning, plaster repair, and precise leak detection to bring your pool back to life.
-            </p>
+            <div class="inline-flex items-center justify-center w-11 h-11 rounded-xl mb-5" style="background:linear-gradient(135deg,rgba(23,101,206,0.1),rgba(14,165,233,0.1))">
+              <svg class="w-5 h-5 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904 9 18.75l-.813-2.846a4.5 4.5 0 0 0-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 0 0 3.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 0 0 3.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 0 0-3.09 3.09Z" />
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-deep mb-2">Pool Restoration</h3>
+            <p class="text-gray-500 font-light text-sm leading-relaxed">Acid wash, tile cleaning, plaster repair, and leak detection. We bring neglected pools back to pristine condition.</p>
+          </div>
+          <div class="mt-6 flex items-center gap-2 text-primary font-semibold text-sm group-hover:gap-3 transition-all">
+            Learn more
+            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+            </svg>
           </div>
         </div>
-        <div class="mt-8">
-          <span class="inline-flex items-center gap-2 px-6 py-3 bg-primary text-white rounded-full font-medium group-hover:bg-secondary group-hover:scale-105 transition-all duration-300">
-            Learn More
-            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 transform group-hover:translate-x-1 transition-transform duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+      </a>
+
+      <!-- Card 4 -->
+      <a href="/services/pool-repair" class="gradient-border group flex flex-col bg-white rounded-2xl overflow-hidden shadow-card hover:shadow-card-hover hover:-translate-y-1 transition-all duration-300" data-reveal data-delay="240">
+        <div class="h-52 overflow-hidden">
+          <img loading="lazy" src="/pool6.webp" alt="Pool Equipment Repair Houston TX" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" />
+        </div>
+        <div class="p-8 flex flex-col flex-1 justify-between">
+          <div>
+            <div class="inline-flex items-center justify-center w-11 h-11 rounded-xl mb-5" style="background:linear-gradient(135deg,rgba(23,101,206,0.1),rgba(14,165,233,0.1))">
+              <svg class="w-5 h-5 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M11.42 15.17 17.25 21A2.652 2.652 0 0 0 21 17.25l-5.877-5.877M11.42 15.17l2.496-3.03c.317-.384.74-.626 1.208-.766M11.42 15.17l-4.655 5.653a2.548 2.548 0 1 1-3.586-3.586l6.837-5.63m5.108-.233c.55-.164 1.163-.188 1.743-.14a4.5 4.5 0 0 0 4.486-6.336l-3.276 3.277a3.004 3.004 0 0 1-2.25-2.25l3.276-3.276a4.5 4.5 0 0 0-6.336 4.486c.091 1.076-.071 2.264-.904 2.95l-.102.085m-1.745 1.437L5.909 7.5H4.5L2.25 3.75l1.5-1.5L7.5 4.5v1.409l4.26 4.26m-1.745 1.437 1.745-1.437m6.615 8.206L15.75 15.75M4.867 19.125h.008v.008h-.008v-.008Z" />
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-deep mb-2">Equipment Repair</h3>
+            <p class="text-gray-500 font-light text-sm leading-relaxed">Pumps, heaters, plumbing, automation, and valves. Fast diagnosis and reliable repairs to keep everything running.</p>
+          </div>
+          <div class="mt-6 flex items-center gap-2 text-primary font-semibold text-sm group-hover:gap-3 transition-all">
+            Learn more
+            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
             </svg>
-          </span>
+          </div>
         </div>
       </a>
 

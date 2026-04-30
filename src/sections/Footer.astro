@@ -1,42 +1,65 @@
-<footer class="bg-primary text-white pt-16 pb-8 px-6 md:px-[5rem] xl:px-[8rem]">
-  <div class="grid grid-cols-1 md:grid-cols-3 gap-10 md:gap-5 w-full mb-12">
-    <!-- Brand -->
-    <div class="flex flex-col items-center md:items-start">
-      <div class="flex items-center gap-3 mb-4">
-        <img src="/logo.png" class="h-16 w-auto" alt="M&T Pool Service Logo" />
-        <h1 class="text-2xl font-bold tracking-tight">M&T Pool Service</h1>
+<footer class="bg-deep text-white pt-20 pb-10 px-6 md:px-[5rem] xl:px-[8rem]">
+
+  <!-- Top gradient line -->
+  <div class="w-full h-px mb-16" style="background:linear-gradient(90deg,transparent,rgba(23,101,206,0.6),rgba(14,165,233,0.6),transparent)"></div>
+
+  <div class="max-w-6xl mx-auto">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-16">
+
+      <!-- Brand -->
+      <div class="flex flex-col gap-5">
+        <a href="/" class="flex items-center gap-3">
+          <img src="/logo.png" class="h-10 w-auto" alt="M&T Pool Service Logo" />
+          <span class="font-brand text-xl font-semibold text-white">M&T Pool Service</span>
+        </a>
+        <p class="text-sm text-white/40 leading-relaxed max-w-xs font-light">
+          Expert pool maintenance, cleaning, and repair in Houston, Richmond, and the Greater Houston area of Texas.
+        </p>
+        <div class="flex gap-3">
+          <a href="https://wa.me/+13214049902" target="_blank" rel="noopener noreferrer"
+            class="w-9 h-9 rounded-full flex items-center justify-center bg-white/8 hover:bg-white/16 transition-colors border border-white/10" aria-label="WhatsApp">
+            <img src="/whatsapp.webp" class="w-4 h-4" alt="WhatsApp" />
+          </a>
+        </div>
       </div>
-      <p class="text-sm text-white/80 text-center md:text-left font-light max-w-xs">
-        Providing expert pool maintenance, cleaning, and repair services for a safe and enjoyable experience.
-      </p>
-    </div>
-    
-    <!-- Contact Links -->
-    <div class="flex flex-col items-center">
-      <h2 class="text-lg font-semibold mb-4 text-white/90">Contact Us</h2>
-      <div class="flex flex-col items-center md:items-center gap-2 font-light">
-        <p>Phone: <a href="tel:+13214049902" class="hover:underline text-white hover:text-white/80 transition-colors">+1 (321) 404-9902</a></p>
-        <p>Email: <a href="mailto:mntpoolservice@gmail.com" class="hover:underline text-white hover:text-white/80 transition-colors">mntpoolservice@gmail.com</a></p>
+
+      <!-- Services -->
+      <div>
+        <h3 class="text-xs font-semibold tracking-widest uppercase text-white/40 mb-5">Services</h3>
+        <ul class="flex flex-col gap-3">
+          <li><a href="/services/pool-maintenance" class="text-sm text-white/60 hover:text-white transition-colors font-light">Pool Maintenance</a></li>
+          <li><a href="/services/filter-cleaning"  class="text-sm text-white/60 hover:text-white transition-colors font-light">Filter Cleaning</a></li>
+          <li><a href="/services/pool-restore"     class="text-sm text-white/60 hover:text-white transition-colors font-light">Pool Restoration</a></li>
+          <li><a href="/services/pool-repair"      class="text-sm text-white/60 hover:text-white transition-colors font-light">Equipment Repair</a></li>
+        </ul>
       </div>
-    </div>
-    
-    <!-- Quick Links -->
-    <div class="flex flex-col items-center md:items-end">
-      <h2 class="text-lg font-semibold mb-4 text-white/90">Quick Links</h2>
-      <div class="flex flex-col items-center md:items-end gap-2 font-light">
-        <a href="#services" class="hover:underline hover:text-white/80 transition-colors">Services</a>
-        <a href="/gallery" class="hover:underline hover:text-white/80 transition-colors">Gallery</a>
-        <a href="#contact-us" class="hover:underline hover:text-white/80 transition-colors">Contact</a>
+
+      <!-- Contact -->
+      <div>
+        <h3 class="text-xs font-semibold tracking-widest uppercase text-white/40 mb-5">Contact</h3>
+        <ul class="flex flex-col gap-3">
+          <li><a href="tel:+13214049902" class="text-sm text-white/60 hover:text-white transition-colors font-light">+1 (321) 404-9902</a></li>
+          <li><a href="mailto:info@mntpoolservice.com" class="text-sm text-white/60 hover:text-white transition-colors font-light">info@mntpoolservice.com</a></li>
+          <li><span class="text-sm text-white/40 font-light">Richmond, TX &amp; Greater Houston</span></li>
+          <li><a href="/gallery" class="text-sm text-white/60 hover:text-white transition-colors font-light">Gallery</a></li>
+        </ul>
       </div>
+
     </div>
-  </div>
-  
-  <!-- Copyright -->
-  <div class="border-t border-white/20 pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-white/60 font-light gap-4">
-    <p>© {new Date().getFullYear()} M&T Pool Service. All rights reserved.</p>
-    <div class="flex gap-4">
-      <a href="/privacy" class="hover:text-white transition-colors">Privacy Policy</a>
-      <a href="#" class="hover:text-white transition-colors">Terms of Service</a>
+
+    <!-- Bottom -->
+    <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-white/30">
+      <p>© {new Date().getFullYear()} M&T Pool Service. All rights reserved.</p>
+      <div class="flex gap-6">
+        <a href="/privacy" class="hover:text-white/60 transition-colors">Privacy Policy</a>
+        <span>Richmond &amp; Houston, TX</span>
+      </div>
     </div>
   </div>
 </footer>
+
+<style>
+  .font-brand { font-family: 'Fredoka', sans-serif; }
+  .bg-white\/8  { background: rgba(255,255,255,0.08); }
+  .bg-white\/16 { background: rgba(255,255,255,0.16); }
+</style>

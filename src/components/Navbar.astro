@@ -1,86 +1,115 @@
-<script>
-  const menuBurger = document.getElementById("menuBurger");
-  const menu = document.querySelector(".menu-mobile-container");
-  const menuLinks = document.querySelectorAll(".menu-link-mobile");
-
-  // Keep state matching CSS max-height or opacity
-  let isMenuOpen = false;
-
-  menuBurger.addEventListener("click", () => {
-    isMenuOpen = !isMenuOpen;
-    if (isMenuOpen) {
-      menu.classList.remove("pointer-events-none", "opacity-0", "translate-y-[-10px]");
-      menu.classList.add("pointer-events-auto", "opacity-100", "translate-y-0");
-    } else {
-      menu.classList.add("pointer-events-none", "opacity-0", "translate-y-[-10px]");
-      menu.classList.remove("pointer-events-auto", "opacity-100", "translate-y-0");
-    }
-  });
-
-  menuLinks.forEach((link) => {
-    link.addEventListener("click", () => {
-      isMenuOpen = false;
-      menu.classList.add("pointer-events-none", "opacity-0", "translate-y-[-10px]");
-      menu.classList.remove("pointer-events-auto", "opacity-100", "translate-y-0");
-    });
-  });
-</script>
-
-<nav class="fixed top-0 w-full z-50 h-[8dvh] px-6 md:px-[5rem] xl:px-[8rem] bg-white/85 backdrop-blur-md shadow-sm border-b border-gray-100 flex justify-between items-center transition-all duration-300">
-  <a href="/" class="group">
-    <div class="flex items-center gap-3">
-      <img src="/logo.png" alt="Icon Image" class="h-9 w-auto group-hover:scale-105 transition-transform duration-300" />
-      <span class="text-xl md:text-xl xl:text-2xl font-light text-dark group-hover:text-primary transition-colors duration-300">
+<!-- Navbar: transparent on hero, frosted glass on scroll -->
+<nav
+  id="navbar"
+  class="fixed top-0 w-full z-50 transition-all duration-500 px-6 md:px-[5rem] xl:px-[8rem]"
+>
+  <div class="flex justify-between items-center h-[70px]">
+    <!-- Logo -->
+    <a href="/" class="flex items-center gap-3 group">
+      <img src="/logo.png" alt="M&T Pool Service Logo" class="h-8 w-auto" />
+      <span style="font-family:'Fredoka',sans-serif;font-weight:600;letter-spacing:0.01em;" class="text-xl text-white transition-colors duration-300" id="navBrand">
         M&T Pool Service
       </span>
+    </a>
+
+    <!-- Desktop links -->
+    <div class="hidden md:flex items-center gap-1">
+      <a href="/#services" class="nav-link px-4 py-2 rounded-full text-sm font-medium text-white/80 hover:text-white group-[.scrolled]:text-deep/70 hover:bg-white/10 transition-all duration-200">Services</a>
+      <a href="/gallery"   class="nav-link px-4 py-2 rounded-full text-sm font-medium text-white/80 hover:text-white group-[.scrolled]:text-deep/70 hover:bg-white/10 transition-all duration-200">Gallery</a>
+      <a href="/#contact-us" class="ml-3 px-5 py-2 rounded-full text-sm font-semibold bg-white/10 border border-white/20 text-white hover:bg-white hover:text-primary transition-all duration-300">
+        Get a Quote
+      </a>
     </div>
-  </a>
 
-  <!-- Menu Desktop -->
-  <div class="hidden md:flex items-center gap-2">
-    <a
-      class="rounded-full px-5 py-2 text-[1.1rem] font-light text-dark hover:bg-primary/10 hover:text-primary transition-all duration-300"
-      href="/#services">Services</a
-    >
-    <a
-      class="rounded-full px-5 py-2 text-[1.1rem] font-light text-dark hover:bg-primary/10 hover:text-primary transition-all duration-300"
-      href="/#contact-us">Contact</a
-    >
-    <a
-      class="rounded-full px-5 py-2 text-[1.1rem] font-light text-dark hover:bg-primary/10 hover:text-primary transition-all duration-300"
-      href="/gallery">Gallery</a
-    >
+    <!-- Mobile burger -->
+    <button id="menuBurger" class="md:hidden p-2 rounded-xl text-white transition-colors" aria-label="Open menu">
+      <svg id="iconOpen" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+        <line x1="3" y1="6"  x2="19" y2="6"/>
+        <line x1="3" y1="12" x2="19" y2="12"/>
+        <line x1="3" y1="18" x2="19" y2="18"/>
+      </svg>
+      <svg id="iconClose" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" class="hidden">
+        <line x1="4" y1="4" x2="20" y2="20"/>
+        <line x1="20" y1="4" x2="4" y2="20"/>
+      </svg>
+    </button>
   </div>
-
-  <!-- Menu Mobile Burger -->
-  <button id="menuBurger" class="md:hidden p-2 rounded-lg hover:bg-gray-100 transition-colors focus:outline-none cursor-pointer">
-    <svg width="28" height="28" fill="currentColor" class="text-dark" viewBox="0 0 16 16">
-      <path
-        fill-rule="evenodd"
-        d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5z"
-      ></path>
-    </svg>
-  </button>
 </nav>
 
-<!-- Mobile Menu Dropdown -->
-<div class="menu-mobile-container md:hidden fixed top-[8dvh] left-0 w-full bg-white/95 backdrop-blur-lg shadow-xl border-b border-gray-100 transform translate-y-[-10px] opacity-0 pointer-events-none transition-all duration-300 z-40">
-  <div class="flex flex-col items-center justify-center py-8 gap-4">
-    <a href="/#services" class="menu-link-mobile w-[80%] py-4 rounded-xl font-light text-3xl text-center text-dark hover:bg-primary/10 hover:text-primary transition-all duration-300">
-      Services
-    </a>
-    <a href="/#contact-us" class="menu-link-mobile w-[80%] py-4 rounded-xl font-light text-3xl text-center text-dark hover:bg-primary/10 hover:text-primary transition-all duration-300">
-      Contact
-    </a>
-    <a href="/gallery" class="menu-link-mobile w-[80%] py-4 rounded-xl font-light text-3xl text-center text-dark hover:bg-primary/10 hover:text-primary transition-all duration-300">
-      Gallery
+<!-- Mobile menu -->
+<div
+  id="mobileMenu"
+  class="fixed inset-0 z-40 flex flex-col bg-deep/98 backdrop-blur-xl pt-[70px] translate-x-full transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)]"
+>
+  <div class="flex flex-col items-center justify-center flex-1 gap-2 px-6">
+    <a href="/#services"   class="menu-link-mobile w-full py-5 text-center text-3xl font-semibold text-white/90 hover:text-white border-b border-white/10 transition-colors">Services</a>
+    <a href="/gallery"     class="menu-link-mobile w-full py-5 text-center text-3xl font-semibold text-white/90 hover:text-white border-b border-white/10 transition-colors">Gallery</a>
+    <a href="/#contact-us" class="menu-link-mobile w-full py-5 text-center text-3xl font-semibold text-white/90 hover:text-white transition-colors">Contact</a>
+    <a href="/#contact-us" class="mt-8 px-10 py-4 rounded-full bg-brand-gradient text-white text-xl font-semibold shadow-glow">
+      Get a Free Quote
     </a>
   </div>
 </div>
 
 <style>
-  span,
-  a {
-    font-family: Fredoka, sans-serif;
+  /* Scrolled state — set via JS */
+  #navbar.scrolled {
+    background: rgba(255,255,255,0.85);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(0,0,0,0.06);
+    box-shadow: 0 1px 30px rgba(0,0,0,0.06);
   }
+  #navbar.scrolled .nav-link {
+    color: #050a14;
+  }
+  #navbar.scrolled .nav-link:hover {
+    background: rgba(23,101,206,0.08);
+    color: #1765CE;
+  }
+  #navbar.scrolled a[href="/#contact-us"]:last-child {
+    background: linear-gradient(135deg, #1765CE, #0ea5e9);
+    border-color: transparent;
+    color: white;
+  }
+  #navbar.scrolled #navBrand {
+    color: #050a14 !important;
+  }
+  #navbar.scrolled button {
+    color: #050a14;
+  }
+  .font-brand { font-family: 'Fredoka', sans-serif; }
 </style>
+
+<script>
+  const navbar     = document.getElementById('navbar')!;
+  const burger     = document.getElementById('menuBurger')!;
+  const mobileMenu = document.getElementById('mobileMenu')!;
+  const iconOpen   = document.getElementById('iconOpen')!;
+  const iconClose  = document.getElementById('iconClose')!;
+  const mobileLinks = document.querySelectorAll('.menu-link-mobile');
+
+  // If NOT a transparent-nav page, start already scrolled (frosted glass)
+  const isTransparent = document.body.dataset.transparentNav === 'true';
+  if (!isTransparent) navbar.classList.add('scrolled');
+
+  // Scroll → frosted glass
+  const onScroll = () => {
+    if (!isTransparent || window.scrollY > 60) navbar.classList.add('scrolled');
+    else navbar.classList.remove('scrolled');
+  };
+  window.addEventListener('scroll', onScroll, { passive: true });
+  if (isTransparent) onScroll();
+
+  // Mobile toggle
+  let open = false;
+  const toggleMenu = () => {
+    open = !open;
+    mobileMenu.style.transform = open ? 'translateX(0)' : 'translateX(100%)';
+    iconOpen.classList.toggle('hidden', open);
+    iconClose.classList.toggle('hidden', !open);
+    document.body.style.overflow = open ? 'hidden' : '';
+  };
+  burger.addEventListener('click', toggleMenu);
+  mobileLinks.forEach(l => l.addEventListener('click', () => { if (open) toggleMenu(); }));
+</script>
