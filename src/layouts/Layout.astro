@@ -20,6 +20,13 @@ const {
 
 const canonicalURL = new URL(Astro.url.pathname, SITE_URL).toString();
 const ogImage = new URL(image, SITE_URL).toString();
+const DEFAULT_UMAMI_WEBSITE_ID = "eeb218a6-dbb7-4a0f-9cc7-31dfe9b6e5e0";
+const umamiWebsiteId = (
+  import.meta.env.PUBLIC_UMAMI_WEBSITE_ID ??
+  process.env.PUBLIC_UMAMI_WEBSITE_ID ??
+  DEFAULT_UMAMI_WEBSITE_ID
+).trim();
+const isPreviewBuild = Boolean(process.env.CONTEXT && process.env.CONTEXT !== "production");
 
 const localBusinessSchema = {
   "@context": "https://schema.org",
@@ -104,10 +111,20 @@ const localBusinessSchema = {
     <meta name="generator" content={Astro.generator} />
     <script type="application/ld+json" set:html={JSON.stringify(localBusinessSchema)} />
   </head>
-  <body data-transparent-nav={transparentNav ? "true" : "false"}>
+  <body
+    data-transparent-nav={transparentNav ? "true" : "false"}
+    data-umami-id={umamiWebsiteId || undefined}
+    data-analytics-disabled={isPreviewBuild ? "1" : undefined}
+  >
     <Navbar />
     <slot />
     <Footer />
+
+    <!-- Analytics (Umami Cloud, cookieless, real users only) -->
+    <script>
+      import { initAnalytics } from "../lib/analytics";
+      initAnalytics();
+    </script>
 
     <!-- Scroll reveal system -->
     <script>
