@@ -29,8 +29,11 @@ const areaServiceSchema = {
   provider: { "@id": `${SITE.url}/#business` },
   areaServed: {
     "@type": "City",
-    name: area.city,
-    addressRegion: area.state,
+    name: `${area.city}, ${area.state}`,
+    containedInPlace: {
+      "@type": "State",
+      name: "Texas",
+    },
   },
   description: area.metaDescription,
 };
@@ -52,7 +55,6 @@ const faqSchema = {
 <Layout
   title={area.title}
   description={area.metaDescription}
-  image="/presentation-image.webp"
   breadcrumbs={breadcrumbs}
   extraSchemas={[areaServiceSchema, faqSchema]}
   preloadHeroImage="/presentation-image.webp"
@@ -65,7 +67,10 @@ const faqSchema = {
       <div class="absolute inset-0">
         <img
           src="/presentation-image.webp"
+          width="810"
+          height="1080"
           fetchpriority="high"
+          decoding="async"
           alt={`Weekly pool cleaning and equipment repair in ${area.city}, ${area.state}`}
           class="w-full h-full object-cover opacity-20"
         />

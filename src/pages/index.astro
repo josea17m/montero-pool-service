@@ -54,8 +54,8 @@ const alternates = [
 ---
 
 <Layout
-  title="M&T Pool Service | Pool Maintenance & Repair in Houston, Richmond & Katy, TX"
-  description="Trusted weekly pool maintenance, DE & cartridge filter cleaning, green-to-clean pool restoration, and equipment repair in Richmond, Katy, Sugar Land, Fulshear & Houston, TX. Call (321) 404-9902."
+  title="M&T Pool Service | Pool Maintenance & Repair in Houston & Richmond, TX"
+  description="Weekly pool cleaning, DE & cartridge filter cleaning, green-to-clean recovery & equipment repair in Richmond, Katy, Sugar Land & Houston, TX. (321) 404-9902."
   transparentNav={true}
   alternates={alternates}
   extraSchemas={[faqSchema]}
@@ -93,10 +93,36 @@ const alternates = [
             </a>
           </div>
         </div>
-        <div class="w-full" data-reveal>
-          <script src="https://elfsightcdn.com/platform.js" async></script>
+        <div class="w-full min-h-[180px]" id="reviews-widget" data-reveal>
           <div class="elfsight-app-3d6b0940-db48-4a71-b169-088592461ce0" data-elfsight-app-lazy></div>
         </div>
+        <script>
+          const reviewsEl = document.getElementById('reviews-widget');
+          if (reviewsEl) {
+            const loadElfsight = () => {
+              if (document.querySelector('script[data-elfsight-loader]')) return;
+              const s = document.createElement('script');
+              s.src = 'https://elfsightcdn.com/platform.js';
+              s.async = true;
+              s.dataset.elfsightLoader = '1';
+              document.body.appendChild(s);
+            };
+            if ('IntersectionObserver' in window) {
+              const io = new IntersectionObserver(
+                (entries) => {
+                  if (entries.some((e) => e.isIntersecting)) {
+                    loadElfsight();
+                    io.disconnect();
+                  }
+                },
+                { rootMargin: '400px 0px' }
+              );
+              io.observe(reviewsEl);
+            } else {
+              loadElfsight();
+            }
+          }
+        </script>
       </div>
     </section>
 

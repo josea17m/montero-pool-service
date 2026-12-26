@@ -104,7 +104,7 @@ export const AREAS: AreaItem[] = [
     ],
     title: "Pool Service & Repair in Richmond, TX | M&T Pool Service",
     metaDescription:
-      "Reliable weekly pool cleaning, filter cleaning, green-to-clean recovery, and equipment repair in Richmond, TX (Aliana, Pecan Grove, Harvest Green, 77406 & 77407). Call (321) 404-9902.",
+      "Weekly pool cleaning, filter cleaning, green-to-clean recovery & equipment repair in Richmond, TX (Aliana, Pecan Grove, Harvest Green, 77406). (321) 404-9902.",
     heroSubtitle:
       "Dependable weekly pool maintenance, filter cleaning, and equipment repairs for Richmond and Fort Bend County homeowners.",
     localIntro:
@@ -144,7 +144,7 @@ export const AREAS: AreaItem[] = [
     ],
     title: "Pool Service & Cleaning in Katy, TX | M&T Pool Service",
     metaDescription:
-      "Trusted weekly pool service, DE & cartridge filter cleaning, and pool equipment repair in Katy, TX (Cinco Ranch, Firethorne, Grand Lakes, 77494 & 77450). Call (321) 404-9902.",
+      "Weekly pool service, DE & cartridge filter cleaning & equipment repair in Katy, TX (Cinco Ranch, Firethorne, Grand Lakes, 77494 & 77450). Call (321) 404-9902.",
     heroSubtitle:
       "Weekly pool maintenance, deep filter cleanings, and fast pump or heater repairs across Katy and Cinco Ranch.",
     localIntro:
@@ -184,7 +184,7 @@ export const AREAS: AreaItem[] = [
     ],
     title: "Pool Service & Maintenance in Sugar Land, TX | M&T Pool Service",
     metaDescription:
-      "Professional weekly pool maintenance, filter cleaning, acid wash, and equipment repair in Sugar Land, TX (First Colony, Riverstone, New Territory, Greatwood, 77478 & 77479). Call (321) 404-9902.",
+      "Weekly pool maintenance, filter cleaning, acid wash & equipment repair in Sugar Land, TX (First Colony, Riverstone, New Territory, Greatwood). (321) 404-9902.",
     heroSubtitle:
       "Consistent weekly care, crystal-clear water chemistry, and expert equipment repair for Sugar Land homeowners.",
     localIntro:
@@ -223,7 +223,7 @@ export const AREAS: AreaItem[] = [
     ],
     title: "Pool Service & Repair in Fulshear, TX | M&T Pool Service",
     metaDescription:
-      "Reliable weekly pool maintenance, filter cleaning, and equipment repair in Fulshear, TX (Cross Creek Ranch, Jordan Ranch, Tamarron, Fulbrook, 77441). Call (321) 404-9902.",
+      "Weekly pool maintenance, filter cleaning & equipment repair in Fulshear, TX (Cross Creek Ranch, Jordan Ranch, Tamarron, Fulbrook, 77441). Call (321) 404-9902.",
     heroSubtitle:
       "Dedicated weekly pool cleaning, water chemistry care, and equipment repairs for Fulshear communities.",
     localIntro:
@@ -263,7 +263,7 @@ export const AREAS: AreaItem[] = [
     ],
     title: "Pool Service & Repair in West Houston & Mission Bend, TX | M&T Pool Service",
     metaDescription:
-      "Expert weekly pool cleaning, filter cleaning, green-to-clean restoration, and equipment repair in West Houston & Mission Bend (77083, 77077, 77082). Call (321) 404-9902.",
+      "Weekly pool cleaning, filter cleaning, green-to-clean recovery & equipment repair in West Houston & Mission Bend, TX (77083, 77077, 77082). (321) 404-9902.",
     heroSubtitle:
       "Fast, reliable weekly pool service, green-to-clean recovery, and equipment repair across West & Southwest Houston.",
     localIntro:

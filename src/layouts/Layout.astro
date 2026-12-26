@@ -28,9 +28,9 @@ interface Props {
 }
 
 const {
-  title = "M&T Pool Service | Pool Maintenance & Repair in Houston, Richmond & Katy, TX",
-  description = "Professional weekly pool maintenance, filter cleaning, green-to-clean pool restoration, and equipment repair in Richmond, Katy, Sugar Land, Fulshear, and Houston, TX. Call (321) 404-9902 for a free quote.",
-  image = "/presentation-image.webp",
+  title = "M&T Pool Service | Pool Maintenance & Repair in Houston & Richmond, TX",
+  description = "Weekly pool maintenance, DE & cartridge filter cleaning, green-to-clean recovery & equipment repair in Richmond, Katy, Sugar Land & Houston, TX. (321) 404-9902.",
+  image = "/og-image.jpg",
   imageAlt = "Crystal clear residential swimming pool serviced by M&T Pool Service in Greater Houston, TX",
   transparentNav = false,
   lang = "en",
@@ -88,16 +88,16 @@ const localBusinessSchema = {
     longitude: SITE.geo.longitude,
   },
   areaServed: [
-    { "@type": "City", name: "Richmond", addressRegion: "TX" },
-    { "@type": "City", name: "Katy", addressRegion: "TX" },
-    { "@type": "City", name: "Sugar Land", addressRegion: "TX" },
-    { "@type": "City", name: "Fulshear", addressRegion: "TX" },
-    { "@type": "City", name: "Houston", addressRegion: "TX" },
-    { "@type": "City", name: "Mission Bend", addressRegion: "TX" },
-    { "@type": "City", name: "Missouri City", addressRegion: "TX" },
-    { "@type": "City", name: "Stafford", addressRegion: "TX" },
-    { "@type": "City", name: "Rosenberg", addressRegion: "TX" },
-    { "@type": "City", name: "Pearland", addressRegion: "TX" },
+    { "@type": "City", name: "Richmond, TX", containedInPlace: { "@type": "State", name: "Texas" } },
+    { "@type": "City", name: "Katy, TX", containedInPlace: { "@type": "State", name: "Texas" } },
+    { "@type": "City", name: "Sugar Land, TX", containedInPlace: { "@type": "State", name: "Texas" } },
+    { "@type": "City", name: "Fulshear, TX", containedInPlace: { "@type": "State", name: "Texas" } },
+    { "@type": "City", name: "Houston, TX", containedInPlace: { "@type": "State", name: "Texas" } },
+    { "@type": "City", name: "Mission Bend, TX", containedInPlace: { "@type": "State", name: "Texas" } },
+    { "@type": "City", name: "Missouri City, TX", containedInPlace: { "@type": "State", name: "Texas" } },
+    { "@type": "City", name: "Stafford, TX", containedInPlace: { "@type": "State", name: "Texas" } },
+    { "@type": "City", name: "Rosenberg, TX", containedInPlace: { "@type": "State", name: "Texas" } },
+    { "@type": "City", name: "Pearland, TX", containedInPlace: { "@type": "State", name: "Texas" } },
   ],
   openingHoursSpecification: [
     {
@@ -172,8 +172,9 @@ const allSchemas = [
     ))}
 
     <link rel="icon" type="image/x-icon" href="/favicon.ico" />
-    <link rel="icon" type="image/png" href="/logo.png" />
-    <link rel="apple-touch-icon" href="/logo.png" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
 
     {preloadHeroImage && (
       <link rel="preload" as="image" href={preloadHeroImage} fetchpriority="high" />
@@ -185,6 +186,13 @@ const allSchemas = [
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:image" content={ogImage} />
+    {image === "/og-image.jpg" && (
+      <>
+        <meta property="og:image:type" content="image/jpeg" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+      </>
+    )}
     <meta property="og:image:alt" content={imageAlt} />
     <meta property="og:site_name" content={SITE.name} />
 
@@ -198,13 +206,21 @@ const allSchemas = [
     <meta name="geo.position" content={`${SITE.geo.latitude};${SITE.geo.longitude}`} />
     <meta name="ICBM" content={`${SITE.geo.latitude}, ${SITE.geo.longitude}`} />
 
-    <!-- Fonts -->
+    <!-- Fonts (non-render-blocking for faster mobile FCP/LCP) -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Fredoka:wght@500;600;700&display=swap"
-      rel="stylesheet"
+      rel="preload"
+      as="style"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&family=Fredoka:wght@600&display=swap"
+      onload="this.onload=null;this.rel='stylesheet'"
     />
+    <noscript>
+      <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&family=Fredoka:wght@600&display=swap"
+        rel="stylesheet"
+      />
+    </noscript>
 
     <meta name="generator" content={Astro.generator} />
     {allSchemas.map((schema) => (
