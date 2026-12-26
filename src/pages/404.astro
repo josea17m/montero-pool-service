@@ -1,0 +1,46 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { SITE, AREAS } from "../data/site";
+---
+
+<Layout
+  title="Page Not Found | M&T Pool Service"
+  description="The page you are looking for could not be found. Explore M&T Pool Service maintenance, filter cleaning, repair, and restoration services in Greater Houston, TX."
+  noindex={true}
+>
+  <main class="min-h-[80dvh] flex items-center justify-center px-6 pt-[110px] pb-20 bg-[#f7f8fb]">
+    <div class="max-w-xl mx-auto text-center">
+      <span class="section-label">404</span>
+      <h1 class="mt-5 text-4xl md:text-5xl font-black text-deep">
+        Page not <span class="gradient-text">found.</span>
+      </h1>
+      <p class="mt-4 text-gray-500 font-light text-base md:text-lg">
+        The link may have moved, but we're ready to help keep your pool crystal clear across Richmond, Katy, Sugar Land, Fulshear, and Houston, TX.
+      </p>
+
+      <div class="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
+        <a
+          href="/"
+          class="px-8 py-4 rounded-full font-semibold text-white transition-all duration-300 hover:-translate-y-0.5 hover:shadow-glow"
+          style="background:linear-gradient(135deg,#1765CE,#0ea5e9)"
+        >
+          Back to Home
+        </a>
+        <a
+          href={SITE.phoneHref}
+          class="px-8 py-4 rounded-full font-semibold text-deep border border-gray-200 bg-white hover:border-primary hover:text-primary transition-all duration-300"
+        >
+          Call {SITE.phoneDisplay}
+        </a>
+      </div>
+
+      <div class="mt-10 flex flex-wrap justify-center gap-3 text-sm">
+        {AREAS.map((area) => (
+          <a href={area.href} class="px-3.5 py-1.5 rounded-full bg-white border border-gray-200 text-gray-600 hover:border-primary hover:text-primary transition-colors">
+            {area.city}, TX
+          </a>
+        ))}
+      </div>
+    </div>
+  </main>
+</Layout>

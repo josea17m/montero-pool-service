@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="a">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>M&T Pool Service — Crystal Clear Pools. Expert Care. | Houston</title>
+<script>
+  // Set theme before paint to avoid flash
+  try { var t = localStorage.getItem('mt-theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  // Silence the benign "ResizeObserver loop" browser warning (not an app error)
+  window.addEventListener('error', function (e) {
+    if (e && e.message && e.message.indexOf('ResizeObserver loop') !== -1) { e.stopImmediatePropagation(); }
+  });
+</script>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] },
+        colors: {
+          bg: 'var(--bg)', surface: 'var(--surface)', surface2: 'var(--surface-2)',
+          heading: 'var(--heading)', body: 'var(--text)', muted: 'var(--muted)', line: 'var(--border)',
+          brand: 'var(--brand)', 'brand-dark': 'var(--brand-dark)', 'brand-ink': 'var(--brand-ink)',
+          accent: 'var(--accent)', 'accent-dark': 'var(--accent-dark)', 'accent-soft': 'var(--accent-soft)', 'accent-ink': 'var(--accent-ink)',
+          invbg: 'var(--invert-bg)', invtext: 'var(--invert-text)', invmuted: 'var(--invert-muted)', invborder: 'var(--invert-border)', invsurface: 'var(--invert-surface)',
+        },
+        boxShadow: { soft: 'var(--shadow)', lift: 'var(--shadow-lift)' },
+        borderRadius: { '4xl': '2rem' },
+      },
+    },
+  };
+</script>
+<style>
+  /* ============ THEME TOKENS ============ */
+  :root, [data-theme="a"] {
+    --bg:#FFFFFF; --surface:#F1F6FA; --surface-2:#FFFFFF;
+    --heading:#0A2E4D; --text:#33485B; --muted:#65788A; --border:rgba(10,46,77,0.10);
+    --brand:#0A2E4D; --brand-dark:#07223A; --brand-ink:#FFFFFF;
+    --accent:#00B4D8; --accent-dark:#0098B8; --accent-soft:#E0F7FC; --accent-ink:#063945;
+    --invert-bg:#0A2E4D; --invert-surface:rgba(255,255,255,0.06); --invert-text:#FFFFFF; --invert-muted:rgba(255,255,255,0.62); --invert-border:rgba(255,255,255,0.12);
+    --ph-bg:#E5EEF3; --ph-stripe:rgba(10,46,77,0.06); --ph-label:rgba(10,46,77,0.42);
+    --ph-bg-accent:#D5F2F8; --ph-stripe-accent:rgba(0,128,150,0.12);
+    --ring:rgba(0,180,216,0.16);
+    --shadow:0 1px 2px rgba(10,46,77,.05), 0 16px 38px -18px rgba(10,46,77,.20);
+    --shadow-lift:0 1px 2px rgba(10,46,77,.06), 0 28px 56px -20px rgba(10,46,77,.28);
+  }
+  [data-theme="b"] {
+    --bg:#FFFFFF; --surface:#ECFEFF; --surface-2:#FFFFFF;
+    --heading:#0C2A33; --text:#385C66; --muted:#5A7A84; --border:rgba(8,118,140,0.14);
+    --brand:#06B6D4; --brand-dark:#0891B2; --brand-ink:#FFFFFF;
+    --accent:#0891B2; --accent-dark:#0E7490; --accent-soft:#CFFAFE; --accent-ink:#053F49;
+    --invert-bg:#0E3A47; --invert-surface:rgba(255,255,255,0.07); --invert-text:#FFFFFF; --invert-muted:rgba(255,255,255,0.66); --invert-border:rgba(255,255,255,0.13);
+    --ph-bg:#D7F5FA; --ph-stripe:rgba(8,118,140,0.10); --ph-label:rgba(12,42,51,0.44);
+    --ph-bg-accent:#BFF0F7; --ph-stripe-accent:rgba(8,118,140,0.16);
+    --ring:rgba(6,182,212,0.18);
+    --shadow:0 1px 2px rgba(8,80,95,.05), 0 16px 38px -18px rgba(8,80,95,.20);
+    --shadow-lift:0 1px 2px rgba(8,80,95,.06), 0 28px 56px -20px rgba(8,80,95,.26);
+  }
+  [data-theme="c"] {
+    --bg:#071A2B; --surface:#0B1B2B; --surface-2:#0E2336;
+    --heading:#FFFFFF; --text:rgba(255,255,255,0.80); --muted:rgba(255,255,255,0.56); --border:rgba(255,255,255,0.10);
+    --brand:#22D3EE; --brand-dark:#67E8F9; --brand-ink:#04222B;
+    --accent:#22D3EE; --accent-dark:#67E8F9; --accent-soft:rgba(34,211,238,0.12); --accent-ink:#A5F3FC;
+    --invert-bg:#0E2336; --invert-surface:rgba(255,255,255,0.05); --invert-text:#FFFFFF; --invert-muted:rgba(255,255,255,0.60); --invert-border:rgba(255,255,255,0.10);
+    --ph-bg:rgba(255,255,255,0.04); --ph-stripe:rgba(255,255,255,0.06); --ph-label:rgba(255,255,255,0.40);
+    --ph-bg-accent:rgba(34,211,238,0.07); --ph-stripe-accent:rgba(34,211,238,0.14);
+    --ring:rgba(34,211,238,0.28);
+    --shadow:0 1px 2px rgba(0,0,0,.4), 0 22px 48px -20px rgba(0,0,0,.6);
+    --shadow-lift:0 1px 2px rgba(0,0,0,.5), 0 32px 60px -22px rgba(0,0,0,.75);
+  }
+
+  html { scroll-behavior: smooth; }
+  body { background: var(--bg); color: var(--text); -webkit-font-smoothing: antialiased; transition: background-color .3s ease, color .3s ease; }
+  .h-ink { color: var(--heading); }
+
+  /* Buttons */
+  .btn-primary { background: var(--brand); color: var(--brand-ink); }
+  .btn-primary:hover { background: var(--brand-dark); }
+  .btn-ghost { border: 1px solid var(--border); color: var(--heading); background: transparent; }
+  .btn-ghost:hover { background: var(--surface); }
+
+  /* Cards / inputs */
+  .card { background: var(--surface-2); border: 1px solid var(--border); }
+  .field { background: var(--bg); border: 1px solid var(--border); color: var(--heading); }
+  .field::placeholder { color: var(--muted); opacity: .7; }
+  .field:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 4px var(--ring); }
+
+  /* Photo placeholder */
+  .ph { position: relative; overflow: hidden; background-color: var(--ph-bg);
+        background-image: repeating-linear-gradient(135deg, var(--ph-stripe) 0 2px, transparent 2px 14px); }
+  .ph-accent { background-color: var(--ph-bg-accent);
+        background-image: repeating-linear-gradient(135deg, var(--ph-stripe-accent) 0 2px, transparent 2px 14px); }
+  .ph::after { content: attr(data-label); position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+        text-align: center; padding: 1rem; font-family: ui-monospace,'SF Mono',Menlo,monospace; font-size: .7rem;
+        letter-spacing: .04em; text-transform: uppercase; color: var(--ph-label); }
+
+  details[open] .faq-icon { transform: rotate(45deg); }
+
+  /* Theme switcher */
+  .theme-switch { position: fixed; z-index: 60; bottom: 1rem; left: 50%; transform: translateX(-50%);
+        display: flex; align-items: center; gap: .25rem; padding: .35rem; border-radius: 999px;
+        background: var(--surface-2); border: 1px solid var(--border); box-shadow: var(--shadow-lift); }
+  .theme-switch .lbl { font-size: .68rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); padding: 0 .55rem 0 .65rem; }
+  .theme-switch button { font-size: .8rem; font-weight: 600; color: var(--muted); padding: .4rem .8rem; border-radius: 999px; transition: all .15s ease; white-space: nowrap; }
+  .theme-switch button[aria-pressed="true"] { background: var(--brand); color: var(--brand-ink); }
+  @media (max-width: 520px){ .theme-switch .swatch-lbl{ display:none; } }
+</style>
+</head>
+<body class="font-sans">
+
+<!-- ============ HEADER ============ -->
+<header class="sticky top-0 z-50 border-b" style="border-color:var(--border); background:color-mix(in srgb, var(--bg) 82%, transparent); backdrop-filter:blur(12px);">
+  <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-3.5">
+    <a href="#top" class="flex items-center gap-2.5">
+      <span class="flex h-9 w-9 items-center justify-center rounded-xl text-sm font-extrabold" style="background:var(--brand); color:var(--brand-ink);">M&amp;T</span>
+      <span class="leading-none">
+        <span class="block text-[1.02rem] font-extrabold tracking-tight h-ink">M&amp;T Pool Service</span>
+        <span class="hidden text-[11px] font-medium text-muted sm:block">Crystal Clear Pools. Expert Care.</span>
+      </span>
+    </a>
+
+    <nav class="hidden items-center gap-7 text-sm font-medium text-body lg:flex">
+      <a href="#services" class="transition hover:text-accent">Services</a>
+      <a href="#plans" class="transition hover:text-accent">Plans</a>
+      <a href="#gallery" class="transition hover:text-accent">Gallery</a>
+      <a href="#reviews" class="transition hover:text-accent">Reviews</a>
+      <a href="#faq" class="transition hover:text-accent">FAQ</a>
+    </nav>
+
+    <div class="flex items-center gap-2">
+      <a href="tel:+13214049902" class="hidden items-center gap-2 whitespace-nowrap rounded-full px-3.5 py-2.5 text-sm font-bold btn-ghost md:inline-flex">
+        <svg viewBox="0 0 24 24" class="h-4 w-4" style="color:var(--accent)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+        (321) 404-9902
+      </a>
+      <a href="tel:+13214049902" class="inline-flex h-10 w-10 items-center justify-center rounded-full btn-ghost md:hidden" aria-label="Call M&T Pool Service">
+        <svg viewBox="0 0 24 24" class="h-4 w-4" style="color:var(--accent)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+      </a>
+      <a href="#quote" class="rounded-full px-4 py-2.5 text-sm font-semibold shadow-soft transition btn-primary">Free quote</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============ HERO ============ -->
+<section class="relative overflow-hidden" style="background:var(--surface);">
+  <div class="mx-auto grid max-w-6xl items-center gap-12 px-5 py-16 md:grid-cols-2 md:py-24">
+    <div class="max-w-xl">
+      <span class="inline-flex items-center gap-2 rounded-full px-3.5 py-1.5 text-xs font-bold" style="background:var(--accent-soft); color:var(--accent-ink);">
+        <span class="h-1.5 w-1.5 rounded-full" style="background:var(--accent);"></span>
+        Crystal Clear Pools. Expert Care.
+      </span>
+
+      <h1 class="mt-5 text-[2.6rem] font-extrabold leading-[1.04] tracking-tight h-ink sm:text-6xl">
+        Houston's pool, <span style="color:var(--accent);">crystal clear</span> — every single week.
+      </h1>
+
+      <p class="mt-5 text-lg leading-relaxed text-body">
+        Weekly cleaning, perfect chemical balance and equipment care from a local crew you can trust. You enjoy the water — we handle the rest.
+      </p>
+
+      <div class="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
+        <a href="#quote" class="inline-flex items-center justify-center gap-2 rounded-full px-7 py-3.5 text-base font-semibold shadow-lift transition btn-primary">
+          Get your free quote
+          <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+        <a href="tel:+13214049902" class="inline-flex items-center justify-center gap-2 rounded-full px-6 py-3.5 text-base font-semibold btn-ghost">
+          <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+          (321) 404-9902
+        </a>
+      </div>
+
+      <!-- Social proof -->
+      <div class="mt-9 flex flex-wrap items-center gap-x-5 gap-y-3">
+        <div class="flex items-center gap-1" style="color:var(--accent);">
+          <svg viewBox="0 0 20 20" class="h-4 w-4" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.86-4.25 4.14 1 5.87L10 15.9l-5.25 2.77 1-5.87L1.5 7.66l5.9-.86z"/></svg>
+          <svg viewBox="0 0 20 20" class="h-4 w-4" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.86-4.25 4.14 1 5.87L10 15.9l-5.25 2.77 1-5.87L1.5 7.66l5.9-.86z"/></svg>
+          <svg viewBox="0 0 20 20" class="h-4 w-4" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.86-4.25 4.14 1 5.87L10 15.9l-5.25 2.77 1-5.87L1.5 7.66l5.9-.86z"/></svg>
+          <svg viewBox="0 0 20 20" class="h-4 w-4" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.86-4.25 4.14 1 5.87L10 15.9l-5.25 2.77 1-5.87L1.5 7.66l5.9-.86z"/></svg>
+          <svg viewBox="0 0 20 20" class="h-4 w-4" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.86-4.25 4.14 1 5.87L10 15.9l-5.25 2.77 1-5.87L1.5 7.66l5.9-.86z"/></svg>
+        </div>
+        <p class="text-sm font-medium text-body"><span class="font-bold h-ink">+1,000 crystal-clear pools</span> across Houston</p>
+      </div>
+      <p class="mt-3 text-sm text-muted">Serving Spring · Cypress · Katy &amp; Greater Houston — 77379 · 77429 · 77433 · 77024</p>
+    </div>
+
+    <!-- Hero image -->
+    <div class="relative">
+      <div class="ph aspect-[4/5] w-full rounded-4xl shadow-lift" data-label="Hero photo — sparkling clean backyard pool (vertical)"></div>
+      <div class="card absolute -bottom-5 -left-5 hidden rounded-2xl p-4 shadow-lift sm:block">
+        <div class="flex items-center gap-3">
+          <span class="flex h-11 w-11 items-center justify-center rounded-xl" style="background:var(--accent-soft); color:var(--accent-ink);">
+            <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+          </span>
+          <div class="text-sm leading-tight">
+            <p class="font-bold h-ink">Free quote in 24h</p>
+            <p class="text-muted">No obligation</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TRUST STRIP ============ -->
+<section class="border-y" style="border-color:var(--border); background:var(--bg);">
+  <div class="mx-auto grid max-w-6xl grid-cols-2 gap-6 px-5 py-8 text-center sm:grid-cols-4">
+    <div><p class="text-3xl font-extrabold tracking-tight h-ink">+1,000</p><p class="mt-1 text-sm text-muted">Pools serviced</p></div>
+    <div><p class="text-3xl font-extrabold tracking-tight h-ink">4.9★</p><p class="mt-1 text-sm text-muted">Average rating</p></div>
+    <div><p class="text-3xl font-extrabold tracking-tight h-ink">Licensed</p><p class="mt-1 text-sm text-muted">&amp; insured crew</p></div>
+    <div><p class="text-3xl font-extrabold tracking-tight h-ink">24h</p><p class="mt-1 text-sm text-muted">Quote turnaround</p></div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section id="services" class="mx-auto max-w-6xl px-5 py-20 md:py-28">
+  <div class="mx-auto max-w-2xl text-center">
+    <span class="text-sm font-bold uppercase tracking-wider" style="color:var(--accent-dark);">Services</span>
+    <h2 class="mt-3 text-3xl font-extrabold tracking-tight h-ink sm:text-4xl">Everything your pool needs</h2>
+    <p class="mt-4 text-lg text-muted">One local crew handles it all — so the water stays perfect year-round.</p>
+  </div>
+
+  <div class="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+    <article class="card group rounded-3xl p-7 shadow-soft transition hover:-translate-y-1 hover:shadow-lift">
+      <span class="flex h-12 w-12 items-center justify-center rounded-2xl" style="background:var(--accent-soft); color:var(--accent-ink);">
+        <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.7S5 9 5 14a7 7 0 0 0 14 0c0-5-7-11.3-7-11.3Z"/></svg>
+      </span>
+      <h3 class="mt-5 text-lg font-bold h-ink">Weekly cleaning</h3>
+      <p class="mt-2 text-[15px] leading-relaxed text-body">Skim, brush, vacuum and empty baskets every week so your pool always looks its best.</p>
+    </article>
+
+    <article class="card group rounded-3xl p-7 shadow-soft transition hover:-translate-y-1 hover:shadow-lift">
+      <span class="flex h-12 w-12 items-center justify-center rounded-2xl" style="background:var(--accent-soft); color:var(--accent-ink);">
+        <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v5.5L5.5 17a2 2 0 0 0 1.8 3h9.4a2 2 0 0 0 1.8-3L14 8.5V3"/></svg>
+      </span>
+      <h3 class="mt-5 text-lg font-bold h-ink">Chemical balancing</h3>
+      <p class="mt-2 text-[15px] leading-relaxed text-body">Precise testing and dosing of chlorine, pH and alkalinity for safe, crystal-clear water.</p>
+    </article>
+
+    <article class="card group rounded-3xl p-7 shadow-soft transition hover:-translate-y-1 hover:shadow-lift">
+      <span class="flex h-12 w-12 items-center justify-center rounded-2xl" style="background:var(--accent-soft); color:var(--accent-ink);">
+        <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg>
+      </span>
+      <h3 class="mt-5 text-lg font-bold h-ink">Seasonal open &amp; close</h3>
+      <p class="mt-2 text-[15px] leading-relaxed text-body">Full opening and winterizing service to protect your pool through every Texas season.</p>
+    </article>
+
+    <article class="card group rounded-3xl p-7 shadow-soft transition hover:-translate-y-1 hover:shadow-lift">
+      <span class="flex h-12 w-12 items-center justify-center rounded-2xl" style="background:var(--accent-soft); color:var(--accent-ink);">
+        <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18v3h3l6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2-2 2.5-2.5Z"/></svg>
+      </span>
+      <h3 class="mt-5 text-lg font-bold h-ink">Equipment repair</h3>
+      <p class="mt-2 text-[15px] leading-relaxed text-body">Pumps, heaters and automation diagnosed and fixed fast, with quality parts.</p>
+    </article>
+
+    <article class="card group rounded-3xl p-7 shadow-soft transition hover:-translate-y-1 hover:shadow-lift">
+      <span class="flex h-12 w-12 items-center justify-center rounded-2xl" style="background:var(--accent-soft); color:var(--accent-ink);">
+        <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+      </span>
+      <h3 class="mt-5 text-lg font-bold h-ink">Leak detection</h3>
+      <p class="mt-2 text-[15px] leading-relaxed text-body">We find and seal hidden leaks before they waste water — and your money.</p>
+    </article>
+
+    <article class="card group rounded-3xl p-7 shadow-soft transition hover:-translate-y-1 hover:shadow-lift">
+      <span class="flex h-12 w-12 items-center justify-center rounded-2xl" style="background:var(--accent-soft); color:var(--accent-ink);">
+        <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18l-7 8v6l-4 2v-8L3 5Z"/></svg>
+      </span>
+      <h3 class="mt-5 text-lg font-bold h-ink">Filter cleaning</h3>
+      <p class="mt-2 text-[15px] leading-relaxed text-body">Deep filter cleans and cartridge swaps that keep your water flowing and clear.</p>
+    </article>
+  </div>
+</section>
+
+<!-- ============ PLANS ============ -->
+<section id="plans" style="background:var(--surface);">
+  <div class="mx-auto max-w-6xl px-5 py-20 md:py-28">
+    <div class="mx-auto max-w-2xl text-center">
+      <span class="text-sm font-bold uppercase tracking-wider" style="color:var(--accent-dark);">Plans &amp; pricing</span>
+      <h2 class="mt-3 text-3xl font-extrabold tracking-tight h-ink sm:text-4xl">Simple plans, no surprises</h2>
+      <p class="mt-4 text-lg text-muted">Pick a plan and we take it from there. Cancel anytime.</p>
+    </div>
+
+    <div class="mt-14 grid items-start gap-6 lg:grid-cols-3">
+      <!-- Basic -->
+      <div class="card rounded-3xl p-8 shadow-soft">
+        <h3 class="text-lg font-bold h-ink">Basic</h3>
+        <p class="mt-1 text-sm text-muted">Keep it clean, week to week.</p>
+        <p class="mt-5 flex items-baseline gap-2"><span class="text-2xl font-extrabold tracking-tight h-ink">Custom quote</span></p>
+        <p class="mt-1 text-sm text-muted">Priced to your pool</p>
+        <a href="#quote" class="mt-6 block rounded-full px-5 py-3 text-center text-sm font-semibold btn-ghost">Choose Basic</a>
+        <ul class="mt-7 space-y-3 text-[15px] text-body">
+          <li class="flex gap-3"><span class="mt-0.5 text-accent">✓</span> Weekly skim, brush &amp; vacuum</li>
+          <li class="flex gap-3"><span class="mt-0.5 text-accent">✓</span> Empty skimmer &amp; pump baskets</li>
+          <li class="flex gap-3"><span class="mt-0.5 text-accent">✓</span> Water testing each visit</li>
+          <li class="flex gap-3"><span class="mt-0.5 text-accent">✓</span> Service report after every visit</li>
+        </ul>
+      </div>
+
+      <!-- Monthly (featured) -->
+      <div class="rounded-3xl p-8 shadow-lift relative" style="background:var(--invert-bg); color:var(--invert-text); border:1px solid var(--invert-border);">
+        <span class="absolute -top-3 left-1/2 -translate-x-1/2 rounded-full px-3 py-1 text-[11px] font-bold uppercase tracking-wide" style="background:var(--accent); color:var(--accent-ink);">Most chosen</span>
+        <h3 class="text-lg font-bold" style="color:var(--invert-text);">Monthly Complete</h3>
+        <p class="mt-1 text-sm" style="color:var(--invert-muted);">Full care, fully hands-off.</p>
+        <p class="mt-5 flex items-baseline gap-2"><span class="text-2xl font-extrabold tracking-tight" style="color:var(--invert-text);">Custom quote</span></p>
+        <p class="mt-1 text-sm" style="color:var(--invert-muted);">Priced to your pool</p>
+        <a href="#quote" class="mt-6 block rounded-full px-5 py-3 text-center text-sm font-semibold btn-primary">Choose Monthly</a>
+        <ul class="mt-7 space-y-3 text-[15px]" style="color:var(--invert-muted);">
+          <li class="flex gap-3"><span class="mt-0.5" style="color:var(--accent);">✓</span> Everything in Basic</li>
+          <li class="flex gap-3"><span class="mt-0.5" style="color:var(--accent);">✓</span> Full chemical balancing</li>
+          <li class="flex gap-3"><span class="mt-0.5" style="color:var(--accent);">✓</span> Filter check &amp; backwash</li>
+          <li class="flex gap-3"><span class="mt-0.5" style="color:var(--accent);">✓</span> Equipment inspection</li>
+          <li class="flex gap-3"><span class="mt-0.5" style="color:var(--accent);">✓</span> Priority scheduling</li>
+        </ul>
+      </div>
+
+      <!-- Premium -->
+      <div class="card rounded-3xl p-8 shadow-soft">
+        <h3 class="text-lg font-bold h-ink">Premium</h3>
+        <p class="mt-1 text-sm text-muted">White-glove, total peace of mind.</p>
+        <p class="mt-5 flex items-baseline gap-2"><span class="text-2xl font-extrabold tracking-tight h-ink">Custom quote</span></p>
+        <p class="mt-1 text-sm text-muted">Priced to your pool</p>
+        <a href="#quote" class="mt-6 block rounded-full px-5 py-3 text-center text-sm font-semibold btn-ghost">Choose Premium</a>
+        <ul class="mt-7 space-y-3 text-[15px] text-body">
+          <li class="flex gap-3"><span class="mt-0.5 text-accent">✓</span> Everything in Monthly</li>
+          <li class="flex gap-3"><span class="mt-0.5 text-accent">✓</span> Filter deep clean included</li>
+          <li class="flex gap-3"><span class="mt-0.5 text-accent">✓</span> Minor equipment repairs labor</li>
+          <li class="flex gap-3"><span class="mt-0.5 text-accent">✓</span> Leak monitoring</li>
+          <li class="flex gap-3"><span class="mt-0.5 text-accent">✓</span> Seasonal open &amp; close included</li>
+        </ul>
+      </div>
+    </div>
+    <p class="mt-6 text-center text-xs text-muted">Every quote is free. Final price depends on your pool size &amp; condition.</p>
+  </div>
+</section>
+
+<!-- ============ GALLERY (before/after) ============ -->
+<section id="gallery" class="mx-auto max-w-6xl px-5 py-20 md:py-28">
+  <div class="mx-auto max-w-2xl text-center">
+    <span class="text-sm font-bold uppercase tracking-wider" style="color:var(--accent-dark);">Before &amp; after</span>
+    <h2 class="mt-3 text-3xl font-extrabold tracking-tight h-ink sm:text-4xl">Results you can see</h2>
+    <p class="mt-4 text-lg text-muted">Real Houston pools, from green and cloudy to crystal clear.</p>
+  </div>
+
+  <div class="mt-14 grid gap-6 md:grid-cols-2">
+    <div class="card overflow-hidden rounded-3xl p-3 shadow-soft">
+      <div class="grid grid-cols-2 gap-3">
+        <div class="ph relative aspect-[4/3] rounded-2xl" data-label="Photo BEFORE"><span class="absolute left-3 top-3 rounded-full px-2.5 py-1 text-[11px] font-bold uppercase tracking-wide text-white" style="background:rgba(11,11,15,.7)">Before</span></div>
+        <div class="ph ph-accent relative aspect-[4/3] rounded-2xl" data-label="Photo AFTER"><span class="absolute left-3 top-3 rounded-full px-2.5 py-1 text-[11px] font-bold uppercase tracking-wide" style="background:var(--accent); color:var(--accent-ink)">After</span></div>
+      </div>
+      <p class="px-2 py-3 text-sm font-medium text-body">Green-to-clean recovery · Spring, TX</p>
+    </div>
+    <div class="card overflow-hidden rounded-3xl p-3 shadow-soft">
+      <div class="grid grid-cols-2 gap-3">
+        <div class="ph relative aspect-[4/3] rounded-2xl" data-label="Photo BEFORE"><span class="absolute left-3 top-3 rounded-full px-2.5 py-1 text-[11px] font-bold uppercase tracking-wide text-white" style="background:rgba(11,11,15,.7)">Before</span></div>
+        <div class="ph ph-accent relative aspect-[4/3] rounded-2xl" data-label="Photo AFTER"><span class="absolute left-3 top-3 rounded-full px-2.5 py-1 text-[11px] font-bold uppercase tracking-wide" style="background:var(--accent); color:var(--accent-ink)">After</span></div>
+      </div>
+      <p class="px-2 py-3 text-sm font-medium text-body">Tile &amp; waterline cleanup · Cypress, TX</p>
+    </div>
+    <div class="card overflow-hidden rounded-3xl p-3 shadow-soft">
+      <div class="grid grid-cols-2 gap-3">
+        <div class="ph relative aspect-[4/3] rounded-2xl" data-label="Photo BEFORE"><span class="absolute left-3 top-3 rounded-full px-2.5 py-1 text-[11px] font-bold uppercase tracking-wide text-white" style="background:rgba(11,11,15,.7)">Before</span></div>
+        <div class="ph ph-accent relative aspect-[4/3] rounded-2xl" data-label="Photo AFTER"><span class="absolute left-3 top-3 rounded-full px-2.5 py-1 text-[11px] font-bold uppercase tracking-wide" style="background:var(--accent); color:var(--accent-ink)">After</span></div>
+      </div>
+      <p class="px-2 py-3 text-sm font-medium text-body">Algae treatment · Katy, TX</p>
+    </div>
+    <div class="card overflow-hidden rounded-3xl p-3 shadow-soft">
+      <div class="grid grid-cols-2 gap-3">
+        <div class="ph relative aspect-[4/3] rounded-2xl" data-label="Photo BEFORE"><span class="absolute left-3 top-3 rounded-full px-2.5 py-1 text-[11px] font-bold uppercase tracking-wide text-white" style="background:rgba(11,11,15,.7)">Before</span></div>
+        <div class="ph ph-accent relative aspect-[4/3] rounded-2xl" data-label="Photo AFTER"><span class="absolute left-3 top-3 rounded-full px-2.5 py-1 text-[11px] font-bold uppercase tracking-wide" style="background:var(--accent); color:var(--accent-ink)">After</span></div>
+      </div>
+      <p class="px-2 py-3 text-sm font-medium text-body">Full restoration · Greater Houston</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW IT WORKS ============ -->
+<section style="background:var(--surface);">
+  <div class="mx-auto max-w-6xl px-5 py-20 md:py-28">
+    <div class="mx-auto max-w-2xl text-center">
+      <span class="text-sm font-bold uppercase tracking-wider" style="color:var(--accent-dark);">How it works</span>
+      <h2 class="mt-3 text-3xl font-extrabold tracking-tight h-ink sm:text-4xl">Three steps to a clear pool</h2>
+    </div>
+    <div class="mt-14 grid gap-8 md:grid-cols-3">
+      <div><span class="text-5xl font-extrabold" style="color:var(--accent); opacity:.35;">01</span><h3 class="mt-3 text-xl font-bold h-ink">Get in touch</h3><p class="mt-2 text-[15px] leading-relaxed text-body">Call us or fill out the form. Tell us about your pool and what you need.</p></div>
+      <div><span class="text-5xl font-extrabold" style="color:var(--accent); opacity:.35;">02</span><h3 class="mt-3 text-xl font-bold h-ink">Free quote</h3><p class="mt-2 text-[15px] leading-relaxed text-body">We assess your pool and send a clear, no-obligation quote within 24 hours.</p></div>
+      <div><span class="text-5xl font-extrabold" style="color:var(--accent); opacity:.35;">03</span><h3 class="mt-3 text-xl font-bold h-ink">We take over</h3><p class="mt-2 text-[15px] leading-relaxed text-body">Your crew shows up on schedule. You get clear water and zero hassle.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ REVIEWS ============ -->
+<section id="reviews" style="background:var(--invert-bg);">
+  <div class="mx-auto max-w-6xl px-5 py-20 md:py-28">
+    <div class="mx-auto max-w-2xl text-center">
+      <span class="text-sm font-bold uppercase tracking-wider" style="color:var(--accent);">Reviews</span>
+      <h2 class="mt-3 text-3xl font-extrabold tracking-tight sm:text-4xl" style="color:var(--invert-text);">Houston homeowners love their pools again</h2>
+    </div>
+    <div class="mt-14 grid gap-6 md:grid-cols-3">
+      <figure class="rounded-3xl p-7" style="background:var(--invert-surface); border:1px solid var(--invert-border);">
+        <div class="flex gap-1" style="color:var(--accent);"><svg viewBox="0 0 20 20" class="h-4 w-4" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.86-4.25 4.14 1 5.87L10 15.9l-5.25 2.77 1-5.87L1.5 7.66l5.9-.86z"/></svg><svg viewBox="0 0 20 20" class="h-4 w-4" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.86-4.25 4.14 1 5.87L10 15.9l-5.25 2.77 1-5.87L1.5 7.66l5.9-.86z"/></svg><svg viewBox="0 0 20 20" class="h-4 w-4" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.86-4.25 4.14 1 5.87L10 15.9l-5.25 2.77 1-5.87L1.5 7.66l5.9-.86z"/></svg><svg viewBox="0 0 20 20" class="h-4 w-4" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.86-4.25 4.14 1 5.87L10 15.9l-5.25 2.77 1-5.87L1.5 7.66l5.9-.86z"/></svg><svg viewBox="0 0 20 20" class="h-4 w-4" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.86-4.25 4.14 1 5.87L10 15.9l-5.25 2.77 1-5.87L1.5 7.66l5.9-.86z"/></svg></div>
+        <blockquote class="mt-4 text-[15px] leading-relaxed" style="color:var(--invert-muted);">"[Customer review — describe the result, reliability and why you'd recommend M&amp;T Pool Service.]"</blockquote>
+        <figcaption class="mt-6 flex items-center gap-3"><span class="ph ph-accent h-10 w-10 rounded-full" data-label=""></span><div class="text-sm leading-tight"><p class="font-bold" style="color:var(--invert-text);">[Customer name]</p><p style="color:var(--invert-muted);">Spring, TX</p></div></figcaption>
+      </figure>
+      <figure class="rounded-3xl p-7" style="background:var(--invert-surface); border:1px solid var(--invert-border);">
+        <div class="flex gap-1" style="color:var(--accent);"><svg viewBox="0 0 20 20" class="h-4 w-4" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.86-4.25 4.14 1 5.87L10 15.9l-5.25 2.77 1-5.87L1.5 7.66l5.9-.86z"/></svg><svg viewBox="0 0 20 20" class="h-4 w-4" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.86-4.25 4.14 1 5.87L10 15.9l-5.25 2.77 1-5.87L1.5 7.66l5.9-.86z"/></svg><svg viewBox="0 0 20 20" class="h-4 w-4" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.86-4.25 4.14 1 5.87L10 15.9l-5.25 2.77 1-5.87L1.5 7.66l5.9-.86z"/></svg><svg viewBox="0 0 20 20" class="h-4 w-4" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.86-4.25 4.14 1 5.87L10 15.9l-5.25 2.77 1-5.87L1.5 7.66l5.9-.86z"/></svg><svg viewBox="0 0 20 20" class="h-4 w-4" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.86-4.25 4.14 1 5.87L10 15.9l-5.25 2.77 1-5.87L1.5 7.66l5.9-.86z"/></svg></div>
+        <blockquote class="mt-4 text-[15px] leading-relaxed" style="color:var(--invert-muted);">"[Customer review — describe the result, reliability and why you'd recommend M&amp;T Pool Service.]"</blockquote>
+        <figcaption class="mt-6 flex items-center gap-3"><span class="ph ph-accent h-10 w-10 rounded-full" data-label=""></span><div class="text-sm leading-tight"><p class="font-bold" style="color:var(--invert-text);">[Customer name]</p><p style="color:var(--invert-muted);">Cypress, TX</p></div></figcaption>
+      </figure>
+      <figure class="rounded-3xl p-7" style="background:var(--invert-surface); border:1px solid var(--invert-border);">
+        <div class="flex gap-1" style="color:var(--accent);"><svg viewBox="0 0 20 20" class="h-4 w-4" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.86-4.25 4.14 1 5.87L10 15.9l-5.25 2.77 1-5.87L1.5 7.66l5.9-.86z"/></svg><svg viewBox="0 0 20 20" class="h-4 w-4" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.86-4.25 4.14 1 5.87L10 15.9l-5.25 2.77 1-5.87L1.5 7.66l5.9-.86z"/></svg><svg viewBox="0 0 20 20" class="h-4 w-4" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.86-4.25 4.14 1 5.87L10 15.9l-5.25 2.77 1-5.87L1.5 7.66l5.9-.86z"/></svg><svg viewBox="0 0 20 20" class="h-4 w-4" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.86-4.25 4.14 1 5.87L10 15.9l-5.25 2.77 1-5.87L1.5 7.66l5.9-.86z"/></svg><svg viewBox="0 0 20 20" class="h-4 w-4" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.86-4.25 4.14 1 5.87L10 15.9l-5.25 2.77 1-5.87L1.5 7.66l5.9-.86z"/></svg></div>
+        <blockquote class="mt-4 text-[15px] leading-relaxed" style="color:var(--invert-muted);">"[Customer review — describe the result, reliability and why you'd recommend M&amp;T Pool Service.]"</blockquote>
+        <figcaption class="mt-6 flex items-center gap-3"><span class="ph ph-accent h-10 w-10 rounded-full" data-label=""></span><div class="text-sm leading-tight"><p class="font-bold" style="color:var(--invert-text);">[Customer name]</p><p style="color:var(--invert-muted);">Katy, TX</p></div></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ QUOTE / CONTACT ============ -->
+<section id="quote" class="mx-auto max-w-6xl px-5 py-20 md:py-28">
+  <div class="grid items-center gap-12 rounded-4xl p-7 shadow-soft md:grid-cols-2 md:p-12" style="background:var(--surface);">
+    <div class="max-w-md">
+      <span class="text-sm font-bold uppercase tracking-wider" style="color:var(--accent-dark);">Free quote</span>
+      <h2 class="mt-3 text-3xl font-extrabold tracking-tight h-ink sm:text-4xl">Tell us about your pool</h2>
+      <p class="mt-4 text-lg text-muted">Send your details and we'll call you back within 24 hours with a clear, no-obligation quote.</p>
+      <ul class="mt-7 space-y-3 text-[15px] text-body">
+        <li class="flex items-center gap-3"><span class="flex h-6 w-6 items-center justify-center rounded-full" style="background:var(--accent-soft); color:var(--accent-ink);"><svg viewBox="0 0 24 24" class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span> Free, no obligation</li>
+        <li class="flex items-center gap-3"><span class="flex h-6 w-6 items-center justify-center rounded-full" style="background:var(--accent-soft); color:var(--accent-ink);"><svg viewBox="0 0 24 24" class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span> Reply within 24 hours</li>
+        <li class="flex items-center gap-3"><span class="flex h-6 w-6 items-center justify-center rounded-full" style="background:var(--accent-soft); color:var(--accent-ink);"><svg viewBox="0 0 24 24" class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span> Local, licensed &amp; insured</li>
+      </ul>
+      <a href="tel:+13214049902" class="mt-8 inline-flex items-center gap-2 text-lg font-bold h-ink">
+        <svg viewBox="0 0 24 24" class="h-5 w-5" style="color:var(--accent)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+        (321) 404-9902
+      </a>
+    </div>
+
+    <form class="card rounded-3xl p-6 shadow-soft sm:p-8" onsubmit="event.preventDefault(); this.reset(); document.getElementById('form-ok').classList.remove('hidden');">
+      <div class="space-y-4">
+        <div>
+          <label class="mb-1.5 block text-sm font-semibold h-ink" for="name">Name</label>
+          <input id="name" name="name" type="text" required placeholder="Your name" class="field w-full rounded-xl px-4 py-3 text-[15px]" />
+        </div>
+        <div class="grid grid-cols-2 gap-4">
+          <div>
+            <label class="mb-1.5 block text-sm font-semibold h-ink" for="phone">Phone</label>
+            <input id="phone" name="phone" type="tel" required placeholder="Your phone" class="field w-full rounded-xl px-4 py-3 text-[15px]" />
+          </div>
+          <div>
+            <label class="mb-1.5 block text-sm font-semibold h-ink" for="zip">ZIP code</label>
+            <input id="zip" name="zip" type="text" inputmode="numeric" required placeholder="e.g. 77379" class="field w-full rounded-xl px-4 py-3 text-[15px]" />
+          </div>
+        </div>
+        <div>
+          <label class="mb-1.5 block text-sm font-semibold h-ink" for="size">Pool size</label>
+          <select id="size" name="size" required class="field w-full rounded-xl px-4 py-3 text-[15px]">
+            <option value="" disabled selected>Select an option</option>
+            <option>Small (under 10,000 gal)</option>
+            <option>Medium (10,000–20,000 gal)</option>
+            <option>Large (over 20,000 gal)</option>
+            <option>Not sure</option>
+          </select>
+        </div>
+      </div>
+      <button type="submit" class="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-full px-7 py-3.5 text-base font-semibold shadow-soft transition btn-primary">Get my free quote</button>
+      <p id="form-ok" class="mt-3 hidden text-center text-sm font-semibold" style="color:var(--accent-dark);">Thanks! We'll call you back within 24 hours.</p>
+      <p class="mt-3 text-center text-xs text-muted">By submitting you agree to be contacted by M&amp;T Pool Service about your request.</p>
+    </form>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section id="faq" style="background:var(--surface);">
+  <div class="mx-auto max-w-3xl px-5 py-20 md:py-28">
+    <div class="mx-auto max-w-2xl text-center">
+      <span class="text-sm font-bold uppercase tracking-wider" style="color:var(--accent-dark);">FAQ</span>
+      <h2 class="mt-3 text-3xl font-extrabold tracking-tight h-ink sm:text-4xl">Frequently asked questions</h2>
+    </div>
+    <div class="mt-12 space-y-3">
+      <details class="card group rounded-2xl px-6 py-5 shadow-soft" open>
+        <summary class="flex cursor-pointer list-none items-center justify-between gap-4 text-lg font-semibold h-ink">How soon can you start?
+          <svg class="faq-icon h-5 w-5 flex-shrink-0 transition-transform duration-200" style="color:var(--accent)" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary>
+        <p class="mt-3 text-[15px] leading-relaxed text-body">In most cases we can start service the same week. Request a quote and we'll confirm your first visit fast.</p>
+      </details>
+      <details class="card group rounded-2xl px-6 py-5 shadow-soft">
+        <summary class="flex cursor-pointer list-none items-center justify-between gap-4 text-lg font-semibold h-ink">What areas do you serve?
+          <svg class="faq-icon h-5 w-5 flex-shrink-0 transition-transform duration-200" style="color:var(--accent)" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary>
+        <p class="mt-3 text-[15px] leading-relaxed text-body">We serve Houston and Harris County, including Spring, Cypress and Katy — ZIPs 77379, 77429, 77433 and 77024, plus surrounding areas.</p>
+      </details>
+      <details class="card group rounded-2xl px-6 py-5 shadow-soft">
+        <summary class="flex cursor-pointer list-none items-center justify-between gap-4 text-lg font-semibold h-ink">Is the quote really free?
+          <svg class="faq-icon h-5 w-5 flex-shrink-0 transition-transform duration-200" style="color:var(--accent)" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary>
+        <p class="mt-3 text-[15px] leading-relaxed text-body">Yes — every quote is 100% free and with no obligation. We'll assess your pool and explain exactly what it needs.</p>
+      </details>
+      <details class="card group rounded-2xl px-6 py-5 shadow-soft">
+        <summary class="flex cursor-pointer list-none items-center justify-between gap-4 text-lg font-semibold h-ink">Do I need to be home for service?
+          <svg class="faq-icon h-5 w-5 flex-shrink-0 transition-transform duration-200" style="color:var(--accent)" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary>
+        <p class="mt-3 text-[15px] leading-relaxed text-body">No. As long as we can access your pool area, you don't need to be home. You'll get a service report after every visit.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer style="background:var(--invert-bg); color:var(--invert-text);">
+  <div class="mx-auto max-w-6xl px-5 py-16">
+    <div class="grid gap-10 md:grid-cols-[1.4fr_1fr_1fr]">
+      <div class="max-w-sm">
+        <div class="flex items-center gap-2.5">
+          <span class="flex h-9 w-9 items-center justify-center rounded-xl text-sm font-extrabold" style="background:var(--accent); color:var(--accent-ink);">M&amp;T</span>
+          <span class="text-lg font-extrabold tracking-tight" style="color:var(--invert-text);">M&amp;T Pool Service</span>
+        </div>
+        <p class="mt-4 text-[15px] leading-relaxed" style="color:var(--invert-muted);">Crystal Clear Pools. Expert Care. Local pool maintenance for Houston &amp; Harris County.</p>
+        <a href="#quote" class="mt-6 inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold btn-primary">Free quote</a>
+      </div>
+      <div>
+        <h3 class="text-sm font-bold uppercase tracking-wider" style="color:var(--invert-muted);">Contact</h3>
+        <ul class="mt-4 space-y-2.5 text-[15px]" style="color:var(--invert-muted);">
+          <li><a href="tel:+13214049902" class="transition hover:text-accent">(321) 404-9902</a></li>
+          <li><a href="/cdn-cgi/l/email-protection#721b1c141d321f1c06021d1d1e011700041b11175c111d1f" class="transition hover:text-accent"><span class="__cf_email__" data-cfemail="543d3a323b14393a20243b3b38273126223d37317a373b39">[email&#160;protected]</span></a></li>
+          <li><a href="https://mntpoolservice.com" class="transition hover:text-accent">mntpoolservice.com</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="text-sm font-bold uppercase tracking-wider" style="color:var(--invert-muted);">Service area</h3>
+        <ul class="mt-4 space-y-2.5 text-[15px]" style="color:var(--invert-muted);">
+          <li>Houston &amp; Harris County, TX</li>
+          <li>Spring · Cypress · Katy</li>
+          <li>77379 · 77429 · 77433 · 77024</li>
+        </ul>
+      </div>
+    </div>
+    <div class="mt-12 flex flex-col items-start justify-between gap-3 border-t pt-6 text-sm sm:flex-row sm:items-center" style="border-color:var(--invert-border); color:var(--invert-muted);">
+      <p>© <span id="year"></span> M&amp;T Pool Service. All rights reserved.</p>
+      <p>Licensed &amp; insured · Serving Greater Houston</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ THEME SWITCHER ============ -->
+<div class="theme-switch" role="group" aria-label="Color palette">
+  <span class="lbl">Palette</span>
+  <button data-set="a" aria-pressed="true">A · <span class="swatch-lbl">Classic</span></button>
+  <button data-set="b" aria-pressed="false">B · <span class="swatch-lbl">Aqua</span></button>
+  <button data-set="c" aria-pressed="false">C · <span class="swatch-lbl">Night</span></button>
+</div>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  (function () {
+    var root = document.documentElement;
+    var btns = document.querySelectorAll('.theme-switch button');
+    function apply(t) {
+      root.dataset.theme = t;
+      try { localStorage.setItem('mt-theme', t); } catch (e) {}
+      btns.forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.set === t ? 'true' : 'false'); });
+    }
+    btns.forEach(function (b) { b.addEventListener('click', function () { apply(b.dataset.set); }); });
+    var saved = 'a'; try { saved = localStorage.getItem('mt-theme') || 'a'; } catch (e) {}
+    apply(saved);
+  })();
+</script>
+
+</body>
+</html>

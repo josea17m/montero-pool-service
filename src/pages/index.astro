@@ -4,37 +4,63 @@ import Services from "../sections/Services.astro";
 import Gallery from "../sections/Gallery.astro";
 import Contact from "../sections/Contact.astro";
 import Presentation from "../sections/Presentation.astro";
+import { SITE, AREAS, ADDITIONAL_CITIES } from "../data/site";
+
+const faqs = [
+  {
+    q: "What areas does M&T Pool Service serve?",
+    a: "We serve Richmond, Katy, Sugar Land, Fulshear, West Houston / Mission Bend, Missouri City, Stafford, Rosenberg, Pearland, and surrounding communities in Fort Bend County and Greater Houston, TX.",
+  },
+  {
+    q: "How often should my pool be professionally maintained in Houston, TX?",
+    a: "We recommend weekly service year-round to fight Gulf Coast heat, humidity, pollen, and storm runoff. Every weekly visit includes water chemistry testing, skimming, basket emptying, brushing walls and steps, vacuuming, and an equipment check.",
+  },
+  {
+    q: "How much does weekly pool service cost in Houston and Richmond?",
+    a: "Pricing depends on pool size, screening/tree cover, and service type, with no long-term lock-in contracts. Call or text (321) 404-9902 or email info@mntpoolservice.com for a fast, free quote.",
+  },
+  {
+    q: "Do you offer green-to-clean recovery, acid wash, and pool restoration?",
+    a: "Yes. We recover green or neglected pools with heavy algae shock treatment, filter cleanings, acid washing, tile cleaning, plaster patching, and complete water rebalancing.",
+  },
+  {
+    q: "Can you repair my pool pump, heater, filter, or automation system?",
+    a: "Yes. We diagnose and repair single-speed and variable-speed pumps, motors, gas and electric heaters, PVC plumbing leaks, diverter and check valves, and Pentair, Hayward, or Jandy automation systems.",
+  },
+  {
+    q: "Do you speak Spanish (Hablan Español)?",
+    a: "Yes! Our team provides full bilingual pool service and customer support in both English and Spanish. You can also visit our Spanish page at mntpoolservice.com/es/.",
+  },
+];
 
 const faqSchema = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  "mainEntity": [
-    { "@type": "Question", "name": "What areas does M&T Pool Service serve?", "acceptedAnswer": { "@type": "Answer", "text": "M&T Pool Service serves Houston, Richmond, Sugar Land, Katy, Missouri City, Stafford, Rosenberg, Pearland, and surrounding cities in the Greater Houston area of Texas." } },
-    { "@type": "Question", "name": "How often should I have my pool professionally maintained?", "acceptedAnswer": { "@type": "Answer", "text": "We recommend weekly maintenance. Our plans include water testing, skimming, brushing, vacuuming, and equipment inspection." } },
-    { "@type": "Question", "name": "How much does pool service cost in Houston, TX?", "acceptedAnswer": { "@type": "Answer", "text": "Pricing varies by pool size and service type. Contact us at (321) 404-9902 for a free quote." } },
-    { "@type": "Question", "name": "Do you do acid wash and pool restoration?", "acceptedAnswer": { "@type": "Answer", "text": "Yes! We offer acid wash, tile cleaning, plaster repair, leak detection, and refilling. We restore neglected pools to crystal-clear condition." } },
-    { "@type": "Question", "name": "Can you repair my pool pump or heater?", "acceptedAnswer": { "@type": "Answer", "text": "Absolutely. We repair pumps, heaters, plumbing, automation systems, and valves. Call (321) 404-9902." } },
-  ]
+  mainEntity: faqs.map((item) => ({
+    "@type": "Question",
+    name: item.q,
+    acceptedAnswer: {
+      "@type": "Answer",
+      text: item.a,
+    },
+  })),
 };
 
-const faqs = [
-  { q: "What areas does M&T Pool Service serve?", a: "We serve Houston, Richmond, Sugar Land, Katy, Missouri City, Stafford, Rosenberg, Pearland, and surrounding cities in the Greater Houston area of Texas." },
-  { q: "How often should my pool be professionally maintained?", a: "We recommend weekly service to keep your water balanced and your pool clean year-round. Our plans include water testing, skimming, brushing, vacuuming, and equipment inspection." },
-  { q: "How much does pool service cost in Houston?", a: "Pricing varies by pool size and type of service. Contact us at (321) 404-9902 or info@mntpoolservice.com for a free, no-obligation quote." },
-  { q: "Do you do acid wash and pool restoration?", a: "Yes — we offer full restoration: acid wash, tile cleaning, plaster repair, leak detection, and refilling. We bring neglected pools back to crystal-clear condition." },
-  { q: "Can you repair my pool pump or heater?", a: "Absolutely. We repair pumps, heaters, plumbing, automation systems, and valves. Call (321) 404-9902 and we'll get it running again fast." },
+const alternates = [
+  { hreflang: "en-US", href: `${SITE.url}/` },
+  { hreflang: "es-US", href: `${SITE.url}/es/` },
+  { hreflang: "x-default", href: `${SITE.url}/` },
 ];
-
-const cities = ["Houston, TX","Richmond, TX","Sugar Land, TX","Katy, TX","Missouri City, TX","Stafford, TX","Rosenberg, TX","Pearland, TX"];
 ---
 
 <Layout
-  title="M&T Pool Service | Pool Maintenance & Repair in Houston & Richmond, TX"
-  description="Expert pool maintenance, filter cleaning, pool restoration, and equipment repair in Houston, Richmond, Sugar Land, and Katy, TX. Call (321) 404-9902 for a free quote."
+  title="M&T Pool Service | Pool Maintenance & Repair in Houston, Richmond & Katy, TX"
+  description="Trusted weekly pool maintenance, DE & cartridge filter cleaning, green-to-clean pool restoration, and equipment repair in Richmond, Katy, Sugar Land, Fulshear & Houston, TX. Call (321) 404-9902."
   transparentNav={true}
+  alternates={alternates}
+  extraSchemas={[faqSchema]}
+  preloadHeroImage="/presentation-image.webp"
 >
-  <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
-
   <Presentation />
 
   <main class="flex flex-col w-full">
@@ -51,9 +77,21 @@ const cities = ["Houston, TX","Richmond, TX","Sugar Land, TX","Katy, TX","Missou
               What clients <span class="gradient-text">say.</span>
             </h2>
           </div>
-          <p class="text-gray-500 font-light max-w-sm leading-relaxed">
-            Don't take our word for it — hear from the homeowners we serve every week.
-          </p>
+          <div class="flex flex-col items-start md:items-end gap-3">
+            <p class="text-gray-500 font-light max-w-sm md:text-right leading-relaxed">
+              Don't take our word for it — hear from the Houston, Richmond, Katy, and Sugar Land homeowners we serve every week.
+            </p>
+            <a
+              href={SITE.googleMapsUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              data-track-event="google_maps_click"
+              data-track-location="reviews_section"
+              class="inline-flex items-center gap-2 text-sm font-semibold text-primary hover:text-dark transition-colors"
+            >
+              View our Google Maps profile &amp; reviews ↗
+            </a>
+          </div>
         </div>
         <div class="w-full" data-reveal>
           <script src="https://elfsightcdn.com/platform.js" async></script>
@@ -62,23 +100,57 @@ const cities = ["Houston, TX","Richmond, TX","Sugar Land, TX","Katy, TX","Missou
       </div>
     </section>
 
-    <!-- Service Areas — dark band -->
-    <section class="py-28 px-6 md:px-[5rem] xl:px-[8rem] bg-deep">
+    <!-- Service Areas — dark band with dedicated local landing page links -->
+    <section class="py-28 px-6 md:px-[5rem] xl:px-[8rem] bg-deep" id="service-areas">
       <div class="max-w-6xl mx-auto">
         <div class="flex flex-col md:flex-row gap-6 lg:gap-16 items-start md:items-end justify-between mb-14" data-reveal>
           <div>
             <span class="section-label" style="color:rgba(56,189,248,0.9);background:rgba(56,189,248,0.08);border-color:rgba(56,189,248,0.2)">Service Areas</span>
             <h2 class="mt-5 text-4xl md:text-5xl font-black tracking-tight text-white leading-tight">
-              We come to <span class="gradient-text">you.</span>
+              Serving Greater <span class="gradient-text">Houston &amp; Fort Bend.</span>
             </h2>
           </div>
-          <p class="text-white/40 font-light max-w-sm leading-relaxed">
-            Covering the Greater Houston metro area. Don't see your city? Call us — we probably cover it.
+          <p class="text-white/50 font-light max-w-sm leading-relaxed">
+            Explore our local pool service routes across West Houston and Fort Bend County. Don't see your neighborhood? Call us — we likely cover it.
           </p>
         </div>
-        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3" data-reveal>
-          {cities.map((city, i) => (
-            <div class="flex items-center gap-3 bg-white/5 border border-white/10 rounded-2xl px-5 py-4 hover:bg-white/10 hover:border-white/20 transition-all duration-200" data-reveal data-delay={i * 50}>
+
+        <!-- Primary dedicated city pages -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-6" data-reveal>
+          {AREAS.map((area, i) => (
+            <a
+              href={area.href}
+              data-track-event="area_click"
+              data-track-location="home_areas_grid"
+              class="group flex flex-col justify-between bg-white/5 border border-white/10 rounded-2xl p-6 hover:bg-white/10 hover:border-accent/40 transition-all duration-200"
+              data-reveal
+              data-delay={i * 40}
+            >
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-2">
+                  <div class="flex items-center gap-2.5">
+                    <span class="w-2 h-2 rounded-full flex-shrink-0" style="background:linear-gradient(135deg,#1765CE,#0ea5e9)"></span>
+                    <h3 class="text-lg font-bold text-white group-hover:text-accent transition-colors">
+                      {area.city}, {area.state}
+                    </h3>
+                  </div>
+                  <span class="text-white/40 group-hover:text-accent group-hover:translate-x-1 transition-all text-sm">→</span>
+                </div>
+                <p class="text-xs text-white/50 leading-relaxed">
+                  {area.neighborhoods.slice(0, 4).join(" · ")}
+                </p>
+              </div>
+              <p class="mt-3 text-[11px] font-mono text-white/35">
+                ZIPs: {area.zips.slice(0, 3).join(", ")}
+              </p>
+            </a>
+          ))}
+        </div>
+
+        <!-- Additional surrounding cities -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3" data-reveal>
+          {ADDITIONAL_CITIES.map((city) => (
+            <div class="flex items-center gap-3 bg-white/5 border border-white/10 rounded-xl px-4 py-3">
               <span class="w-1.5 h-1.5 rounded-full flex-shrink-0" style="background:linear-gradient(135deg,#1765CE,#0ea5e9)"></span>
               <span class="text-sm font-medium text-white/70">{city}</span>
             </div>
@@ -88,18 +160,18 @@ const cities = ["Houston, TX","Richmond, TX","Sugar Land, TX","Katy, TX","Missou
     </section>
 
     <!-- FAQ -->
-    <section class="py-28 px-6 md:px-[5rem] xl:px-[8rem] bg-white">
+    <section class="py-28 px-6 md:px-[5rem] xl:px-[8rem] bg-white" id="faq">
       <div class="max-w-4xl mx-auto">
         <div class="text-center mb-16" data-reveal>
           <span class="section-label">FAQ</span>
           <h2 class="mt-5 text-4xl md:text-5xl font-black tracking-tight text-deep">
             Got <span class="gradient-text">questions?</span>
           </h2>
-          <p class="mt-4 text-gray-500 font-light text-lg">Everything you need to know about our pool services.</p>
+          <p class="mt-4 text-gray-500 font-light text-lg">Everything you need to know about our pool services across Houston and Fort Bend County.</p>
         </div>
 
         <div class="flex flex-col gap-3" data-reveal>
-          {faqs.map((item, i) => (
+          {faqs.map((item) => (
             <details data-track-open="faq_open" data-track-label={item.q} class="group bg-[#f7f8fb] border border-gray-100 rounded-2xl overflow-hidden hover:border-primary/20 transition-colors duration-200">
               <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer list-none font-semibold text-deep text-base md:text-lg select-none">
                 {item.q}

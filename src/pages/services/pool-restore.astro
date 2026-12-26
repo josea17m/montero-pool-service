@@ -1,43 +1,91 @@
 ---
 import Layout from "../../layouts/Layout.astro";
+import { SITE, AREAS, SERVICES } from "../../data/site";
 
 const steps = [
   {
     n: "01",
-    title: "Assessment & Draining",
-    desc: "We assess structural damage and safely pump out the water down to the street or natural drain lines.",
+    title: "Pool Assessment & Algae Plan",
+    desc: "We inspect your water, plaster surface, and equipment to determine whether a chemical green-to-clean recovery or a full drain and acid wash is the safest, most cost-effective route.",
     icon: `<path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z" />`,
   },
   {
     n: "02",
-    title: "Acid Washing",
-    desc: "An intense acidic solution strips away tough stains, calcium deposits, and severe algae from the shell.",
+    title: "Acid Washing & Stain Removal",
+    desc: "When needed, we safely drain and apply a controlled acid wash to strip away stubborn algae staining, calcium scale, and mineral discoloration.",
     icon: `<path stroke-linecap="round" stroke-linejoin="round" d="M9.75 3.104v5.714a2.25 2.25 0 0 1-.659 1.591L5 14.5M9.75 3.104c-.251.023-.501.05-.75.082m.75-.082a24.301 24.301 0 0 1 4.5 0m0 0v5.714c0 .597.237 1.17.659 1.591L19.8 15.3M14.25 3.104c.251.023.501.05.75.082M19.8 15.3l-1.57.392A17.93 17.93 0 0 1 12 16.5a17.93 17.93 0 0 1-6.23-.808L4.2 15.3m15.6 0 .05.012c.767.19 1.488.5 2.14.904.3.185.342.603.076.845a9.28 9.28 0 0 1-5.066 3.036V21a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1-.75-.75v-1.127a9.28 9.28 0 0 1-5.066-3.036c-.266-.242-.224-.66.076-.845.652-.404 1.373-.714 2.14-.904l.05-.012" />`,
   },
   {
     n: "03",
-    title: "Tile & Plaster Repair",
-    desc: "We patch structural defects, re-grout missing tiles, and restore the shell integrity where needed.",
+    title: "Tile Cleaning & Plaster Repair",
+    desc: "We remove hard-water scale along the waterline tile and address minor plaster defects or missing grout to restore a clean finish.",
     icon: `<path stroke-linecap="round" stroke-linejoin="round" d="M11.42 15.17 17.25 21A2.652 2.652 0 0 0 21 17.25l-5.877-5.877M11.42 15.17l2.496-3.03c.317-.384.74-.626 1.208-.766M11.42 15.17l-4.655 5.653a2.548 2.548 0 1 1-3.586-3.586l6.837-5.63m5.108-.233c.55-.164 1.163-.188 1.743-.14a4.5 4.5 0 0 0 4.486-6.336l-3.276 3.277a3.004 3.004 0 0 1-2.25-2.25l3.276-3.276a4.5 4.5 0 0 0-6.336 4.486c.091 1.076-.071 2.264-.904 2.95l-.102.085m-1.745 1.437L5.909 7.5H4.5L2.25 3.75l1.5-1.5L7.5 4.5v1.409l4.26 4.26m-1.745 1.437 1.745-1.437m6.615 8.206L15.75 15.75M4.867 19.125h.008v.008h-.008v-.008Z" />`,
   },
   {
     n: "04",
-    title: "Refilling & Shock",
-    desc: "Fresh water is injected back in and we immediately run a high-chlorine hyper-chlorination cycle.",
+    title: "Heavy Shock & Filter Flush",
+    desc: "We run targeted hyper-chlorination, thorough wall brushing, debris vacuuming, and deep filter cleanings to strip dead algae out of the system.",
     icon: `<path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386-1.591 1.591M21 12h-2.25m-.386 6.364-1.591-1.591M12 18.75V21m-4.773-4.227-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0Z" />`,
   },
   {
     n: "05",
-    title: "Polishing & Balancing",
-    desc: "We carefully adjust water chemistry over follow-up visits to cure the plaster and perfect the water.",
+    title: "Water Balancing & Startup",
+    desc: "We fine-tune pH, alkalinity, stabilizer, and calcium hardness over follow-up visits so your newly restored pool stays crystal clear.",
     icon: `<path stroke-linecap="round" stroke-linejoin="round" d="M11.48 3.499a.562.562 0 0 1 1.04 0l2.125 5.111a.563.563 0 0 0 .475.345l5.518.442c.499.04.701.663.321.988l-4.204 3.602a.563.563 0 0 0-.182.557l1.285 5.385a.562.562 0 0 1-.84.61l-4.725-2.885a.562.562 0 0 0-.586 0L6.982 20.54a.562.562 0 0 1-.84-.61l1.285-5.386a.562.562 0 0 0-.182-.557l-4.204-3.602a.562.562 0 0 1 .321-.988l5.518-.442a.563.563 0 0 0 .475-.345L11.48 3.5Z" />`,
   },
 ];
+
+const faqs = [
+  {
+    q: "How long does a green-to-clean pool recovery take?",
+    a: "Most green-to-clean recoveries take 3 to 7 days depending on algae severity, debris on the floor, and filter condition. We check back to brush, vacuum, and clean the filter until the water is clear.",
+  },
+  {
+    q: "Does every green pool need to be drained and acid washed?",
+    a: "Not always. Many algae blooms can be recovered chemically without draining, which is safer in Houston's high water table. We evaluate your pool first and only recommend draining and acid washing when stains or extreme buildup require it.",
+  },
+  {
+    q: "Can I see real before-and-after results of your pool restorations?",
+    a: "Yes — visit our Gallery page to see real green-to-clean transformations we completed for homeowners across Richmond and Greater Houston.",
+  },
+];
+
+const breadcrumbs = [
+  { name: "Home", url: "/" },
+  { name: "Green-to-Clean & Pool Restoration", url: "/services/pool-restore/" },
+];
+
+const serviceSchema = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  name: "Green-to-Clean & Pool Restoration",
+  serviceType: "Green Pool Algae Recovery & Acid Wash Restoration",
+  provider: { "@id": `${SITE.url}/#business` },
+  areaServed: AREAS.map((a) => `${a.city}, ${a.state}`),
+  description:
+    "Green-to-clean pool algae recovery, acid washing, tile cleaning, and plaster restoration in Richmond, Katy, Sugar Land, Fulshear, and Houston, TX.",
+};
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((item) => ({
+    "@type": "Question",
+    name: item.q,
+    acceptedAnswer: { "@type": "Answer", text: item.a },
+  })),
+};
+
+const relatedServices = SERVICES.filter((s) => s.slug !== "pool-restore");
 ---
 
 <Layout
-  title="Pool Restoration & Acid Wash | Houston & Richmond TX | M&T Pool Service"
-  description="Pool restoration, acid wash, tile cleaning, plaster repair, and leak detection in Houston, Richmond, Sugar Land TX. Bring your pool back to life. Call (321) 404-9902."
+  title="Green-to-Clean Pool Recovery & Acid Wash | Richmond, Katy & Houston, TX | M&T Pool Service"
+  description="Fast green-to-clean algae recovery, acid washing, tile cleaning, and neglected pool restoration in Richmond, Katy, Sugar Land, Fulshear, and Houston, TX. Call (321) 404-9902."
+  image="/pool-restore.webp"
+  breadcrumbs={breadcrumbs}
+  extraSchemas={[serviceSchema, faqSchema]}
+  preloadHeroImage="/pool-restore.webp"
 >
   <main class="w-full">
 
@@ -46,7 +94,7 @@ const steps = [
       <div class="absolute top-0 right-0 w-[500px] h-[500px] rounded-full bg-primary/20 blur-[100px] pointer-events-none"></div>
       <div class="absolute bottom-0 left-0 w-[350px] h-[350px] rounded-full bg-accent/15 blur-[80px] pointer-events-none"></div>
       <div class="absolute inset-0">
-        <img src="/pool-restore.webp" alt="Pool Restoration Houston TX" class="w-full h-full object-cover opacity-15" />
+        <img src="/pool-restore.webp" fetchpriority="high" alt="Green to clean pool restoration and acid wash in Houston TX" class="w-full h-full object-cover opacity-20" />
         <div class="absolute inset-0 bg-gradient-to-b from-deep/50 via-deep/60 to-deep"></div>
       </div>
       <div class="relative z-10 text-center px-6 pt-[110px] pb-20 max-w-3xl mx-auto">
@@ -57,11 +105,11 @@ const steps = [
           <span class="opacity-40">/</span>
           <span class="text-accent">Pool Restore</span>
         </div>
-        <h1 class="text-white font-black leading-tight tracking-tight mb-5" style="font-size:clamp(2.5rem,6vw,5rem)">
-          Complete Pool <span class="gradient-text">Restoration</span>
+        <h1 class="text-white font-black leading-tight tracking-tight mb-5" style="font-size:clamp(2.3rem,5.5vw,4.5rem)">
+          Green-to-Clean &amp; <span class="gradient-text">Pool Restoration</span>
         </h1>
-        <p class="text-white/50 text-lg font-light max-w-xl mx-auto leading-relaxed">
-          Bring your old or neglected pool back to its original breathtaking beauty — inside and out.
+        <p class="text-white/65 text-lg font-light max-w-xl mx-auto leading-relaxed">
+          Turn swamp-green or stained pools back into sparkling backyard centerpieces across Richmond, Katy, Sugar Land, Fulshear, and Houston.
         </p>
       </div>
     </section>
@@ -74,12 +122,14 @@ const steps = [
           <h2 class="mt-5 text-3xl md:text-4xl font-black tracking-tight text-deep">
             From green to <span class="gradient-text">pristine</span>
           </h2>
-          <p class="mt-4 text-gray-500 font-light max-w-lg mx-auto">From stain removal to complete resurfacing — our team handles the toughest cases and delivers showroom results.</p>
+          <p class="mt-4 text-gray-500 font-light max-w-xl mx-auto">
+            Whether a Houston storm, pump outage, or vacant property left your pool dark green, we bring it back to clear, balanced, swim-ready condition.
+          </p>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
           {steps.map((s, i) => (
-            <div class="gradient-border bg-white rounded-2xl p-7 shadow-card hover:shadow-card-hover hover:-translate-y-1 transition-all duration-300" data-reveal data-delay={i * 60}>
+            <div class="gradient-border bg-white rounded-2xl p-7 shadow-card hover:shadow-card-hover hover:-translate-y-1 transition-all duration-300" data-reveal data-delay={i * 50}>
               <div class="flex items-start gap-4 mb-4">
                 <span class="text-xs font-bold text-primary/40 font-mono mt-1">{s.n}</span>
                 <div class="w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0" style="background:linear-gradient(135deg,rgba(23,101,206,0.1),rgba(14,165,233,0.1))">
@@ -91,14 +141,65 @@ const steps = [
             </div>
           ))}
 
-          <div class="flex flex-col items-center justify-center text-center rounded-2xl p-7 border-2 border-dashed border-primary/20 hover:border-primary/40 bg-white hover:bg-primary/3 transition-all duration-300" data-reveal data-delay={steps.length * 60}>
+          <div class="flex flex-col items-center justify-center text-center rounded-2xl p-7 border-2 border-dashed border-primary/20 hover:border-primary/40 bg-white hover:bg-primary/3 transition-all duration-300" data-reveal data-delay={steps.length * 50}>
             <div class="w-12 h-12 rounded-2xl mb-4 flex items-center justify-center" style="background:linear-gradient(135deg,#1765CE,#0ea5e9)">
               <svg class="w-5 h-5 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 0 1-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 0 0-1.091-.852H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25Z" />
               </svg>
             </div>
             <p class="font-bold text-deep text-lg mb-1">Evaluate your pool</p>
-            <a href="/#contact-us" data-track-event="quote_click" data-track-location="service_card" data-track-service="pool-restore" class="text-primary text-sm font-semibold underline underline-offset-2 hover:text-dark transition-colors">Call us for an estimate →</a>
+            <a href="/#contact-us" data-track-event="quote_click" data-track-location="service_card" data-track-service="pool-restore" class="text-primary text-sm font-semibold underline underline-offset-2 hover:text-dark transition-colors">Request a free assessment →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Local coverage + FAQ -->
+    <section class="py-20 px-6 md:px-[5rem] xl:px-[8rem] bg-white">
+      <div class="max-w-5xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12">
+        <div>
+          <span class="section-label">Before &amp; After Experts</span>
+          <h2 class="mt-4 text-3xl font-black text-deep">
+            Fast Algae Recovery Across <span class="gradient-text">Fort Bend &amp; Houston</span>
+          </h2>
+          <p class="mt-4 text-gray-600 font-light leading-relaxed">
+            Want to see what's possible? Check out our{" "}
+            <a href="/gallery/" class="text-primary font-semibold hover:underline">Before &amp; After Gallery</a>{" "}
+            for real pools we brought back from dark green to crystal blue. Send us a quick photo on WhatsApp or text for a fast estimate.
+          </p>
+          <div class="mt-6 flex flex-wrap gap-2">
+            {AREAS.map((area) => (
+              <a href={area.href} class="px-3.5 py-2 rounded-full text-xs font-semibold bg-[#f7f8fb] border border-gray-200 text-deep hover:border-primary hover:text-primary transition-colors">
+                Green-to-Clean in {area.city}, {area.state} →
+              </a>
+            ))}
+          </div>
+
+          <div class="mt-8 pt-6 border-t border-gray-100">
+            <p class="text-xs font-semibold uppercase tracking-wider text-gray-400 mb-3">Related Services</p>
+            <div class="flex flex-wrap gap-3">
+              {relatedServices.map((s) => (
+                <a href={s.href} class="text-sm font-semibold text-primary hover:underline">
+                  {s.shortName} →
+                </a>
+              ))}
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <span class="section-label">Common Questions</span>
+          <h2 class="mt-4 text-3xl font-black text-deep mb-6">Restoration FAQ</h2>
+          <div class="flex flex-col gap-3">
+            {faqs.map((item) => (
+              <details class="group bg-[#f7f8fb] border border-gray-100 rounded-2xl overflow-hidden">
+                <summary class="flex items-center justify-between gap-4 px-5 py-4 cursor-pointer list-none font-semibold text-deep text-sm md:text-base select-none">
+                  {item.q}
+                  <span class="flex-shrink-0 w-6 h-6 rounded-full flex items-center justify-center bg-primary/10 text-primary group-open:rotate-45 transition-transform duration-300">+</span>
+                </summary>
+                <p class="px-5 pb-4 text-gray-500 text-sm font-light leading-relaxed">{item.a}</p>
+              </details>
+            ))}
           </div>
         </div>
       </div>
@@ -107,14 +208,14 @@ const steps = [
     <!-- CTA Strip -->
     <section class="py-20 px-6 bg-deep text-center">
       <div class="max-w-2xl mx-auto" data-reveal>
-        <h2 class="text-3xl md:text-4xl font-black text-white mb-4">Pool looking <span class="gradient-text">rough?</span></h2>
-        <p class="text-white/50 font-light mb-8">We restore pools across Houston and Richmond. Let's assess yours — free of charge.</p>
+        <h2 class="text-3xl md:text-4xl font-black text-white mb-4">Pool looking <span class="gradient-text">green or rough?</span></h2>
+        <p class="text-white/60 font-light mb-8">We restore pools across Richmond, Katy, Sugar Land, Fulshear, and Houston. Let's assess yours — free of charge.</p>
         <div class="flex flex-col sm:flex-row gap-4 justify-center">
           <a href="/#contact-us" data-track-event="quote_click" data-track-location="service_cta" data-track-service="pool-restore" class="px-8 py-4 rounded-full font-semibold text-white transition-all duration-300 hover:-translate-y-0.5 hover:shadow-glow" style="background:linear-gradient(135deg,#1765CE,#0ea5e9)">
             Get a Free Assessment
           </a>
-          <a href="tel:+13214049902" data-track-event="call_click" data-track-location="service_cta" data-track-service="pool-restore" class="px-8 py-4 rounded-full font-semibold text-white border border-white/20 bg-white/8 hover:bg-white/15 transition-all duration-300">
-            Call (321) 404-9902
+          <a href={SITE.phoneHref} data-track-event="call_click" data-track-location="service_cta" data-track-service="pool-restore" class="px-8 py-4 rounded-full font-semibold text-white border border-white/20 bg-white/8 hover:bg-white/15 transition-all duration-300">
+            Call {SITE.phoneDisplay}
           </a>
         </div>
       </div>

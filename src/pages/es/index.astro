@@ -1,0 +1,285 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import { SITE, AREAS } from "../../data/site";
+
+const serviciosEs = [
+  {
+    title: "Mantenimiento Semanal de Piscinas",
+    desc: "Prueba y balance químico completo (cloro, pH, alcalinidad, calcio), recolección de hojas, vaciado de canastas, cepillado de paredes/escalones, aspirado y revisión del equipo cada semana.",
+    href: "/services/pool-maintenance/",
+    image: "/pool.webp",
+    alt: "Mantenimiento semanal y limpieza de piscinas en Richmond, Katy y Houston TX",
+  },
+  {
+    title: "Limpieza Profunda de Filtros (DE y Cartucho)",
+    desc: "Desarmado completo del filtro, inspección de cartuchos o rejillas DE, lavado a presión con desengrasante, lubricación de empaques (O-rings) y verificación de presión y flujo.",
+    href: "/services/filter-cleaning/",
+    image: "/filter-beforeafter.webp",
+    alt: "Limpieza de filtros de piscina antes y después en Houston y Sugar Land TX",
+  },
+  {
+    title: "Recuperación de Piscinas Verdes y Lavado con Ácido",
+    desc: "Transformamos piscinas verdes o descuidadas (Green-to-Clean) con choque de cloro, cepillado intensivo, lavado con ácido (acid wash), limpieza de azulejos y balance total del agua.",
+    href: "/services/pool-restore/",
+    image: "/pool-restore.webp",
+    alt: "Recuperación de piscina verde y lavado con ácido en Richmond y Katy TX",
+  },
+  {
+    title: "Reparación de Bombas, Calentadores y Equipos",
+    desc: "Diagnóstico rápido y reparación de bombas, motores, calentadores de gas y eléctricos, fugas en tubería PVC, válvulas y sistemas de automatización Pentair, Hayward y Jandy.",
+    href: "/services/pool-repair/",
+    image: "/pool6.webp",
+    alt: "Reparación de bombas y equipos de piscina en Houston, Katy y Sugar Land TX",
+  },
+];
+
+const faqsEs = [
+  {
+    q: "¿En qué ciudades ofrecen servicio de limpieza y reparación de piscinas?",
+    a: "Atendemos Richmond (Aliana, Pecan Grove, Harvest Green), Katy (Cinco Ranch, Firethorne, Grand Lakes), Sugar Land (First Colony, Riverstone, Greatwood), Fulshear (Cross Creek Ranch, Tamarron), West Houston / Mission Bend, Rosenberg, Missouri City, Stafford y Pearland, TX.",
+  },
+  {
+    q: "¿Cuánto cuesta el mantenimiento semanal de piscinas en Houston y Richmond?",
+    a: "El precio depende del tamaño de la piscina, vegetación cercana y tipo de servicio, sin contratos anuales obligatorios. Llámanos o escríbenos por WhatsApp al (321) 404-9902 para una cotización gratis el mismo día.",
+  },
+  {
+    q: "¿Pueden recuperar mi piscina si está completamente verde?",
+    a: "Sí. Nuestro servicio Green-to-Clean incluye tratamiento de choque contra algas, cepillado profundo, limpieza de filtros y balance químico para dejar el agua cristalina nuevamente en pocos días.",
+  },
+  {
+    q: "¿Reparan bombas, filtros, calentadores y sistemas de sal?",
+    a: "Sí. Trabajamos con las principales marcas como Pentair, Hayward y Jandy: bombas de velocidad variable, motores, calentadores, válvulas con fuga, plomería PVC dañada por heladas y sistemas de sal.",
+  },
+];
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqsEs.map((item) => ({
+    "@type": "Question",
+    name: item.q,
+    acceptedAnswer: {
+      "@type": "Answer",
+      text: item.a,
+    },
+  })),
+};
+
+const alternates = [
+  { hreflang: "es-US", href: `${SITE.url}/es/` },
+  { hreflang: "en-US", href: `${SITE.url}/` },
+  { hreflang: "x-default", href: `${SITE.url}/` },
+];
+
+const breadcrumbs = [
+  { name: "Home", url: "/" },
+  { name: "Español", url: "/es/" },
+];
+---
+
+<Layout
+  title="Servicio y Limpieza de Piscinas en Richmond, Katy, Sugar Land y Houston, TX | M&T Pool Service"
+  description="Limpieza semanal de piscinas, mantenimiento de albercas, limpieza de filtros, recuperación de piscinas verdes y reparación de bombas y equipos en Richmond, Katy, Sugar Land, Fulshear y Houston, TX. Llame al (321) 404-9902."
+  image="/presentation-image.webp"
+  imageAlt="Piscina residencial cristalina mantenida por M&T Pool Service en Houston y Richmond, TX"
+  transparentNav={true}
+  lang="es"
+  alternates={alternates}
+  breadcrumbs={breadcrumbs}
+  extraSchemas={[faqSchema]}
+  preloadHeroImage="/presentation-image.webp"
+>
+  <main class="w-full">
+    <!-- Hero -->
+    <section class="relative min-h-[92dvh] w-full flex items-center justify-center overflow-hidden bg-deep">
+      <div class="absolute top-[-10%] right-[-5%] w-[650px] h-[650px] rounded-full bg-primary/20 blur-[120px] pointer-events-none"></div>
+      <div class="absolute bottom-[-15%] left-[-5%] w-[450px] h-[450px] rounded-full bg-accent/15 blur-[100px] pointer-events-none"></div>
+      <div class="absolute inset-0">
+        <img
+          src="/presentation-image.webp"
+          fetchpriority="high"
+          alt="Servicio y mantenimiento profesional de piscinas en Richmond, Katy y Houston, TX"
+          class="w-full h-full object-cover opacity-20"
+        />
+        <div class="absolute inset-0 bg-gradient-to-b from-deep/60 via-deep/55 to-deep/90"></div>
+      </div>
+
+      <div class="relative z-10 flex flex-col items-center text-center px-6 md:px-12 max-w-5xl mx-auto pt-[90px] pb-16">
+        <div class="inline-flex items-center gap-2 mb-7 px-4 py-2 rounded-full border border-white/15 bg-white/8 text-white/85 text-sm font-medium">
+          <span class="flex h-2 w-2 rounded-full bg-accent animate-pulse"></span>
+          Richmond, Katy, Sugar Land, Fulshear y Houston, TX
+        </div>
+
+        <h1 class="text-white font-black leading-[1.06] tracking-tight mb-6" style="font-size:clamp(2.3rem,6.5vw,5rem)">
+          Servicio y Limpieza de <span class="gradient-text">Piscinas</span><br/>
+          en Houston y <span class="gradient-text">Richmond, TX.</span>
+        </h1>
+
+        <p class="text-white/65 text-lg md:text-xl font-light max-w-2xl leading-relaxed mb-10">
+          Mantenimiento semanal sin contratos, limpieza de filtros, recuperación de piscinas verdes y reparación de bombas, calentadores y equipos. Atención directa en español.
+        </p>
+
+        <div class="flex flex-col sm:flex-row gap-4">
+          <a
+            href="#contacto"
+            data-track-event="quote_click"
+            data-track-location="es_hero"
+            class="px-8 py-4 rounded-full font-semibold text-base text-white transition-all duration-300 hover:-translate-y-0.5"
+            style="background:linear-gradient(135deg,#1765CE,#0ea5e9);box-shadow:0 0 40px rgba(23,101,206,0.4)"
+          >
+            Pedir Cotización Gratis
+          </a>
+          <a
+            href={SITE.whatsappHref}
+            target="_blank"
+            rel="noopener noreferrer"
+            data-track-event="whatsapp_click"
+            data-track-location="es_hero"
+            class="px-8 py-4 rounded-full font-semibold text-base text-white transition-all duration-300 hover:-translate-y-0.5"
+            style="background:#25D366"
+          >
+            WhatsApp {SITE.phoneDisplay}
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Servicios -->
+    <section class="py-24 px-6 md:px-[5rem] xl:px-[8rem] bg-[#f7f8fb]" id="servicios">
+      <div class="max-w-6xl mx-auto">
+        <div class="mb-14">
+          <span class="section-label">Nuestros Servicios</span>
+          <h2 class="mt-4 text-3xl md:text-5xl font-black text-deep">
+            Todo lo que tu piscina <span class="gradient-text">necesita.</span>
+          </h2>
+          <p class="mt-4 text-gray-500 font-light max-w-xl text-lg">
+            Cuidamos tu agua y tu equipo todo el año contra el calor de Texas, las lluvias fuertes y las heladas de invierno.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          {serviciosEs.map((s) => (
+            <div class="gradient-border bg-white rounded-2xl overflow-hidden shadow-card flex flex-col">
+              <div class="h-52 overflow-hidden">
+                <img loading="lazy" width="600" height="400" src={s.image} alt={s.alt} class="w-full h-full object-cover" />
+              </div>
+              <div class="p-8 flex flex-col flex-1 justify-between">
+                <div>
+                  <h3 class="text-xl font-bold text-deep mb-2">{s.title}</h3>
+                  <p class="text-gray-500 text-sm font-light leading-relaxed">{s.desc}</p>
+                </div>
+                <a href={s.href} class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-primary hover:underline">
+                  Ver detalles del servicio →
+                </a>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- Áreas -->
+    <section class="py-24 px-6 md:px-[5rem] xl:px-[8rem] bg-deep text-white" id="areas">
+      <div class="max-w-6xl mx-auto">
+        <div class="mb-12">
+          <span class="section-label" style="color:rgba(56,189,248,0.9);background:rgba(56,189,248,0.08);border-color:rgba(56,189,248,0.2)">Áreas de Servicio</span>
+          <h2 class="mt-4 text-3xl md:text-5xl font-black">
+            Rutas Semanales en <span class="gradient-text">Houston y Fort Bend</span>
+          </h2>
+          <p class="mt-4 text-white/55 font-light max-w-2xl">
+            Atendemos casas en Richmond, Katy, Sugar Land, Fulshear, West Houston / Mission Bend, Rosenberg, Missouri City, Stafford y Pearland.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          {AREAS.map((area) => (
+            <a href={area.href} class="bg-white/5 border border-white/10 rounded-2xl p-6 hover:bg-white/10 hover:border-accent/40 transition-all">
+              <h3 class="text-lg font-bold text-white mb-1">{area.city}, {area.state} →</h3>
+              <p class="text-xs text-white/50">{area.neighborhoods.slice(0, 4).join(" · ")}</p>
+              <p class="mt-2 text-[11px] font-mono text-white/35">ZIPs: {area.zips.slice(0, 3).join(", ")}</p>
+            </a>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ en Español -->
+    <section class="py-24 px-6 md:px-[5rem] xl:px-[8rem] bg-white">
+      <div class="max-w-4xl mx-auto">
+        <div class="text-center mb-12">
+          <span class="section-label">Preguntas Frecuentes</span>
+          <h2 class="mt-4 text-3xl md:text-4xl font-black text-deep">
+            Dudas <span class="gradient-text">comunes</span>
+          </h2>
+        </div>
+
+        <div class="flex flex-col gap-3">
+          {faqsEs.map((item) => (
+            <details class="group bg-[#f7f8fb] border border-gray-100 rounded-2xl overflow-hidden">
+              <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer list-none font-semibold text-deep text-base select-none">
+                {item.q}
+                <span class="flex-shrink-0 w-6 h-6 rounded-full flex items-center justify-center bg-primary/10 text-primary group-open:rotate-45 transition-transform duration-300">+</span>
+              </summary>
+              <p class="px-6 pb-5 text-gray-500 font-light leading-relaxed text-sm md:text-base">{item.a}</p>
+            </details>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto en Español -->
+    <section class="py-24 px-6 md:px-[5rem] xl:px-[8rem] bg-[#f7f8fb]" id="contacto">
+      <div class="max-w-4xl mx-auto bg-white rounded-3xl border border-gray-100 shadow-card p-8 md:p-12 text-center">
+        <span class="section-label">Cotización Gratis</span>
+        <h2 class="mt-4 text-3xl md:text-4xl font-black text-deep">
+          Hablemos de tu <span class="gradient-text">piscina hoy</span>
+        </h2>
+        <p class="mt-3 text-gray-500 font-light max-w-xl mx-auto mb-8">
+          Escríbenos por WhatsApp, llámanos o envíanos una foto de tu piscina o equipo. Respondemos el mismo día.
+        </p>
+
+        <div class="flex flex-col sm:flex-row gap-4 justify-center mb-8">
+          <a
+            href={SITE.phoneHref}
+            data-track-event="call_click"
+            data-track-location="es_contact"
+            class="px-8 py-4 rounded-full font-semibold text-white transition-all duration-300 hover:-translate-y-0.5 hover:shadow-glow"
+            style="background:linear-gradient(135deg,#1765CE,#0ea5e9)"
+          >
+            Llamar {SITE.phoneDisplay}
+          </a>
+          <a
+            href={SITE.whatsappHref}
+            target="_blank"
+            rel="noopener noreferrer"
+            data-track-event="whatsapp_click"
+            data-track-location="es_contact"
+            class="px-8 py-4 rounded-full font-semibold text-white transition-all duration-300 hover:-translate-y-0.5"
+            style="background:#25D366"
+          >
+            Enviar WhatsApp
+          </a>
+          <a
+            href={SITE.googleMapsUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            data-track-event="google_maps_click"
+            data-track-location="es_contact"
+            class="px-8 py-4 rounded-full font-semibold text-primary border border-primary/25 hover:bg-primary/5 transition-colors"
+          >
+            Ver en Google Maps ↗
+          </a>
+        </div>
+
+        <p class="text-sm text-gray-400">
+          Horario: Lunes a Viernes 7:00 AM – 6:00 PM · Sábado 9:00 AM – 5:00 PM ·{" "}
+          <a href={`mailto:${SITE.email}`} class="text-primary hover:underline">{SITE.email}</a>
+        </p>
+      </div>
+    </section>
+  </main>
+</Layout>
+
+<style>
+  .bg-white\/8 { background: rgba(255,255,255,0.08); }
+</style>

@@ -1,80 +1,156 @@
 ---
 import Navbar from "../components/Navbar.astro";
 import Footer from "../sections/Footer.astro";
+import { SITE, SERVICES } from "../data/site";
+
+interface AlternateLink {
+  hreflang: string;
+  href: string;
+}
+
+interface BreadcrumbItem {
+  name: string;
+  url: string;
+}
 
 interface Props {
   title?: string;
   description?: string;
   image?: string;
+  imageAlt?: string;
   transparentNav?: boolean;
+  lang?: "en" | "es";
+  noindex?: boolean;
+  alternates?: AlternateLink[];
+  breadcrumbs?: BreadcrumbItem[];
+  extraSchemas?: Record<string, unknown>[];
+  preloadHeroImage?: string;
 }
 
-const SITE_URL = "https://mntpoolservice.com";
-
 const {
-  title = "M&T Pool Service | Houston & Richmond, TX",
-  description = "Professional pool maintenance, filter cleaning, pool restoration, and equipment repair in Houston, Richmond, Sugar Land, and Katy, TX. Call (321) 404-9902 for a free quote.",
-  image = "/logo.png",
+  title = "M&T Pool Service | Pool Maintenance & Repair in Houston, Richmond & Katy, TX",
+  description = "Professional weekly pool maintenance, filter cleaning, green-to-clean pool restoration, and equipment repair in Richmond, Katy, Sugar Land, Fulshear, and Houston, TX. Call (321) 404-9902 for a free quote.",
+  image = "/presentation-image.webp",
+  imageAlt = "Crystal clear residential swimming pool serviced by M&T Pool Service in Greater Houston, TX",
   transparentNav = false,
+  lang = "en",
+  noindex = false,
+  alternates = [],
+  breadcrumbs = [],
+  extraSchemas = [],
+  preloadHeroImage,
 } = Astro.props;
 
-const canonicalURL = new URL(Astro.url.pathname, SITE_URL).toString();
-const ogImage = new URL(image, SITE_URL).toString();
+const rawPath = Astro.url.pathname;
+const normalizedPath =
+  rawPath === "/" ? "/" : rawPath.endsWith("/") ? rawPath : `${rawPath}/`;
+const canonicalURL = new URL(normalizedPath, SITE.url).toString();
+const ogImage = new URL(image, SITE.url).toString();
+const logoUrl = new URL("/logo.png", SITE.url).toString();
+
 const DEFAULT_UMAMI_WEBSITE_ID = "eeb218a6-dbb7-4a0f-9cc7-31dfe9b6e5e0";
 const umamiWebsiteId = (
   import.meta.env.PUBLIC_UMAMI_WEBSITE_ID ??
   process.env.PUBLIC_UMAMI_WEBSITE_ID ??
   DEFAULT_UMAMI_WEBSITE_ID
 ).trim();
-const isPreviewBuild = Boolean(process.env.CONTEXT && process.env.CONTEXT !== "production");
+const isPreviewBuild = Boolean(
+  process.env.CONTEXT && process.env.CONTEXT !== "production",
+);
 
 const localBusinessSchema = {
   "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "@id": SITE_URL,
-  "name": "M&T Pool Service",
-  "alternateName": ["MNT Pool Service", "Montero Pool Service", "M and T Pool Service"],
-  "description": "Professional pool maintenance, filter cleaning, pool restoration, and equipment repair serving Houston, Richmond, Sugar Land, Katy, and surrounding areas in Texas.",
-  "url": SITE_URL,
-  "telephone": "+13214049902",
-  "email": "info@mntpoolservice.com",
-  "image": ogImage,
-  "priceRange": "$$",
-  "address": {
+  "@type": ["HomeAndConstructionBusiness", "LocalBusiness"],
+  "@id": `${SITE.url}/#business`,
+  name: SITE.name,
+  alternateName: [...SITE.alternateNames],
+  description:
+    "Residential weekly pool maintenance, cartridge and DE filter cleaning, green-to-clean pool restoration, and pool equipment repair serving Richmond, Katy, Sugar Land, Fulshear, Mission Bend, and Greater Houston, TX.",
+  url: `${SITE.url}/`,
+  telephone: "+1-321-404-9902",
+  email: SITE.email,
+  image: ogImage,
+  logo: logoUrl,
+  priceRange: "$$",
+  hasMap: SITE.googleMapsUrl,
+  sameAs: [SITE.googleMapsUrl],
+  knowsLanguage: ["English", "Spanish"],
+  address: {
     "@type": "PostalAddress",
-    "addressLocality": "Richmond",
-    "addressRegion": "TX",
-    "addressCountry": "US"
+    addressLocality: "Houston",
+    addressRegion: "TX",
+    postalCode: "77083",
+    addressCountry: "US",
   },
-  "geo": { "@type": "GeoCoordinates", "latitude": 29.5819, "longitude": -95.7602 },
-  "areaServed": [
-    { "@type": "City", "name": "Richmond" },
-    { "@type": "City", "name": "Houston" },
-    { "@type": "City", "name": "Sugar Land" },
-    { "@type": "City", "name": "Katy" },
-    { "@type": "City", "name": "Missouri City" },
-    { "@type": "City", "name": "Stafford" },
-    { "@type": "City", "name": "Rosenberg" },
-    { "@type": "City", "name": "Pearland" }
+  geo: {
+    "@type": "GeoCoordinates",
+    latitude: SITE.geo.latitude,
+    longitude: SITE.geo.longitude,
+  },
+  areaServed: [
+    { "@type": "City", name: "Richmond", addressRegion: "TX" },
+    { "@type": "City", name: "Katy", addressRegion: "TX" },
+    { "@type": "City", name: "Sugar Land", addressRegion: "TX" },
+    { "@type": "City", name: "Fulshear", addressRegion: "TX" },
+    { "@type": "City", name: "Houston", addressRegion: "TX" },
+    { "@type": "City", name: "Mission Bend", addressRegion: "TX" },
+    { "@type": "City", name: "Missouri City", addressRegion: "TX" },
+    { "@type": "City", name: "Stafford", addressRegion: "TX" },
+    { "@type": "City", name: "Rosenberg", addressRegion: "TX" },
+    { "@type": "City", name: "Pearland", addressRegion: "TX" },
   ],
-  "openingHoursSpecification": [
-    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "07:00", "closes": "18:00" },
-    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "17:00" }
+  openingHoursSpecification: [
+    {
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      opens: "07:00",
+      closes: "18:00",
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: "Saturday",
+      opens: "09:00",
+      closes: "17:00",
+    },
   ],
-  "hasOfferCatalog": {
+  hasOfferCatalog: {
     "@type": "OfferCatalog",
-    "name": "Pool Services",
-    "itemListElement": [
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Weekly Pool Maintenance", "description": "Complete weekly pool maintenance including water chemistry testing, skimming, brushing, vacuuming, and equipment inspection." } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Pool Filter Cleaning", "description": "Deep filter cleaning and maintenance including disassembly, pressure washing, O-ring lubrication, and system verification." } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Pool Restoration & Acid Wash", "description": "Full pool restoration: acid washing, tile cleaning, plaster repair, leak detection, and pool refilling." } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Pool Equipment Repair", "description": "Expert repair of pool pumps, heaters, plumbing, automation systems, and valves." } }
-    ]
-  }
+    name: "Pool Services",
+    itemListElement: SERVICES.map((service) => ({
+      "@type": "Offer",
+      url: new URL(service.href, SITE.url).toString(),
+      itemOffered: {
+        "@type": "Service",
+        name: service.name,
+        description: service.description,
+      },
+    })),
+  },
 };
+
+const breadcrumbSchema =
+  breadcrumbs.length > 0
+    ? {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        itemListElement: breadcrumbs.map((crumb, index) => ({
+          "@type": "ListItem",
+          position: index + 1,
+          name: crumb.name,
+          item: new URL(crumb.url, SITE.url).toString(),
+        })),
+      }
+    : null;
+
+const allSchemas = [
+  localBusinessSchema,
+  ...(breadcrumbSchema ? [breadcrumbSchema] : []),
+  ...extraSchemas,
+];
 ---
 
-<html lang="en">
+<!doctype html>
+<html lang={lang}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -82,17 +158,35 @@ const localBusinessSchema = {
 
     <title>{title}</title>
     <meta name="description" content={description} />
-    <meta name="author" content="M&T Pool Service" />
-    <meta name="keywords" content="pool service Houston TX, pool maintenance Richmond TX, pool cleaning Houston, pool repair Houston, filter cleaning pool, acid wash pool Houston, pool restoration Texas, pool service near me" />
+    <meta name="author" content={SITE.name} />
+    <meta
+      name="robots"
+      content={noindex
+        ? "noindex, follow"
+        : "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"}
+    />
     <link rel="canonical" href={canonicalURL} />
-    <link rel="icon" type="image/svg+xml" href="/favicon.ico" />
+
+    {alternates.map((alt) => (
+      <link rel="alternate" hreflang={alt.hreflang} href={alt.href} />
+    ))}
+
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="icon" type="image/png" href="/logo.png" />
+    <link rel="apple-touch-icon" href="/logo.png" />
+
+    {preloadHeroImage && (
+      <link rel="preload" as="image" href={preloadHeroImage} fetchpriority="high" />
+    )}
 
     <meta property="og:type" content="website" />
+    <meta property="og:locale" content={lang === "es" ? "es_US" : "en_US"} />
     <meta property="og:url" content={canonicalURL} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:image" content={ogImage} />
-    <meta property="og:site_name" content="M&T Pool Service" />
+    <meta property="og:image:alt" content={imageAlt} />
+    <meta property="og:site_name" content={SITE.name} />
 
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={title} />
@@ -100,25 +194,31 @@ const localBusinessSchema = {
     <meta name="twitter:image" content={ogImage} />
 
     <meta name="geo.region" content="US-TX" />
-    <meta name="geo.placename" content="Richmond, TX" />
-    <meta name="geo.position" content="29.5819;-95.7602" />
+    <meta name="geo.placename" content="Houston, Richmond, Katy, Sugar Land, TX" />
+    <meta name="geo.position" content={`${SITE.geo.latitude};${SITE.geo.longitude}`} />
+    <meta name="ICBM" content={`${SITE.geo.latitude}, ${SITE.geo.longitude}`} />
 
-    <!-- Inter font -->
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Fredoka:wght@300..700&display=swap" rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Fredoka:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
 
     <meta name="generator" content={Astro.generator} />
-    <script type="application/ld+json" set:html={JSON.stringify(localBusinessSchema)} />
+    {allSchemas.map((schema) => (
+      <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+    ))}
   </head>
   <body
     data-transparent-nav={transparentNav ? "true" : "false"}
     data-umami-id={umamiWebsiteId || undefined}
     data-analytics-disabled={isPreviewBuild ? "1" : undefined}
   >
-    <Navbar />
+    <Navbar lang={lang} />
     <slot />
-    <Footer />
+    <Footer lang={lang} />
 
     <!-- Analytics (Umami Cloud, cookieless, real users only) -->
     <script>
@@ -126,22 +226,38 @@ const localBusinessSchema = {
       initAnalytics();
     </script>
 
-    <!-- Scroll reveal system -->
+    <!-- Progressive scroll reveal: content stays visible by default for crawlers & no-JS -->
     <script>
-      const observer = new IntersectionObserver(
-        (entries) => {
-          entries.forEach((entry) => {
-            if (entry.isIntersecting) {
-              const delay = (entry.target as HTMLElement).dataset.delay ?? '0';
-              setTimeout(() => {
-                entry.target.classList.add('in-view');
-              }, parseInt(delay));
-            }
-          });
-        },
-        { threshold: 0.08, rootMargin: '0px 0px -40px 0px' }
-      );
-      document.querySelectorAll('[data-reveal]').forEach((el) => observer.observe(el));
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const revealEls = Array.from(document.querySelectorAll<HTMLElement>('[data-reveal]'));
+
+      if (!prefersReducedMotion && 'IntersectionObserver' in window && revealEls.length > 0) {
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                const target = entry.target as HTMLElement;
+                const delay = parseInt(target.dataset.delay ?? '0', 10);
+                window.setTimeout(() => {
+                  target.classList.add('in-view');
+                }, Number.isFinite(delay) ? delay : 0);
+                observer.unobserve(target);
+              }
+            });
+          },
+          { threshold: 0.05, rootMargin: '0px 0px -24px 0px' }
+        );
+
+        revealEls.forEach((el) => {
+          const rect = el.getBoundingClientRect();
+          if (rect.top < window.innerHeight * 0.95) {
+            el.classList.add('in-view');
+          } else {
+            el.classList.add('reveal-ready');
+            observer.observe(el);
+          }
+        });
+      }
     </script>
   </body>
 </html>
@@ -169,23 +285,23 @@ const localBusinessSchema = {
     -moz-osx-font-smoothing: grayscale;
   }
 
-  /* ── Scroll reveal ── */
-  [data-reveal] {
+  /* ── Progressive Scroll Reveal (visible by default for crawlers & LCP) ── */
+  [data-reveal].reveal-ready {
     opacity: 0;
-    transform: translateY(28px);
-    transition: opacity 0.75s cubic-bezier(0.16,1,0.3,1),
-                transform 0.75s cubic-bezier(0.16,1,0.3,1);
+    transform: translateY(24px);
+    transition: opacity 0.65s cubic-bezier(0.16,1,0.3,1),
+                transform 0.65s cubic-bezier(0.16,1,0.3,1);
   }
-  [data-reveal="left"] {
-    transform: translateX(-28px);
+  [data-reveal="left"].reveal-ready {
+    transform: translateX(-24px);
   }
-  [data-reveal="right"] {
-    transform: translateX(28px);
+  [data-reveal="right"].reveal-ready {
+    transform: translateX(24px);
   }
-  [data-reveal="scale"] {
-    transform: scale(0.92);
+  [data-reveal="scale"].reveal-ready {
+    transform: scale(0.94);
   }
-  [data-reveal].in-view {
+  [data-reveal].reveal-ready.in-view {
     opacity: 1;
     transform: none;
   }
@@ -216,6 +332,7 @@ const localBusinessSchema = {
     mask-composite: exclude;
     opacity: 0;
     transition: opacity 0.3s ease;
+    pointer-events: none;
   }
   .gradient-border:hover::before {
     opacity: 1;

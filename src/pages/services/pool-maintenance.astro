@@ -1,43 +1,91 @@
 ---
 import Layout from "../../layouts/Layout.astro";
+import { SITE, AREAS, SERVICES } from "../../data/site";
 
 const steps = [
   {
     n: "01",
-    title: "Water Testing",
-    desc: "We test chlorine, pH, alkalinity, and calcium levels to perfectly balance your pool chemistry.",
+    title: "Water Chemistry Testing & Balancing",
+    desc: "We test and balance free chlorine, pH, total alkalinity, cyanuric acid (stabilizer), and calcium hardness every week to prevent algae and protect your plaster and equipment.",
     icon: `<path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z" />`,
   },
   {
     n: "02",
-    title: "Skimming & Baskets",
-    desc: "We remove all floating debris from the surface and empty the skimmer and pump baskets.",
+    title: "Skimming & Basket Clearing",
+    desc: "We net floating leaves and pollen off the surface and empty all skimmer, pump, and cleaner baskets so your circulation stays strong.",
     icon: `<path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6A2.25 2.25 0 0 1 6 3.75h2.25A2.25 2.25 0 0 1 10.5 6v2.25a2.25 2.25 0 0 1-2.25 2.25H6a2.25 2.25 0 0 1-2.25-2.25V6ZM3.75 15.75A2.25 2.25 0 0 1 6 13.5h2.25a2.25 2.25 0 0 1 2.25 2.25V18a2.25 2.25 0 0 1-2.25 2.25H6A2.25 2.25 0 0 1 3.75 18v-2.25ZM13.5 6a2.25 2.25 0 0 1 2.25-2.25H18A2.25 2.25 0 0 1 20.25 6v2.25A2.25 2.25 0 0 1 18 10.5h-2.25a2.25 2.25 0 0 1-2.25-2.25V6ZM13.5 15.75a2.25 2.25 0 0 1 2.25-2.25H18a2.25 2.25 0 0 1 2.25 2.25V18A2.25 2.25 0 0 1 18 20.25h-2.25A2.25 2.25 0 0 1 13.5 18v-2.25Z" />`,
   },
   {
     n: "03",
-    title: "Brushing",
-    desc: "We scrub walls, steps, and benches to prevent algae buildup and keep the finish looking sharp.",
+    title: "Brushing Walls, Steps & Tile",
+    desc: "We brush walls, steps, tanning ledges, and benches to dislodge early algae spores and prevent waterline calcium buildup.",
     icon: `<path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904 9 18.75l-.813-2.846a4.5 4.5 0 0 0-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 0 0 3.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 0 0 3.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 0 0-3.09 3.09Z" />`,
   },
   {
     n: "04",
-    title: "Vacuuming",
-    desc: "We carefully vacuum the pool floor to remove dirt, sand, and debris the skimmer can't reach.",
+    title: "Floor Vacuuming",
+    desc: "We vacuum settled dirt, sand, and heavy storm debris from the pool floor to keep your water sparkling clean.",
     icon: `<path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386-1.591 1.591M21 12h-2.25m-.386 6.364-1.591-1.591M12 18.75V21m-4.773-4.227-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0Z" />`,
   },
   {
     n: "05",
-    title: "Equipment Check",
-    desc: "We inspect the pump, filter, and plumbing lines to make sure everything is running efficiently.",
+    title: "Equipment & Filter Pressure Check",
+    desc: "We inspect your pump, filter pressure gauge, salt cell, timers, and plumbing pad every visit to catch leaks or wear before they turn into expensive breakdowns.",
     icon: `<path stroke-linecap="round" stroke-linejoin="round" d="M11.42 15.17 17.25 21A2.652 2.652 0 0 0 21 17.25l-5.877-5.877M11.42 15.17l2.496-3.03c.317-.384.74-.626 1.208-.766M11.42 15.17l-4.655 5.653a2.548 2.548 0 1 1-3.586-3.586l6.837-5.63m5.108-.233c.55-.164 1.163-.188 1.743-.14a4.5 4.5 0 0 0 4.486-6.336l-3.276 3.277a3.004 3.004 0 0 1-2.25-2.25l3.276-3.276a4.5 4.5 0 0 0-6.336 4.486c.091 1.076-.071 2.264-.904 2.95l-.102.085m-1.745 1.437L5.909 7.5H4.5L2.25 3.75l1.5-1.5L7.5 4.5v1.409l4.26 4.26m-1.745 1.437 1.745-1.437m6.615 8.206L15.75 15.75M4.867 19.125h.008v.008h-.008v-.008Z" />`,
   },
 ];
+
+const faqs = [
+  {
+    q: "Do I need weekly pool maintenance during winter in Houston, TX?",
+    a: "Yes. Houston winters stay mild enough for algae to grow while leaves drop heavily, and sudden Texas freezes can crack pumps and pipes if water chemistry and freeze-protection controls aren't monitored.",
+  },
+  {
+    q: "Do you service both chlorine and saltwater pools?",
+    a: "Yes. We maintain traditional chlorine pools as well as saltwater systems, checking salt levels, stabilizer, and cell condition during routine care.",
+  },
+  {
+    q: "Do you lock homeowners into annual contracts?",
+    a: "No. We offer straightforward month-to-month weekly pool service across Richmond, Katy, Sugar Land, Fulshear, and Houston without long-term lock-in contracts.",
+  },
+];
+
+const breadcrumbs = [
+  { name: "Home", url: "/" },
+  { name: "Weekly Pool Maintenance", url: "/services/pool-maintenance/" },
+];
+
+const serviceSchema = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  name: "Weekly Pool Maintenance",
+  serviceType: "Swimming Pool Cleaning & Maintenance",
+  provider: { "@id": `${SITE.url}/#business` },
+  areaServed: AREAS.map((a) => `${a.city}, ${a.state}`),
+  description:
+    "Weekly residential pool maintenance in Richmond, Katy, Sugar Land, Fulshear, and Houston, TX including water testing, chemical balancing, skimming, brushing, vacuuming, and equipment checks.",
+};
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((item) => ({
+    "@type": "Question",
+    name: item.q,
+    acceptedAnswer: { "@type": "Answer", text: item.a },
+  })),
+};
+
+const relatedServices = SERVICES.filter((s) => s.slug !== "pool-maintenance");
 ---
 
 <Layout
-  title="Weekly Pool Maintenance Service | Houston & Richmond TX | M&T Pool Service"
-  description="Professional weekly pool maintenance in Houston, Richmond, Sugar Land, and Katy TX. Water testing, skimming, brushing, vacuuming, and equipment inspection. Call (321) 404-9902."
+  title="Weekly Pool Maintenance in Richmond, Katy, Sugar Land & Houston, TX | M&T Pool Service"
+  description="Reliable weekly pool cleaning and maintenance in Richmond, Katy, Sugar Land, Fulshear, and Houston, TX. Chemical balancing, skimming, brushing, vacuuming, and equipment checks. Call (321) 404-9902."
+  image="/pool.webp"
+  breadcrumbs={breadcrumbs}
+  extraSchemas={[serviceSchema, faqSchema]}
+  preloadHeroImage="/pool.webp"
 >
   <main class="w-full">
 
@@ -46,7 +94,7 @@ const steps = [
       <div class="absolute top-0 right-0 w-[500px] h-[500px] rounded-full bg-primary/20 blur-[100px] pointer-events-none"></div>
       <div class="absolute bottom-0 left-0 w-[350px] h-[350px] rounded-full bg-accent/15 blur-[80px] pointer-events-none"></div>
       <div class="absolute inset-0">
-        <img src="/pool.webp" alt="Pool Maintenance Houston TX" class="w-full h-full object-cover opacity-15" />
+        <img src="/pool.webp" fetchpriority="high" alt="Weekly pool maintenance in Richmond and Houston TX" class="w-full h-full object-cover opacity-20" />
         <div class="absolute inset-0 bg-gradient-to-b from-deep/50 via-deep/60 to-deep"></div>
       </div>
       <div class="relative z-10 text-center px-6 pt-[110px] pb-20 max-w-3xl mx-auto">
@@ -57,11 +105,11 @@ const steps = [
           <span class="opacity-40">/</span>
           <span class="text-accent">Maintenance</span>
         </div>
-        <h1 class="text-white font-black leading-tight tracking-tight mb-5" style="font-size:clamp(2.5rem,6vw,5rem)">
+        <h1 class="text-white font-black leading-tight tracking-tight mb-5" style="font-size:clamp(2.3rem,5.5vw,4.5rem)">
           Weekly Pool <span class="gradient-text">Maintenance</span>
         </h1>
-        <p class="text-white/50 text-lg font-light max-w-xl mx-auto leading-relaxed">
-          Consistent, professional care to keep your pool crystal clear and safe all year round.
+        <p class="text-white/65 text-lg font-light max-w-xl mx-auto leading-relaxed">
+          Consistent, no-contract weekly pool cleaning across Richmond, Katy, Sugar Land, Fulshear, and Greater Houston — keeping your water safe and swim-ready all year.
         </p>
       </div>
     </section>
@@ -70,16 +118,18 @@ const steps = [
     <section class="py-24 px-6 md:px-[5rem] xl:px-[8rem] bg-[#f7f8fb]">
       <div class="max-w-6xl mx-auto">
         <div class="text-center mb-16" data-reveal>
-          <span class="section-label">Our Process</span>
+          <span class="section-label">Our 5-Point Weekly Visit</span>
           <h2 class="mt-5 text-3xl md:text-4xl font-black tracking-tight text-deep">
             What we do <span class="gradient-text">every visit</span>
           </h2>
-          <p class="mt-4 text-gray-500 font-light max-w-lg mx-auto">Our thorough weekly process guarantees your pool stays in pristine condition, protecting your family and your equipment.</p>
+          <p class="mt-4 text-gray-500 font-light max-w-xl mx-auto">
+            Texas heat, oak pollen, and Gulf Coast rainstorms throw water chemistry off fast. Our structured weekly visit keeps your pool sparkling and catches equipment problems early.
+          </p>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
           {steps.map((s, i) => (
-            <div class="gradient-border bg-white rounded-2xl p-7 shadow-card hover:shadow-card-hover hover:-translate-y-1 transition-all duration-300" data-reveal data-delay={i * 60}>
+            <div class="gradient-border bg-white rounded-2xl p-7 shadow-card hover:shadow-card-hover hover:-translate-y-1 transition-all duration-300" data-reveal data-delay={i * 50}>
               <div class="flex items-start gap-4 mb-4">
                 <span class="text-xs font-bold text-primary/40 font-mono mt-1">{s.n}</span>
                 <div class="w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0" style="background:linear-gradient(135deg,rgba(23,101,206,0.1),rgba(14,165,233,0.1))">
@@ -92,14 +142,63 @@ const steps = [
           ))}
 
           <!-- CTA card -->
-          <div class="flex flex-col items-center justify-center text-center rounded-2xl p-7 border-2 border-dashed border-primary/20 hover:border-primary/40 bg-white hover:bg-primary/3 transition-all duration-300 group" data-reveal data-delay={steps.length * 60}>
+          <div class="flex flex-col items-center justify-center text-center rounded-2xl p-7 border-2 border-dashed border-primary/20 hover:border-primary/40 bg-white hover:bg-primary/3 transition-all duration-300 group" data-reveal data-delay={steps.length * 50}>
             <div class="w-12 h-12 rounded-2xl mb-4 flex items-center justify-center" style="background:linear-gradient(135deg,#1765CE,#0ea5e9)">
               <svg class="w-5 h-5 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 0 1-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 0 0-1.091-.852H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25Z" />
               </svg>
             </div>
-            <p class="font-bold text-deep text-lg mb-1">Ready to schedule?</p>
+            <p class="font-bold text-deep text-lg mb-1">Ready for weekly care?</p>
             <a href="/#contact-us" data-track-event="quote_click" data-track-location="service_card" data-track-service="pool-maintenance" class="text-primary text-sm font-semibold underline underline-offset-2 hover:text-dark transition-colors">Get a free quote →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Local coverage + FAQ -->
+    <section class="py-20 px-6 md:px-[5rem] xl:px-[8rem] bg-white">
+      <div class="max-w-5xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12">
+        <div>
+          <span class="section-label">Local Weekly Routes</span>
+          <h2 class="mt-4 text-3xl font-black text-deep">
+            Built for Greater <span class="gradient-text">Houston Pools</span>
+          </h2>
+          <p class="mt-4 text-gray-600 font-light leading-relaxed">
+            Whether your backyard pool is in Aliana, Pecan Grove, Cinco Ranch, Riverstone, Cross Creek Ranch, or Mission Bend, we run dependable weekly routes with clear communication in both English and Spanish.
+          </p>
+          <div class="mt-6 flex flex-wrap gap-2">
+            {AREAS.map((area) => (
+              <a href={area.href} class="px-3.5 py-2 rounded-full text-xs font-semibold bg-[#f7f8fb] border border-gray-200 text-deep hover:border-primary hover:text-primary transition-colors">
+                Pool Service in {area.city}, {area.state} →
+              </a>
+            ))}
+          </div>
+
+          <div class="mt-8 pt-6 border-t border-gray-100">
+            <p class="text-xs font-semibold uppercase tracking-wider text-gray-400 mb-3">Related Services</p>
+            <div class="flex flex-wrap gap-3">
+              {relatedServices.map((s) => (
+                <a href={s.href} class="text-sm font-semibold text-primary hover:underline">
+                  {s.shortName} →
+                </a>
+              ))}
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <span class="section-label">Common Questions</span>
+          <h2 class="mt-4 text-3xl font-black text-deep mb-6">Maintenance FAQ</h2>
+          <div class="flex flex-col gap-3">
+            {faqs.map((item) => (
+              <details class="group bg-[#f7f8fb] border border-gray-100 rounded-2xl overflow-hidden">
+                <summary class="flex items-center justify-between gap-4 px-5 py-4 cursor-pointer list-none font-semibold text-deep text-sm md:text-base select-none">
+                  {item.q}
+                  <span class="flex-shrink-0 w-6 h-6 rounded-full flex items-center justify-center bg-primary/10 text-primary group-open:rotate-45 transition-transform duration-300">+</span>
+                </summary>
+                <p class="px-5 pb-4 text-gray-500 text-sm font-light leading-relaxed">{item.a}</p>
+              </details>
+            ))}
           </div>
         </div>
       </div>
@@ -109,13 +208,13 @@ const steps = [
     <section class="py-20 px-6 bg-deep text-center">
       <div class="max-w-2xl mx-auto" data-reveal>
         <h2 class="text-3xl md:text-4xl font-black text-white mb-4">Ready for a <span class="gradient-text">cleaner pool?</span></h2>
-        <p class="text-white/50 font-light mb-8">Call us today or send a message — we'll get you set up fast.</p>
+        <p class="text-white/60 font-light mb-8">Call us today or send a message — we'll get your weekly route started fast.</p>
         <div class="flex flex-col sm:flex-row gap-4 justify-center">
           <a href="/#contact-us" data-track-event="quote_click" data-track-location="service_cta" data-track-service="pool-maintenance" class="px-8 py-4 rounded-full font-semibold text-white transition-all duration-300 hover:-translate-y-0.5 hover:shadow-glow" style="background:linear-gradient(135deg,#1765CE,#0ea5e9)">
             Get a Free Quote
           </a>
-          <a href="tel:+13214049902" data-track-event="call_click" data-track-location="service_cta" data-track-service="pool-maintenance" class="px-8 py-4 rounded-full font-semibold text-white border border-white/20 bg-white/8 hover:bg-white/15 transition-all duration-300">
-            Call (321) 404-9902
+          <a href={SITE.phoneHref} data-track-event="call_click" data-track-location="service_cta" data-track-service="pool-maintenance" class="px-8 py-4 rounded-full font-semibold text-white border border-white/20 bg-white/8 hover:bg-white/15 transition-all duration-300">
+            Call {SITE.phoneDisplay}
           </a>
         </div>
       </div>

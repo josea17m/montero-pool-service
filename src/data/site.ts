@@ -1,0 +1,295 @@
+export const SITE = {
+  name: "M&T Pool Service",
+  alternateNames: ["MNT Pool Service", "M and T Pool Service"],
+  url: "https://mntpoolservice.com",
+  phoneDisplay: "(321) 404-9902",
+  phoneInternational: "+1 (321) 404-9902",
+  phoneHref: "tel:+13214049902",
+  smsHref: "sms:+13214049902",
+  whatsappHref: "https://wa.me/13214049902",
+  email: "info@mntpoolservice.com",
+  googleMapsUrl:
+    "https://www.google.com/maps/place/M%26T+Pool+Service/@29.6894061,-96.0006377,10z/data=!3m1!4b1!4m6!3m5!1s0x42fd819ac96844bb:0xc2a933d6b3629039!8m2!3d29.6892176!4d-95.6709922!16s%2Fg%2F11xff3c1rm",
+  geo: {
+    latitude: 29.6892176,
+    longitude: -95.6709922,
+  },
+  hours: [
+    { days: "Mon – Fri", time: "7:00 AM – 6:00 PM" },
+    { days: "Saturday", time: "9:00 AM – 5:00 PM" },
+    { days: "Sunday", time: "Closed" },
+  ],
+} as const;
+
+export interface ServiceItem {
+  slug: string;
+  href: string;
+  name: string;
+  shortName: string;
+  description: string;
+  image: string;
+}
+
+export const SERVICES: ServiceItem[] = [
+  {
+    slug: "pool-maintenance",
+    href: "/services/pool-maintenance/",
+    name: "Weekly Pool Maintenance",
+    shortName: "Pool Maintenance",
+    description:
+      "Weekly water chemistry testing, skimming, brushing, vacuuming, and equipment checks to keep your pool swim-ready year-round.",
+    image: "/pool.webp",
+  },
+  {
+    slug: "filter-cleaning",
+    href: "/services/filter-cleaning/",
+    name: "Pool Filter Cleaning",
+    shortName: "Filter Cleaning",
+    description:
+      "Deep cartridge and DE filter disassembly, pressure washing, degreasing, O-ring lubrication, and flow verification.",
+    image: "/filter-beforeafter.webp",
+  },
+  {
+    slug: "pool-restore",
+    href: "/services/pool-restore/",
+    name: "Pool Restoration & Green-to-Clean",
+    shortName: "Pool Restoration",
+    description:
+      "Green-to-clean algae recovery, acid washing, tile cleaning, plaster repair, and full water rebalancing.",
+    image: "/pool-restore.webp",
+  },
+  {
+    slug: "pool-repair",
+    href: "/services/pool-repair/",
+    name: "Pool Equipment Repair",
+    shortName: "Equipment Repair",
+    description:
+      "Fast diagnostics and repairs for pumps, motors, heaters, PVC plumbing leaks, smart automation, and valves.",
+    image: "/pool6.webp",
+  },
+];
+
+export interface AreaItem {
+  slug: string;
+  href: string;
+  city: string;
+  state: string;
+  county: string;
+  zips: string[];
+  neighborhoods: string[];
+  title: string;
+  metaDescription: string;
+  heroSubtitle: string;
+  localIntro: string;
+  climateNote: string;
+  faqs: Array<{ q: string; a: string }>;
+}
+
+export const AREAS: AreaItem[] = [
+  {
+    slug: "richmond-tx",
+    href: "/areas/richmond-tx/",
+    city: "Richmond",
+    state: "TX",
+    county: "Fort Bend County",
+    zips: ["77406", "77407", "77469"],
+    neighborhoods: [
+      "Pecan Grove",
+      "Aliana",
+      "Harvest Green",
+      "Long Meadow Farms",
+      "Veranda",
+      "Waterside Estates",
+      "Lakes of Bella Terra",
+    ],
+    title: "Pool Service & Repair in Richmond, TX | M&T Pool Service",
+    metaDescription:
+      "Reliable weekly pool cleaning, filter cleaning, green-to-clean recovery, and equipment repair in Richmond, TX (Aliana, Pecan Grove, Harvest Green, 77406 & 77407). Call (321) 404-9902.",
+    heroSubtitle:
+      "Dependable weekly pool maintenance, filter cleaning, and equipment repairs for Richmond and Fort Bend County homeowners.",
+    localIntro:
+      "M&T Pool Service runs weekly residential routes across Richmond, TX — from established oak-lined yards in Pecan Grove to modern backyard pools in Aliana, Harvest Green, Long Meadow Farms, Veranda, and Lakes of Bella Terra. We keep your water crystal clear, balanced, and safe every week without long-term contracts.",
+    climateNote:
+      "Between intense Fort Bend summer heat, Gulf Coast downpours, live oak pollen, and sudden Texas winter freezes, Richmond pools need consistent water chemistry and proactive equipment checks to avoid green algae blooms and cracked pipes.",
+    faqs: [
+      {
+        q: "Which Richmond, TX neighborhoods do you service?",
+        a: "We service residential pools throughout Richmond including Pecan Grove, Aliana, Harvest Green, Long Meadow Farms, Veranda, Waterside Estates, and Lakes of Bella Terra across ZIP codes 77406, 77407, and 77469.",
+      },
+      {
+        q: "Can you turn my green pool clear in Richmond?",
+        a: "Yes. Our green-to-clean pool recovery includes heavy algae shock treatment, brushing, filter cleanings, and follow-up balancing to bring swampy pools back to clear, swim-ready water.",
+      },
+      {
+        q: "Do you offer bilingual pool service in Richmond, TX?",
+        a: "Yes — we serve homeowners in both English and Spanish (Hablamos Español) with fast communication by phone, text, or WhatsApp.",
+      },
+    ],
+  },
+  {
+    slug: "katy-tx",
+    href: "/areas/katy-tx/",
+    city: "Katy",
+    state: "TX",
+    county: "Harris, Fort Bend & Waller Counties",
+    zips: ["77494", "77450", "77493", "77449"],
+    neighborhoods: [
+      "Cinco Ranch",
+      "Firethorne",
+      "Grand Lakes",
+      "Seven Meadows",
+      "Cane Island",
+      "Elyson",
+      "Nottingham Country",
+    ],
+    title: "Pool Service & Cleaning in Katy, TX | M&T Pool Service",
+    metaDescription:
+      "Trusted weekly pool service, DE & cartridge filter cleaning, and pool equipment repair in Katy, TX (Cinco Ranch, Firethorne, Grand Lakes, 77494 & 77450). Call (321) 404-9902.",
+    heroSubtitle:
+      "Weekly pool maintenance, deep filter cleanings, and fast pump or heater repairs across Katy and Cinco Ranch.",
+    localIntro:
+      "Homeowners across Katy, TX rely on M&T Pool Service for punctual weekly maintenance and honest equipment diagnostics. Whether your pool is in Cinco Ranch, Firethorne, Grand Lakes, Seven Meadows, or Nottingham Country, our technicians handle water balancing, skimming, brushing, vacuuming, and filter care every visit.",
+    climateNote:
+      "Katy's high UV exposure and windblown dust deplete chlorine fast and clog cartridge and DE filters faster than expected. Our weekly balancing and twice-yearly deep filter cleanings keep circulation strong and extend pump life.",
+    faqs: [
+      {
+        q: "Do you service Cinco Ranch and Firethorne in Katy, TX?",
+        a: "Yes, we run regular weekly maintenance and repair routes in Cinco Ranch, Firethorne, Grand Lakes, Seven Meadows, Cane Island, Nottingham Country, and surrounding Katy ZIP codes (77494, 77450, 77493).",
+      },
+      {
+        q: "What pool equipment brands do you repair in Katy?",
+        a: "We diagnose and repair pumps, motors, heaters, salt systems, valves, and automation controls from major brands including Pentair, Hayward, and Jandy.",
+      },
+      {
+        q: "How often should I get my pool filter cleaned in Katy?",
+        a: "For most Katy residential pools, we recommend a thorough cartridge or DE filter deep cleaning every 3 to 6 months, especially after spring pollen season and heavy summer swim traffic.",
+      },
+    ],
+  },
+  {
+    slug: "sugar-land-tx",
+    href: "/areas/sugar-land-tx/",
+    city: "Sugar Land",
+    state: "TX",
+    county: "Fort Bend County",
+    zips: ["77478", "77479", "77498"],
+    neighborhoods: [
+      "First Colony",
+      "New Territory",
+      "Greatwood",
+      "Riverstone",
+      "Telfair",
+      "Sweetwater",
+      "Sugar Creek",
+    ],
+    title: "Pool Service & Maintenance in Sugar Land, TX | M&T Pool Service",
+    metaDescription:
+      "Professional weekly pool maintenance, filter cleaning, acid wash, and equipment repair in Sugar Land, TX (First Colony, Riverstone, New Territory, Greatwood, 77478 & 77479). Call (321) 404-9902.",
+    heroSubtitle:
+      "Consistent weekly care, crystal-clear water chemistry, and expert equipment repair for Sugar Land homeowners.",
+    localIntro:
+      "M&T Pool Service provides full-service weekly pool cleaning, filter maintenance, and equipment repair throughout Sugar Land, TX — including First Colony, Riverstone, New Territory, Greatwood, Telfair, Sweetwater, and Sugar Creek. We protect your plaster, tile, and equipment so your backyard stays guest-ready.",
+    climateNote:
+      "Mature trees in neighborhoods like First Colony, Sugar Creek, and Greatwood drop heavy leaves and organic debris into skimmers year-round. Weekly skimming, brushing, basket clearing, and proper stabilizer levels prevent staining and algae.",
+    faqs: [
+      {
+        q: "What is included in weekly pool service in Sugar Land, TX?",
+        a: "Every weekly visit includes full water chemistry testing and balancing, surface skimming, emptying skimmer and pump baskets, brushing walls and steps, vacuuming as needed, and a complete visual equipment inspection.",
+      },
+      {
+        q: "Do you handle acid washing and tile cleaning in Sugar Land?",
+        a: "Yes. If your pool has calcium scale, stubborn mineral stains, or severe algae buildup, our restoration team offers draining, acid washing, tile cleaning, and fresh water rebalancing.",
+      },
+      {
+        q: "How quickly can you come out for a broken pool pump or heater?",
+        a: "We offer same-week diagnostics and fast repair turnaround across Sugar Land (77478, 77479, 77498) so your water stays circulating before algae can form.",
+      },
+    ],
+  },
+  {
+    slug: "fulshear-tx",
+    href: "/areas/fulshear-tx/",
+    city: "Fulshear",
+    state: "TX",
+    county: "Fort Bend County",
+    zips: ["77441"],
+    neighborhoods: [
+      "Cross Creek Ranch",
+      "Jordan Ranch",
+      "Tamarron",
+      "Fulbrook",
+      "Fulbrook on Fulshear Creek",
+      "Polo Ranch",
+    ],
+    title: "Pool Service & Repair in Fulshear, TX | M&T Pool Service",
+    metaDescription:
+      "Reliable weekly pool maintenance, filter cleaning, and equipment repair in Fulshear, TX (Cross Creek Ranch, Jordan Ranch, Tamarron, Fulbrook, 77441). Call (321) 404-9902.",
+    heroSubtitle:
+      "Dedicated weekly pool cleaning, water chemistry care, and equipment repairs for Fulshear communities.",
+    localIntro:
+      "As Fulshear continues to grow, M&T Pool Service keeps backyard pools spotless across Cross Creek Ranch, Jordan Ranch, Tamarron, Fulbrook, and Polo Ranch. From newly built pools needing careful startup chemistry to established pools needing pump, heater, or automation repairs, we deliver dependable local care.",
+    climateNote:
+      "Open-sky exposure and nearby construction dust in Fulshear can quickly raise pH, cloud water, and load up cartridge filters. Consistent weekly chemical balancing and timely filter cleanings protect your plaster and smart pool equipment.",
+    faqs: [
+      {
+        q: "Do you service Cross Creek Ranch and Tamarron in Fulshear?",
+        a: "Yes! We actively service pools across Fulshear (77441), including Cross Creek Ranch, Jordan Ranch, Tamarron, Fulbrook, and Fulbrook on Fulshear Creek.",
+      },
+      {
+        q: "Do you service saltwater pools and smart automation systems?",
+        a: "Yes. We maintain chlorine and saltwater pools and troubleshoot Pentair, Hayward, and Jandy automation panels, valves, heaters, and variable-speed pumps.",
+      },
+      {
+        q: "How do I get a free pool service quote in Fulshear, TX?",
+        a: "Call or text (321) 404-9902, message us on WhatsApp, or fill out our quote form online. We respond the same day.",
+      },
+    ],
+  },
+  {
+    slug: "houston-tx",
+    href: "/areas/houston-tx/",
+    city: "Houston",
+    state: "TX",
+    county: "Harris & Fort Bend Counties",
+    zips: ["77083", "77082", "77077", "77072", "77099", "77042", "77024"],
+    neighborhoods: [
+      "Mission Bend",
+      "Alief",
+      "Westchase",
+      "Energy Corridor",
+      "Briar Forest",
+      "Memorial",
+      "Southwest Houston",
+    ],
+    title: "Pool Service & Repair in West Houston & Mission Bend, TX | M&T Pool Service",
+    metaDescription:
+      "Expert weekly pool cleaning, filter cleaning, green-to-clean restoration, and equipment repair in West Houston & Mission Bend (77083, 77077, 77082). Call (321) 404-9902.",
+    heroSubtitle:
+      "Fast, reliable weekly pool service, green-to-clean recovery, and equipment repair across West & Southwest Houston.",
+    localIntro:
+      "Anchored near Mission Bend and West Houston (77083), M&T Pool Service provides responsive weekly maintenance, deep filter cleaning, green pool recoveries, and equipment repairs throughout Mission Bend, Alief, Westchase, Energy Corridor, Briar Forest, Memorial, and surrounding Greater Houston neighborhoods.",
+    climateNote:
+      "Houston's long, humid swim season and heavy Gulf storms create ideal conditions for rapid algae growth and chemical swings. Our weekly visits keep sanitizer levels locked in and catch pump, seal, or valve leaks early.",
+    faqs: [
+      {
+        q: "Which parts of Houston do you cover?",
+        a: "We focus on West and Southwest Houston — including Mission Bend, Alief, Westchase, Energy Corridor, Briar Forest, and Memorial — along with neighboring Fort Bend cities like Richmond, Sugar Land, Katy, Fulshear, Missouri City, Stafford, and Rosenberg.",
+      },
+      {
+        q: "Can you fix a leaking pool pump or broken heater in Houston?",
+        a: "Yes. We diagnose and repair noisy or leaking pumps, motors, gas and electric heaters, stuck valves, plumbing leaks, and automation controllers.",
+      },
+      {
+        q: "Do you require a yearly contract for weekly pool cleaning?",
+        a: "No long-term lock-in contracts. We earn your business every week with reliable service and clear communication.",
+      },
+    ],
+  },
+];
+
+export const ADDITIONAL_CITIES = [
+  "Missouri City, TX",
+  "Stafford, TX",
+  "Rosenberg, TX",
+  "Pearland, TX",
+];

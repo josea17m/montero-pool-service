@@ -1,127 +1,221 @@
 ---
 import Layout from "../layouts/Layout.astro";
+import { SITE } from "../data/site";
+
+const poolPhotos = [
+  {
+    src: "/pool.webp",
+    alt: "Crystal clear backyard swimming pool maintained weekly in Richmond, TX",
+    wrapperClass: "",
+    imgClass: "h-[300px]",
+  },
+  {
+    src: "/pool2.webp",
+    alt: "Sparkling residential pool water after chemical balancing in Katy, TX",
+    wrapperClass: "",
+    imgClass: "h-[300px]",
+  },
+  {
+    src: "/pool4.webp",
+    alt: "Clean inground pool and patio serviced by M&T Pool Service in Houston, TX",
+    wrapperClass: "md:row-span-2",
+    imgClass: "md:h-full h-[300px]",
+  },
+  {
+    src: "/pool5.webp",
+    alt: "Balanced saltwater swimming pool after filter service in Sugar Land, TX",
+    wrapperClass: "",
+    imgClass: "h-[300px]",
+  },
+  {
+    src: "/pool3.webp",
+    alt: "Weekly brushed and vacuumed residential pool in Fulshear, TX",
+    wrapperClass: "col-span-2 md:col-span-1",
+    imgClass: "h-[300px]",
+  },
+  {
+    src: "/pool11.webp",
+    alt: "Clean swimming pool waterline and steps maintained in Fort Bend County, TX",
+    wrapperClass: "",
+    imgClass: "h-[300px]",
+  },
+  {
+    src: "/pool8.webp",
+    alt: "Well-maintained residential pool and spa in Katy, TX",
+    wrapperClass: "",
+    imgClass: "h-[300px]",
+  },
+  {
+    src: "/pool9.webp",
+    alt: "Clear residential pool after weekly service route in West Houston, TX",
+    wrapperClass: "md:row-span-2",
+    imgClass: "md:h-full h-[300px]",
+  },
+  {
+    src: "/pool10.webp",
+    alt: "Swim-ready luxury backyard pool cared for by M&T Pool Service in Houston, TX",
+    wrapperClass: "md:col-span-2",
+    imgClass: "h-[300px]",
+  },
+];
+
+const breadcrumbs = [
+  { name: "Home", url: "/" },
+  { name: "Gallery", url: "/gallery/" },
+];
 ---
 
-<Layout>
-  <main class="px-6 md:px-[5rem] pt-[10dvh] xl:px-[8rem] flex flex-col w-full">
-    <h1 class="text-4xl mb-8 text-[#1765CE]">Gallery</h1>
-    <section class="flex flex-col gap-10">
-      <!-- Model 1 -->
-      <article class="gap-5 grid grid-cols-2 md:grid-cols-3">
-        <div>
-          <img loading="lazy" class="h-[300px]" src="/pool.webp" alt="" />
-        </div>
-        <div>
-          <img loading="lazy" class="h-[300px]" src="/pool2.webp" alt="" />
-        </div>
-        <div class="md:row-span-2">
-          <img
-            loading="lazy"
-            class="md:h-full h-[300px]"
-            id="grid-image"
-            src="/pool4.webp"
-            alt=""
-          />
-        </div>
-        <div>
-          <img loading="lazy" class="h-[300px]" src="/pool5.webp" alt="" />
-        </div>
-        <div class="col-span-2 md:col-span-1">
-          <img loading="lazy" class="h-[300px]" src="/pool3.webp" alt="" />
-        </div>
-        <div>
-          <img loading="lazy" class="h-[300px]" src="/pool11.webp" alt="" />
-        </div>
-        <div>
-          <img loading="lazy" class="h-[300px]" src="/pool8.webp" alt="" />
-        </div>
-        <div class="md:row-span-2">
-          <img
-            loading="lazy"
-            class="md:h-full h-[300px]"
-            id="grid-image"
-            src="/pool9.webp"
-            alt=""
-          />
-        </div>
-        <div class="md:col-span-2">
-          <img loading="lazy" class="h-[300px]" src="/pool10.webp" alt="" />
-        </div>
-      </article>
+<Layout
+  title="Pool Service & Restoration Gallery | Houston, Richmond & Katy, TX | M&T Pool Service"
+  description="Browse real before-and-after photos of weekly pool cleaning, filter service, and green-to-clean pool restorations by M&T Pool Service in Richmond, Katy, Sugar Land, and Houston, TX."
+  image="/pool4.webp"
+  breadcrumbs={breadcrumbs}
+>
+  <main class="px-6 md:px-[5rem] pt-[110px] pb-24 xl:px-[8rem] flex flex-col w-full bg-[#f7f8fb]">
+    <div class="max-w-6xl mx-auto w-full">
+      <!-- Breadcrumb -->
+      <div class="inline-flex items-center gap-2 mb-6 text-xs font-medium uppercase tracking-wide text-gray-500">
+        <a href="/" class="hover:text-primary transition-colors">Home</a>
+        <span>/</span>
+        <span class="text-primary">Gallery</span>
+      </div>
 
-      <!-- Model 2 
+      <div class="mb-12">
+        <span class="section-label">Our Work</span>
+        <h1 class="mt-4 text-4xl md:text-5xl font-black tracking-tight text-deep">
+          Pool Maintenance &amp; <span class="gradient-text">Restoration Gallery</span>
+        </h1>
+        <p class="mt-4 text-gray-500 font-light text-lg max-w-2xl">
+          Real residential pools we care for every week across Richmond, Katy, Sugar Land, Fulshear, and Greater Houston — plus real green-to-clean recoveries.
+        </p>
+      </div>
 
-      <article class="grid grid-cols-3 gap-5 w-full h-[1000px]">
-        <div class="flex flex-col gap-5">
-          <img src="/pool.webp" alt="" /><img src="/pool2.webp" alt="" /><img
-            src="/pool3.webp"
-            alt=""
-          />
-        </div>
+      <section class="flex flex-col gap-16">
+        <!-- Maintained pools grid -->
+        <article aria-label="Maintained pools" class="gap-5 grid grid-cols-2 md:grid-cols-3">
+          {poolPhotos.map((photo) => (
+            <div class={photo.wrapperClass}>
+              <img
+                loading="lazy"
+                decoding="async"
+                width="600"
+                height="450"
+                class={`gallery-img ${photo.imgClass}`}
+                src={photo.src}
+                alt={photo.alt}
+              />
+            </div>
+          ))}
+        </article>
 
-        <div class="flex flex-col gap-5">
-          <img src="/pool4.webp" alt="" /><img src="/pool5.webp" alt="" /><img
-            src="/pool6.webp"
-            alt=""
-          />
-        </div>
-
-        <div class="flex flex-col gap-5">
-          <img src="/pool8.webp" alt="" /><img src="/pool9.webp" alt="" /><img
-            src="/pool10.webp"
-            alt=""
-          />
-          <img src="/pool11.webp" alt="" />
-        </div>
-      </article>-->
-
-      <article class="flex flex-col">
-        <h1 class="text-4xl mb-8 text-[#1765CE]">Pool Restore</h1>
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-y-5">
-          <div
-            class="grid grid-cols-2 gap-5 pb-10 lg:pb-0 border-b-[1px] lg:border-b-0 lg:border-r-[1px] border-[#093062] lg:pr-10"
-          >
-            <img
-              loading="lazy"
-              class="h-[300px]"
-              src="/restore-pool1before.webp"
-              alt=""
-            /><img
-              loading="lazy"
-              class="h-[300px]"
-              src="/restore-pool1after.webp"
-              alt=""
-            />
+        <!-- Before & After Restorations -->
+        <article class="flex flex-col">
+          <div class="mb-8">
+            <span class="section-label">Before &amp; After</span>
+            <h2 class="mt-4 text-3xl md:text-4xl font-black tracking-tight text-deep">
+              Green-to-Clean &amp; <span class="gradient-text">Pool Restorations</span>
+            </h2>
+            <p class="mt-3 text-gray-500 font-light max-w-xl">
+              Severe algae, storm runoff, or months of neglect — see how we bring Houston-area pools back to crystal-clear condition.
+            </p>
           </div>
 
-          <div class="grid grid-cols-2 gap-5 lg:pl-10 pt-5 lg:pt-0">
-            <img
-              class="h-[300px]"
-              loading="lazy"
-              src="/restore-pool2before.webp"
-              alt=""
-            /><img
-              class="h-[300px]"
-              loading="lazy"
-              src="/restore-pool2after.webp"
-              alt=""
-            />
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+            <div class="bg-white rounded-3xl p-5 border border-gray-100 shadow-card">
+              <div class="grid grid-cols-2 gap-4">
+                <figure>
+                  <img
+                    loading="lazy"
+                    decoding="async"
+                    width="500"
+                    height="375"
+                    class="gallery-img h-[260px]"
+                    src="/restore-pool1before.webp"
+                    alt="Green algae-filled residential swimming pool before restoration in Houston, TX"
+                  />
+                  <figcaption class="mt-2 text-xs font-semibold uppercase tracking-wider text-gray-400 text-center">Before</figcaption>
+                </figure>
+                <figure>
+                  <img
+                    loading="lazy"
+                    decoding="async"
+                    width="500"
+                    height="375"
+                    class="gallery-img h-[260px]"
+                    src="/restore-pool1after.webp"
+                    alt="Crystal clear residential swimming pool after green-to-clean restoration in Houston, TX"
+                  />
+                  <figcaption class="mt-2 text-xs font-semibold uppercase tracking-wider text-primary text-center">After</figcaption>
+                </figure>
+              </div>
+            </div>
+
+            <div class="bg-white rounded-3xl p-5 border border-gray-100 shadow-card">
+              <div class="grid grid-cols-2 gap-4">
+                <figure>
+                  <img
+                    loading="lazy"
+                    decoding="async"
+                    width="500"
+                    height="375"
+                    class="gallery-img h-[260px]"
+                    src="/restore-pool2before.webp"
+                    alt="Neglected murky green pool before acid wash and shock treatment in Richmond, TX"
+                  />
+                  <figcaption class="mt-2 text-xs font-semibold uppercase tracking-wider text-gray-400 text-center">Before</figcaption>
+                </figure>
+                <figure>
+                  <img
+                    loading="lazy"
+                    decoding="async"
+                    width="500"
+                    height="375"
+                    class="gallery-img h-[260px]"
+                    src="/restore-pool2after.webp"
+                    alt="Spotless swim-ready pool after complete restoration by M&T Pool Service in Richmond, TX"
+                  />
+                  <figcaption class="mt-2 text-xs font-semibold uppercase tracking-wider text-primary text-center">After</figcaption>
+                </figure>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- CTA -->
+        <div class="bg-deep rounded-3xl p-10 md:p-14 text-center text-white">
+          <h2 class="text-3xl md:text-4xl font-black mb-4">
+            Want your pool to look <span class="gradient-text">like this?</span>
+          </h2>
+          <p class="text-white/60 font-light max-w-xl mx-auto mb-8">
+            Serving Richmond, Katy, Sugar Land, Fulshear, and Greater Houston with reliable weekly maintenance and fast restorations.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-4 justify-center">
+            <a
+              href="/#contact-us"
+              data-track-event="quote_click"
+              data-track-location="gallery"
+              class="px-8 py-4 rounded-full font-semibold text-white transition-all duration-300 hover:-translate-y-0.5 hover:shadow-glow"
+              style="background:linear-gradient(135deg,#1765CE,#0ea5e9)"
+            >
+              Get a Free Quote
+            </a>
+            <a
+              href={SITE.phoneHref}
+              data-track-event="call_click"
+              data-track-location="gallery"
+              class="px-8 py-4 rounded-full font-semibold text-white border border-white/20 bg-white/10 hover:bg-white/20 transition-all duration-300"
+            >
+              Call {SITE.phoneDisplay}
+            </a>
           </div>
         </div>
-      </article>
-      <a
-        href="/#contact-us"
-        data-track-event="quote_click"
-        data-track-location="gallery"
-        class="py-3 shadow-sm rounded-2xl hover:shadow-md border-gray-300 text-center w-full col-span-2 md:w-1/2 text-[#1765CE] border-[1px] text-xl hover:border-[#1765CE] duration-200 hover:scale-105"
-        >Contact Us</a
-      >
-    </section>
+      </section>
+    </div>
   </main>
 </Layout>
 
 <style>
-  img {
+  .gallery-img {
     object-fit: cover;
     border-radius: 1rem;
     width: 100%;

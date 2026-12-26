@@ -1,59 +1,126 @@
+---
+import { SITE, AREAS, SERVICES } from "../data/site";
+
+interface Props {
+  lang?: "en" | "es";
+}
+
+const { lang = "en" } = Astro.props;
+const isEs = lang === "es";
+---
+
 <footer class="bg-deep text-white pt-20 pb-10 px-6 md:px-[5rem] xl:px-[8rem]">
 
   <!-- Top gradient line -->
   <div class="w-full h-px mb-16" style="background:linear-gradient(90deg,transparent,rgba(23,101,206,0.6),rgba(14,165,233,0.6),transparent)"></div>
 
   <div class="max-w-6xl mx-auto">
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-16">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 mb-16">
 
       <!-- Brand -->
       <div class="flex flex-col gap-5">
-        <a href="/" class="flex items-center gap-3">
-          <img src="/logo.png" class="h-10 w-auto" alt="M&T Pool Service Logo" />
-          <span class="font-brand text-xl font-semibold text-white">M&T Pool Service</span>
+        <a href={isEs ? "/es/" : "/"} class="flex items-center gap-3">
+          <img src="/logo.png" width="40" height="40" class="h-10 w-auto" alt="M&T Pool Service Logo" />
+          <span class="font-brand text-xl font-semibold text-white">{SITE.name}</span>
         </a>
-        <p class="text-sm text-white/40 leading-relaxed max-w-xs font-light">
-          Expert pool maintenance, cleaning, and repair in Houston, Richmond, and the Greater Houston area of Texas.
+        <p class="text-sm text-white/50 leading-relaxed max-w-xs font-light">
+          {isEs
+            ? "Mantenimiento semanal, limpieza de filtros, recuperación de piscinas verdes y reparación de equipos en Richmond, Katy, Sugar Land, Fulshear y Houston, TX."
+            : "Expert weekly pool maintenance, filter cleaning, green-to-clean restoration, and equipment repair in Richmond, Katy, Sugar Land, Fulshear, and Greater Houston, TX."}
         </p>
-        <div class="flex gap-3">
-          <a href="https://wa.me/+13214049902" target="_blank" rel="noopener noreferrer"
+        <div class="flex items-center gap-3">
+          <a href={SITE.whatsappHref} target="_blank" rel="noopener noreferrer"
             data-track-event="whatsapp_click" data-track-location="footer"
             class="w-9 h-9 rounded-full flex items-center justify-center bg-white/8 hover:bg-white/16 transition-colors border border-white/10" aria-label="WhatsApp">
-            <img src="/whatsapp.webp" class="w-4 h-4" alt="WhatsApp" />
+            <img src="/whatsapp.webp" width="16" height="16" class="w-4 h-4" alt="WhatsApp" />
+          </a>
+          <a href={SITE.googleMapsUrl} target="_blank" rel="noopener noreferrer"
+            data-track-event="google_maps_click" data-track-location="footer"
+            class="px-3.5 h-9 rounded-full inline-flex items-center gap-1.5 text-xs font-medium text-white/75 hover:text-white bg-white/8 hover:bg-white/16 transition-colors border border-white/10">
+            Google Maps ↗
           </a>
         </div>
       </div>
 
       <!-- Services -->
       <div>
-        <h3 class="text-xs font-semibold tracking-widest uppercase text-white/40 mb-5">Services</h3>
+        <h3 class="text-xs font-semibold tracking-widest uppercase text-white/40 mb-5">
+          {isEs ? "Servicios" : "Services"}
+        </h3>
         <ul class="flex flex-col gap-3">
-          <li><a href="/services/pool-maintenance" data-track-event="service_click" data-track-location="footer" data-track-service="pool-maintenance" class="text-sm text-white/60 hover:text-white transition-colors font-light">Pool Maintenance</a></li>
-          <li><a href="/services/filter-cleaning" data-track-event="service_click" data-track-location="footer" data-track-service="filter-cleaning" class="text-sm text-white/60 hover:text-white transition-colors font-light">Filter Cleaning</a></li>
-          <li><a href="/services/pool-restore" data-track-event="service_click" data-track-location="footer" data-track-service="pool-restore" class="text-sm text-white/60 hover:text-white transition-colors font-light">Pool Restoration</a></li>
-          <li><a href="/services/pool-repair" data-track-event="service_click" data-track-location="footer" data-track-service="pool-repair" class="text-sm text-white/60 hover:text-white transition-colors font-light">Equipment Repair</a></li>
+          {SERVICES.map((service) => (
+            <li>
+              <a
+                href={service.href}
+                data-track-event="service_click"
+                data-track-location="footer"
+                data-track-service={service.slug}
+                class="text-sm text-white/60 hover:text-white transition-colors font-light"
+              >
+                {service.shortName}
+              </a>
+            </li>
+          ))}
+          <li>
+            <a href="/gallery/" data-track-event="gallery_click" data-track-location="footer" class="text-sm text-white/60 hover:text-white transition-colors font-light">
+              {isEs ? "Galería Antes y Después" : "Before & After Gallery"}
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Service Areas -->
+      <div>
+        <h3 class="text-xs font-semibold tracking-widest uppercase text-white/40 mb-5">
+          {isEs ? "Áreas de Servicio" : "Service Areas"}
+        </h3>
+        <ul class="flex flex-col gap-3">
+          {AREAS.map((area) => (
+            <li>
+              <a
+                href={area.href}
+                data-track-event="area_click"
+                data-track-location="footer"
+                class="text-sm text-white/60 hover:text-white transition-colors font-light"
+              >
+                {area.city}, {area.state}
+              </a>
+            </li>
+          ))}
         </ul>
       </div>
 
       <!-- Contact -->
       <div>
-        <h3 class="text-xs font-semibold tracking-widest uppercase text-white/40 mb-5">Contact</h3>
+        <h3 class="text-xs font-semibold tracking-widest uppercase text-white/40 mb-5">
+          {isEs ? "Contacto" : "Contact"}
+        </h3>
         <ul class="flex flex-col gap-3">
-          <li><a href="tel:+13214049902" data-track-event="call_click" data-track-location="footer" class="text-sm text-white/60 hover:text-white transition-colors font-light">+1 (321) 404-9902</a></li>
-          <li><a href="mailto:info@mntpoolservice.com" data-track-event="email_click" data-track-location="footer" class="text-sm text-white/60 hover:text-white transition-colors font-light">info@mntpoolservice.com</a></li>
-          <li><span class="text-sm text-white/40 font-light">Richmond, TX &amp; Greater Houston</span></li>
-          <li><a href="/gallery" data-track-event="gallery_click" data-track-location="footer" class="text-sm text-white/60 hover:text-white transition-colors font-light">Gallery</a></li>
+          <li><a href={SITE.phoneHref} data-track-event="call_click" data-track-location="footer" class="text-sm text-white/70 hover:text-white transition-colors font-medium">{SITE.phoneInternational}</a></li>
+          <li><a href={`mailto:${SITE.email}`} data-track-event="email_click" data-track-location="footer" class="text-sm text-white/60 hover:text-white transition-colors font-light">{SITE.email}</a></li>
+          <li><span class="text-sm text-white/45 font-light">Mon–Fri 7am–6pm · Sat 9am–5pm</span></li>
+          <li><span class="text-sm text-white/45 font-light">Houston, Richmond, Katy &amp; Sugar Land, TX</span></li>
+          <li>
+            <a href={isEs ? "/" : "/es/"} hreflang={isEs ? "en-US" : "es-US"} class="text-sm text-accent hover:text-white transition-colors font-medium">
+              {isEs ? "English Version →" : "Servicio en Español →"}
+            </a>
+          </li>
         </ul>
       </div>
 
     </div>
 
     <!-- Bottom -->
-    <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-white/30">
-      <p>© {new Date().getFullYear()} M&T Pool Service. All rights reserved.</p>
-      <div class="flex gap-6">
-        <a href="/privacy" class="hover:text-white/60 transition-colors">Privacy Policy</a>
-        <span>Richmond &amp; Houston, TX</span>
+    <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-white/35">
+      <p>© {new Date().getFullYear()} {SITE.name}. {isEs ? "Todos los derechos reservados." : "All rights reserved."}</p>
+      <div class="flex flex-wrap gap-6">
+        <a href="/privacy-policy/" class="hover:text-white/70 transition-colors">
+          {isEs ? "Política de Privacidad" : "Privacy Policy"}
+        </a>
+        <a href={SITE.googleMapsUrl} target="_blank" rel="noopener noreferrer" class="hover:text-white/70 transition-colors">
+          Google Maps
+        </a>
+        <span>Greater Houston &amp; Fort Bend, TX</span>
       </div>
     </div>
   </div>
