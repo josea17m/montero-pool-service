@@ -231,52 +231,172 @@ const breadcrumbs = [
 
     <!-- Contacto en Español -->
     <section class="py-24 px-6 md:px-[5rem] xl:px-[8rem] bg-[#f7f8fb]" id="contacto">
-      <div class="max-w-4xl mx-auto bg-white rounded-3xl border border-gray-100 shadow-card p-8 md:p-12 text-center">
-        <span class="section-label">Cotización Gratis</span>
-        <h2 class="mt-4 text-3xl md:text-4xl font-black text-deep">
-          Hablemos de tu <span class="gradient-text">piscina hoy</span>
-        </h2>
-        <p class="mt-3 text-gray-500 font-light max-w-xl mx-auto mb-8">
-          Escríbenos por WhatsApp, llámanos o envíanos una foto de tu piscina o equipo. Respondemos el mismo día.
-        </p>
+      <div class="max-w-5xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+        <div class="lg:col-span-5 flex flex-col gap-6">
+          <div>
+            <span class="section-label">Cotización Gratis</span>
+            <h2 class="mt-4 text-3xl md:text-4xl font-black text-deep leading-tight">
+              Hablemos de tu <span class="gradient-text">piscina hoy</span>
+            </h2>
+            <p class="mt-3 text-gray-500 font-light leading-relaxed">
+              Escríbenos por WhatsApp, llámanos o llena el formulario. Respondemos el mismo día en español o inglés.
+            </p>
+          </div>
 
-        <div class="flex flex-col sm:flex-row gap-4 justify-center mb-8">
-          <a
-            href={SITE.phoneHref}
-            data-track-event="call_click"
-            data-track-location="es_contact"
-            class="px-8 py-4 rounded-full font-semibold text-white transition-all duration-300 hover:-translate-y-0.5 hover:shadow-glow"
-            style="background:linear-gradient(135deg,#1765CE,#0ea5e9)"
-          >
-            Llamar {SITE.phoneDisplay}
-          </a>
-          <a
-            href={SITE.whatsappHref}
-            target="_blank"
-            rel="noopener noreferrer"
-            data-track-event="whatsapp_click"
-            data-track-location="es_contact"
-            class="px-8 py-4 rounded-full font-semibold text-white transition-all duration-300 hover:-translate-y-0.5"
-            style="background:#25D366"
-          >
-            Enviar WhatsApp
-          </a>
-          <a
-            href={SITE.googleMapsUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            data-track-event="google_maps_click"
-            data-track-location="es_contact"
-            class="px-8 py-4 rounded-full font-semibold text-primary border border-primary/25 hover:bg-primary/5 transition-colors"
-          >
-            Ver en Google Maps ↗
-          </a>
+          <div class="flex flex-col gap-3">
+            <a
+              href={SITE.phoneHref}
+              data-track-event="call_click"
+              data-track-location="es_contact"
+              class="px-6 py-4 rounded-2xl font-semibold text-white text-center transition-all duration-300 hover:-translate-y-0.5 hover:shadow-glow"
+              style="background:linear-gradient(135deg,#1765CE,#0ea5e9)"
+            >
+              Llamar {SITE.phoneDisplay}
+            </a>
+            <a
+              href={SITE.whatsappHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              data-track-event="whatsapp_click"
+              data-track-location="es_contact"
+              class="px-6 py-4 rounded-2xl font-semibold text-white text-center transition-all duration-300 hover:-translate-y-0.5"
+              style="background:#25D366"
+            >
+              Enviar WhatsApp
+            </a>
+            <a
+              href={SITE.googleMapsUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              data-track-event="google_maps_click"
+              data-track-location="es_contact"
+              class="px-6 py-3.5 rounded-2xl font-semibold text-primary text-center bg-white border border-primary/25 hover:bg-primary/5 transition-colors text-sm"
+            >
+              Ver en Google Maps ↗
+            </a>
+          </div>
+
+          <p class="text-xs text-gray-400 leading-relaxed">
+            Horario: Lunes a Viernes 7:00 AM – 6:00 PM · Sábado 9:00 AM – 5:00 PM ·{" "}
+            <a href={`mailto:${SITE.email}`} class="text-primary hover:underline">{SITE.email}</a>
+          </p>
         </div>
 
-        <p class="text-sm text-gray-400">
-          Horario: Lunes a Viernes 7:00 AM – 6:00 PM · Sábado 9:00 AM – 5:00 PM ·{" "}
-          <a href={`mailto:${SITE.email}`} class="text-primary hover:underline">{SITE.email}</a>
-        </p>
+        <div class="lg:col-span-7">
+          <form
+            id="contactFormEs"
+            name="contact-es"
+            method="POST"
+            data-netlify="true"
+            netlify-honeypot="bot-field"
+            class="bg-white rounded-3xl border border-gray-100 shadow-card p-8 flex flex-col gap-4"
+          >
+            <input type="hidden" name="form-name" value="contact-es" />
+            <p class="hidden"><input name="bot-field" /></p>
+
+            <div>
+              <h3 class="text-xl font-bold text-deep">Solicita tu cotización gratis</h3>
+              <p class="text-gray-400 text-xs mt-1">Sin contratos obligatorios · Respuesta el mismo día.</p>
+            </div>
+
+            <input
+              type="text"
+              name="name"
+              placeholder="Nombre completo *"
+              required
+              class="w-full bg-[#f7f8fb] border border-gray-200 focus:bg-white rounded-xl px-4 py-3 text-sm text-deep placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary"
+            />
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <input
+                type="email"
+                name="email"
+                placeholder="Correo electrónico *"
+                required
+                class="w-full bg-[#f7f8fb] border border-gray-200 focus:bg-white rounded-xl px-4 py-3 text-sm text-deep placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary"
+              />
+              <input
+                type="tel"
+                name="phone"
+                placeholder="Teléfono / WhatsApp"
+                class="w-full bg-[#f7f8fb] border border-gray-200 focus:bg-white rounded-xl px-4 py-3 text-sm text-deep placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary"
+              />
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <select
+                name="service"
+                aria-label="Servicio que necesitas"
+                class="w-full bg-[#f7f8fb] border border-gray-200 focus:bg-white rounded-xl px-4 py-3 text-sm text-deep focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary"
+              >
+                <option value="">Servicio (Opcional)</option>
+                <option value="Mantenimiento Semanal">Mantenimiento Semanal</option>
+                <option value="Limpieza de Filtros">Limpieza de Filtros (DE / Cartucho)</option>
+                <option value="Recuperación Piscina Verde">Recuperación Piscina Verde / Acid Wash</option>
+                <option value="Reparación de Equipos">Reparación de Bomba / Calentador / Equipo</option>
+                <option value="Otro">Otro</option>
+              </select>
+              <input
+                type="text"
+                name="location"
+                placeholder="Ciudad o ZIP (ej. Richmond 77406)"
+                class="w-full bg-[#f7f8fb] border border-gray-200 focus:bg-white rounded-xl px-4 py-3 text-sm text-deep placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary"
+              />
+            </div>
+            <textarea
+              name="message"
+              rows="3"
+              placeholder="Cuéntanos sobre tu piscina o qué necesitas *"
+              required
+              class="w-full bg-[#f7f8fb] border border-gray-200 focus:bg-white rounded-xl px-4 py-3 text-sm text-deep placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary resize-none"
+            ></textarea>
+
+            <button
+              id="submitBtnEs"
+              type="submit"
+              class="w-full py-3.5 rounded-xl font-semibold text-white text-base transition-all duration-300 hover:-translate-y-0.5 hover:shadow-glow"
+              style="background:linear-gradient(135deg,#1765CE,#0ea5e9)"
+            >
+              Enviar Mensaje
+            </button>
+          </form>
+
+          <div id="formSuccessEs" class="hidden bg-white rounded-3xl border border-gray-100 shadow-card p-10 text-center space-y-4">
+            <h3 class="text-2xl font-bold text-deep">¡Mensaje enviado!</h3>
+            <p class="text-gray-500 font-light text-sm">
+              Gracias por contactarnos. Te responderemos muy pronto desde <span class="text-primary font-medium">{SITE.email}</span> o por teléfono.
+            </p>
+          </div>
+
+          <script>
+            import { trackEvent } from "../../lib/analytics";
+
+            const formEs = document.getElementById("contactFormEs") as HTMLFormElement | null;
+            const successEs = document.getElementById("formSuccessEs");
+            const btnEs = document.getElementById("submitBtnEs") as HTMLButtonElement | null;
+
+            formEs?.addEventListener("submit", async (e) => {
+              e.preventDefault();
+              if (!btnEs) return;
+              btnEs.disabled = true;
+              btnEs.textContent = "Enviando…";
+              try {
+                const data = new FormData(formEs);
+                const res = await fetch("/es/", {
+                  method: "POST",
+                  headers: { "Content-Type": "application/x-www-form-urlencoded" },
+                  body: new URLSearchParams(data as any).toString(),
+                });
+                if (!res.ok) throw new Error("Form submission failed");
+                trackEvent("contact_form_submit", { location: "es_contact_form" });
+                formEs.classList.add("hidden");
+                successEs?.classList.remove("hidden");
+              } catch {
+                btnEs.disabled = false;
+                btnEs.textContent = "Enviar Mensaje";
+                alert("Hubo un error al enviar. Por favor llámanos o envíanos WhatsApp al (321) 404-9902.");
+              }
+            });
+          </script>
+        </div>
       </div>
     </section>
   </main>

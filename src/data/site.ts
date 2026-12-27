@@ -285,11 +285,127 @@ export const AREAS: AreaItem[] = [
       },
     ],
   },
+  {
+    slug: "missouri-city-tx",
+    href: "/areas/missouri-city-tx/",
+    city: "Missouri City",
+    state: "TX",
+    county: "Fort Bend & Harris Counties",
+    zips: ["77459", "77489"],
+    neighborhoods: [
+      "Sienna",
+      "Quail Valley",
+      "Lake Olympia",
+      "Riverstone",
+      "Brightwater",
+      "Meadowcreek",
+    ],
+    title: "Pool Service & Repair in Missouri City, TX | M&T Pool Service",
+    metaDescription:
+      "Weekly pool cleaning, filter cleaning, green-to-clean recovery & equipment repair in Missouri City, TX (Sienna, Quail Valley, Lake Olympia, 77459). (321) 404-9902.",
+    heroSubtitle:
+      "Reliable weekly pool maintenance, filter cleanings, and equipment repair for Sienna, Quail Valley, and Missouri City homeowners.",
+    localIntro:
+      "M&T Pool Service keeps backyard pools spotless across Missouri City, TX — including Sienna, Quail Valley, Lake Olympia, Brightwater, and Missouri City sections of Riverstone. Whether you need dependable weekly chemistry balancing or fast pump and heater repairs, we show up on schedule with no annual contracts.",
+    climateNote:
+      "Missouri City's combination of high humidity, summer Gulf storms, and mature neighborhood oaks can cloud water and overload filter cartridges fast. Weekly skimming, brushing, and proactive water balancing keep algae away year-round.",
+    faqs: [
+      {
+        q: "Do you provide weekly pool service in Sienna and Quail Valley?",
+        a: "Yes! We service residential pools across Sienna, Quail Valley, Lake Olympia, Brightwater, and surrounding Missouri City ZIP codes (77459 and 77489).",
+      },
+      {
+        q: "Can you repair a broken pool pump or heater in Missouri City, TX?",
+        a: "Yes. We diagnose and repair Pentair, Hayward, and Jandy pumps, motors, gas and electric heaters, salt systems, leaking PVC plumbing, and automation controls.",
+      },
+      {
+        q: "How do I get a free quote for pool cleaning in Missouri City?",
+        a: "Call or text (321) 404-9902, message us on WhatsApp, or submit our online quote form for a fast same-day response in English or Spanish.",
+      },
+    ],
+  },
+  {
+    slug: "rosenberg-tx",
+    href: "/areas/rosenberg-tx/",
+    city: "Rosenberg",
+    state: "TX",
+    county: "Fort Bend County",
+    zips: ["77471", "77469"],
+    neighborhoods: [
+      "Brazos Town Center",
+      "Kingdom Heights",
+      "Summer Lakes",
+      "Bryan Crossing",
+      "Walnut Creek",
+      "Rose-Rich",
+    ],
+    title: "Pool Service & Cleaning in Rosenberg, TX | M&T Pool Service",
+    metaDescription:
+      "Weekly pool maintenance, DE & cartridge filter cleaning, green-to-clean recovery & repair in Rosenberg, TX (Summer Lakes, Kingdom Heights, 77471). (321) 404-9902.",
+    heroSubtitle:
+      "Punctual weekly pool cleaning, algae recovery, and honest equipment repairs across Rosenberg and Fort Bend County.",
+    localIntro:
+      "Just minutes from Richmond, M&T Pool Service runs weekly residential pool routes throughout Rosenberg, TX — serving Summer Lakes, Kingdom Heights, Bryan Crossing, Walnut Creek, and neighborhoods near Brazos Town Center. We handle every detail from chemical balancing to filter tear-downs and pump repairs.",
+    climateNote:
+      "Open-prairie winds and heavy Fort Bend summer heat push dust, pollen, and high UV onto Rosenberg pools, burning through chlorine quickly. Consistent weekly balancing and twice-yearly filter cleanings protect your plaster and keep your water inviting.",
+    faqs: [
+      {
+        q: "Which Rosenberg, TX neighborhoods do you cover?",
+        a: "We serve homeowners throughout Rosenberg (77471 and 77469), including Summer Lakes, Kingdom Heights, Bryan Crossing, Walnut Creek, and surrounding Fort Bend communities.",
+      },
+      {
+        q: "Do you offer green-to-clean pool recovery in Rosenberg?",
+        a: "Yes. We recover green or storm-neglected pools with heavy algae shock treatments, brushing, filter flushes, and acid washing when required.",
+      },
+      {
+        q: "Are your pool technicians bilingual (English & Spanish)?",
+        a: "Yes! We offer full bilingual service and communication in English and Spanish (Hablamos Español) by phone, text, or WhatsApp.",
+      },
+    ],
+  },
+  {
+    slug: "stafford-tx",
+    href: "/areas/stafford-tx/",
+    city: "Stafford",
+    state: "TX",
+    county: "Fort Bend & Harris Counties",
+    zips: ["77477", "77497"],
+    neighborhoods: [
+      "Stafford Run",
+      "Vaccaro Manor",
+      "Meadows Place",
+      "Dulles Corridor",
+      "Dove Country",
+    ],
+    title: "Pool Service & Repair in Stafford, TX | M&T Pool Service",
+    metaDescription:
+      "Weekly pool maintenance, filter cleaning, green-to-clean recovery & pool equipment repair in Stafford & Meadows Place, TX (77477). Call (321) 404-9902.",
+    heroSubtitle:
+      "Consistent weekly pool care, deep filter cleanings, and fast equipment diagnostics in Stafford and Meadows Place.",
+    localIntro:
+      "Positioned right between Mission Bend, Sugar Land, and Southwest Houston, Stafford homeowners count on M&T Pool Service for responsive weekly maintenance and reliable equipment repairs. We serve Stafford Run, Meadows Place, Dove Country, and surrounding 77477 residential pools with zero lock-in contracts.",
+    climateNote:
+      "Established yards in Stafford and Meadows Place often combine mature shade trees with older pumps or heaters that need careful monitoring. Our weekly visual pad checks catch minor seal leaks and clogged filters before they become costly breakdowns.",
+    faqs: [
+      {
+        q: "Do you service pools in Stafford and Meadows Place, TX?",
+        a: "Yes. We run regular weekly maintenance, filter cleaning, and repair routes across Stafford (77477) and neighboring Meadows Place, Sugar Land, and Mission Bend.",
+      },
+      {
+        q: "How often should I schedule a DE or cartridge filter cleaning?",
+        a: "Every 3 to 6 months in the Greater Houston climate — typically once after spring pollen drops and once after peak summer swim season.",
+      },
+      {
+        q: "Do you service both chlorine and saltwater pools in Stafford?",
+        a: "Yes. We maintain traditional chlorine and saltwater pools, inspecting salt cells, stabilizer levels, pH, alkalinity, and equipment health every week.",
+      },
+    ],
+  },
 ];
 
 export const ADDITIONAL_CITIES = [
-  "Missouri City, TX",
-  "Stafford, TX",
-  "Rosenberg, TX",
   "Pearland, TX",
+  "Meadows Place, TX",
+  "Bellaire, TX",
+  "West University, TX",
 ];

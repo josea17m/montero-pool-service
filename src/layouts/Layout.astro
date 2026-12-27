@@ -54,6 +54,11 @@ const umamiWebsiteId = (
   process.env.PUBLIC_UMAMI_WEBSITE_ID ??
   DEFAULT_UMAMI_WEBSITE_ID
 ).trim();
+const gscVerification = (
+  import.meta.env.PUBLIC_GSC_VERIFICATION ??
+  process.env.PUBLIC_GSC_VERIFICATION ??
+  ""
+).trim();
 const isPreviewBuild = Boolean(
   process.env.CONTEXT && process.env.CONTEXT !== "production",
 );
@@ -159,6 +164,9 @@ const allSchemas = [
     <title>{title}</title>
     <meta name="description" content={description} />
     <meta name="author" content={SITE.name} />
+    {gscVerification && (
+      <meta name="google-site-verification" content={gscVerification} />
+    )}
     <meta
       name="robots"
       content={noindex
