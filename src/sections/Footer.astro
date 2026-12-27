@@ -28,7 +28,7 @@ const isEs = lang === "es";
             ? "Mantenimiento semanal, limpieza de filtros, recuperación de piscinas verdes y reparación de equipos en Richmond, Katy, Sugar Land, Fulshear y Houston, TX."
             : "Expert weekly pool maintenance, filter cleaning, green-to-clean restoration, and equipment repair in Richmond, Katy, Sugar Land, Fulshear, and Greater Houston, TX."}
         </p>
-        <div class="flex items-center gap-3">
+        <div class="flex flex-wrap items-center gap-2.5">
           <a href={SITE.whatsappHref} target="_blank" rel="noopener noreferrer"
             data-track-event="whatsapp_click" data-track-location="footer"
             class="w-9 h-9 rounded-full flex items-center justify-center bg-white/8 hover:bg-white/16 transition-colors border border-white/10" aria-label="WhatsApp">
@@ -45,6 +45,11 @@ const isEs = lang === "es";
             data-track-event="google_maps_click" data-track-location="footer"
             class="px-3.5 h-9 rounded-full inline-flex items-center gap-1.5 text-xs font-medium text-white/75 hover:text-white bg-white/8 hover:bg-white/16 transition-colors border border-white/10">
             Google Maps ↗
+          </a>
+          <a href={SITE.nextdoorUrl} target="_blank" rel="noopener noreferrer"
+            data-track-event="nextdoor_click" data-track-location="footer"
+            class="px-3.5 h-9 rounded-full inline-flex items-center gap-1.5 text-xs font-medium text-white/75 hover:text-white bg-white/8 hover:bg-white/16 transition-colors border border-white/10">
+            Nextdoor ↗
           </a>
         </div>
       </div>
