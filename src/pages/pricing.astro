@@ -280,90 +280,44 @@ const faqSchema = {
         </div>
       </div>
 
-      <!-- Interactive Instant Weekly Estimator -->
-      <section class="bg-white rounded-3xl border border-gray-100 shadow-card p-7 md:p-10 mb-14" id="estimator">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-          <div class="lg:col-span-7 space-y-5">
-            <div>
-              <span class="section-label">Instant Estimator</span>
-              <h2 class="mt-3 text-2xl md:text-3xl font-black text-deep">
-                Estimate Your <span class="gradient-text">Monthly Pool Rate</span>
-              </h2>
-              <p class="mt-2 text-sm text-gray-500 font-light">
-                Pick your plan and pool details to see a realistic monthly range in Richmond, Katy, Sugar Land, Fulshear, or West Houston.
-              </p>
-            </div>
-
-            <div class="space-y-4">
-              <div>
-                <p class="text-xs font-semibold uppercase tracking-wider text-gray-400 mb-2">1. Service Plan</p>
-                <div class="grid grid-cols-3 gap-2.5" data-group="plan">
-                  <button type="button" data-val="140" class="est-btn px-3 py-3 rounded-xl border text-xs sm:text-sm font-semibold transition-all">Chemical ($140+)</button>
-                  <button type="button" data-val="180" class="est-btn active-est px-3 py-3 rounded-xl border text-xs sm:text-sm font-semibold transition-all">Full ($180+)</button>
-                  <button type="button" data-val="215" class="est-btn px-3 py-3 rounded-xl border text-xs sm:text-sm font-semibold transition-all">VIP ($215+)</button>
-                </div>
-              </div>
-
-              <div>
-                <p class="text-xs font-semibold uppercase tracking-wider text-gray-400 mb-2">2. Pool Size</p>
-                <div class="grid grid-cols-3 gap-2.5" data-group="size">
-                  <button type="button" data-val="0" class="est-btn active-est px-3 py-3 rounded-xl border text-xs sm:text-sm font-semibold transition-all">Small (&lt;12k gal)</button>
-                  <button type="button" data-val="20" class="est-btn px-3 py-3 rounded-xl border text-xs sm:text-sm font-semibold transition-all">Medium (12–20k)</button>
-                  <button type="button" data-val="45" class="est-btn px-3 py-3 rounded-xl border text-xs sm:text-sm font-semibold transition-all">Large (20k+ gal)</button>
-                </div>
-              </div>
-
-              <div>
-                <p class="text-xs font-semibold uppercase tracking-wider text-gray-400 mb-2">3. Trees &amp; Yard Debris</p>
-                <div class="grid grid-cols-3 gap-2.5" data-group="trees">
-                  <button type="button" data-val="0" class="est-btn active-est px-3 py-3 rounded-xl border text-xs sm:text-sm font-semibold transition-all">Light / Screened</button>
-                  <button type="button" data-val="15" class="est-btn px-3 py-3 rounded-xl border text-xs sm:text-sm font-semibold transition-all">Moderate Trees</button>
-                  <button type="button" data-val="30" class="est-btn px-3 py-3 rounded-xl border text-xs sm:text-sm font-semibold transition-all">Heavy Oak / Leaves</button>
-                </div>
-              </div>
-
-              <div class="flex flex-wrap gap-4 pt-1">
-                <label class="inline-flex items-center gap-2 text-sm font-medium text-deep cursor-pointer">
-                  <input id="optSpa" type="checkbox" class="w-4 h-4 accent-primary" />
-                  Attached Spa / Waterfall (+$10)
-                </label>
-                <label class="inline-flex items-center gap-2 text-sm font-medium text-deep cursor-pointer">
-                  <input id="optSalt" type="checkbox" class="w-4 h-4 accent-primary" />
-                  Saltwater System
-                </label>
-              </div>
-            </div>
-          </div>
-
-          <div class="lg:col-span-5 bg-deep text-white rounded-3xl p-7 text-center space-y-4">
-            <p class="text-xs uppercase tracking-widest text-white/50 font-semibold">Estimated Monthly Rate</p>
-            <p id="estRange" class="text-4xl md:text-5xl font-black gradient-text">$180 – $200</p>
-            <p id="estSubtitle" class="text-xs text-white/60 leading-relaxed">
-              Full Weekly Service · 4 visits/mo · No contracts · Weekly photo report included.
-            </p>
-            <div class="pt-2 flex flex-col gap-3">
-              <a
-                id="estWaLink"
-                href={SITE.whatsappHref}
-                target="_blank"
-                rel="noopener noreferrer"
-                data-track-event="whatsapp_click"
-                data-track-location="pricing_estimator"
-                class="w-full py-3.5 rounded-full font-semibold text-white text-sm transition-all hover:-translate-y-0.5"
-                style="background:#25D366"
-              >
-                Send This Estimate via WhatsApp
-              </a>
-              <a
-                href={SITE.phoneHref}
-                data-track-event="call_click"
-                data-track-location="pricing_estimator"
-                class="w-full py-3.5 rounded-full font-semibold text-white text-sm border border-white/20 bg-white/10 hover:bg-white/20 transition-all"
-              >
-                Call {SITE.phoneDisplay}
-              </a>
-            </div>
-          </div>
+      <!-- Free Technician Estimate CTA -->
+      <section class="bg-deep text-white rounded-3xl p-8 md:p-12 mb-14 text-center">
+        <span class="section-label" style="color:rgba(56,189,248,0.9);background:rgba(56,189,248,0.08);border-color:rgba(56,189,248,0.2)">Exact Quotes</span>
+        <h2 class="mt-4 text-3xl md:text-4xl font-black text-white">
+          Every Pool Is Different — <span class="gradient-text">Get an Exact Quote</span>
+        </h2>
+        <p class="mt-3 text-white/65 font-light max-w-2xl mx-auto text-sm md:text-base leading-relaxed">
+          All final estimates are provided directly by our technician after a quick visit or photo review of your pool and equipment pad — so your monthly rate is honest and accurate from day one.
+        </p>
+        <div class="mt-7 flex flex-col sm:flex-row gap-4 justify-center">
+          <a
+            href="/#contact-us"
+            data-track-event="quote_click"
+            data-track-location="pricing_cta"
+            class="px-8 py-4 rounded-full font-semibold text-white transition-all hover:-translate-y-0.5 hover:shadow-glow"
+            style="background:linear-gradient(135deg,#1765CE,#0ea5e9)"
+          >
+            Request Free Quote
+          </a>
+          <a
+            href={SITE.whatsappHref}
+            target="_blank"
+            rel="noopener noreferrer"
+            data-track-event="whatsapp_click"
+            data-track-location="pricing_cta"
+            class="px-8 py-4 rounded-full font-semibold text-white transition-all hover:-translate-y-0.5"
+            style="background:#25D366"
+          >
+            WhatsApp {SITE.phoneDisplay}
+          </a>
+          <a
+            href={SITE.phoneHref}
+            data-track-event="call_click"
+            data-track-location="pricing_cta"
+            class="px-8 py-4 rounded-full font-semibold text-white border border-white/20 bg-white/10 hover:bg-white/20 transition-all"
+          >
+            Call {SITE.phoneDisplay}
+          </a>
         </div>
       </section>
 
@@ -400,84 +354,3 @@ const faqSchema = {
     </div>
   </main>
 </Layout>
-
-<style>
-  .est-btn {
-    border-color: #e5e7eb;
-    background: #f7f8fb;
-    color: #050a14;
-  }
-  .est-btn.active-est {
-    border-color: #1765CE;
-    background: rgba(23, 101, 206, 0.1);
-    color: #1765CE;
-  }
-</style>
-
-<script>
-  const state = {
-    plan: 180,
-    planLabel: "Full Weekly Service",
-    size: 0,
-    sizeLabel: "Small (<12k gal)",
-    trees: 0,
-    treesLabel: "Light / Screened",
-  };
-  const rangeEl = document.getElementById("estRange");
-  const subEl = document.getElementById("estSubtitle");
-  const waLink = document.getElementById("estWaLink") as HTMLAnchorElement | null;
-  const optSpa = document.getElementById("optSpa") as HTMLInputElement | null;
-  const optSalt = document.getElementById("optSalt") as HTMLInputElement | null;
-
-  function recalc() {
-    // Chemical-only scales less with trees since homeowner skims/vacuums
-    const treeAdder = state.plan === 140 ? Math.round(state.trees * 0.35) : state.trees;
-    const sizeAdder = state.plan === 140 ? Math.round(state.size * 0.6) : state.size;
-    const low = state.plan + sizeAdder + treeAdder + (optSpa?.checked ? 10 : 0);
-    const high = low + 20;
-    if (rangeEl) rangeEl.textContent = `$${low} – $${high}`;
-    if (subEl) {
-      const note =
-        state.plan === 140
-          ? "Chemical-Only / Partial · Weekly water chemistry, baskets & photo report."
-          : state.plan === 215
-            ? "VIP All-Inclusive · Full weekly care + 2 filter cleanings/yr included."
-            : "Full Weekly Service · 4 visits/mo · No contracts · Weekly photo report included.";
-      subEl.textContent = note;
-    }
-    if (waLink) {
-      const extras = [
-        optSpa?.checked ? "Attached Spa" : "",
-        optSalt?.checked ? "Saltwater" : "Chlorine",
-      ].filter(Boolean).join(", ");
-      const msg = `Hi M&T Pool Service! I used your pricing estimator: ${state.planLabel}, ${state.sizeLabel}, ${state.treesLabel} (${extras}) — estimated $${low}-$${high}/mo. Can I get an exact quote?`;
-      waLink.href = `https://wa.me/13214049902?text=${encodeURIComponent(msg)}`;
-    }
-  }
-
-  document.querySelectorAll<HTMLElement>("[data-group]").forEach((group) => {
-    const key = group.dataset.group as "plan" | "size" | "trees";
-    group.querySelectorAll<HTMLButtonElement>(".est-btn").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        group.querySelectorAll(".est-btn").forEach((b) => b.classList.remove("active-est"));
-        btn.classList.add("active-est");
-        const val = parseInt(btn.dataset.val || "0", 10);
-        if (key === "plan") {
-          state.plan = val;
-          state.planLabel = val === 140 ? "Chemical-Only Plan" : val === 215 ? "VIP All-Inclusive Plan" : "Full Weekly Service";
-        } else if (key === "size") {
-          state.size = val;
-          state.sizeLabel = btn.textContent?.trim() || "";
-        } else {
-          state.trees = val;
-          state.treesLabel = btn.textContent?.trim() || "";
-        }
-        recalc();
-      });
-    });
-  });
-
-  optSpa?.addEventListener("change", recalc);
-  optSalt?.addEventListener("change", recalc);
-  recalc();
-</script>
