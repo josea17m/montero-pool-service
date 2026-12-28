@@ -22,7 +22,49 @@ export const SITE = {
     { days: "Saturday", time: "9:00 AM – 5:00 PM" },
     { days: "Sunday", time: "Closed" },
   ],
+  startingWeeklyPrice: "$190/mo",
+  startingWeeklyPriceFull: "$190/month",
+  startingWeeklyPriceEs: "$190/mes",
 } as const;
+
+export interface ReviewItem {
+  author: string;
+  date: string;
+  source: "Google";
+  rating: 5;
+  text: string;
+}
+
+export const REAL_REVIEWS: ReviewItem[] = [
+  {
+    author: "Amber Davies Gloyd",
+    date: "Oct 2026",
+    source: "Google",
+    rating: 5,
+    text: "M&T Pool Services has been wonderful to work with! Their communication is excellent every week. After each weekly service, I receive a detailed report explaining what was done, along with photos of my pool. I appreciate knowing exactly how our pool is being cared for. We highly recommend M&T Pool Services!",
+  },
+  {
+    author: "FirstTexan",
+    date: "Apr 2026",
+    source: "Google",
+    rating: 5,
+    text: "When I first moved in these folks came by and offered their service. I went with them and I'm glad I did. Hector does an outstanding job. My son-in-law is a former competitive swimmer and said it's the best balanced pool he's ever swam in. They're also very consistent with their scheduling — always here when I expect them. Definitely worth using.",
+  },
+  {
+    author: "Daniel van der Velde",
+    date: "2026",
+    source: "Google",
+    rating: 5,
+    text: "Highly recommended! Excellent service! They are very professional, do an outstanding job, have great communication and their attention to details and what is important to you is always their priority! They really work with you to make sure you are satisfied.",
+  },
+  {
+    author: "Joseph Perez",
+    date: "Sep 2025",
+    source: "Google",
+    rating: 5,
+    text: "I love the way this company is dedicated to their craft and spends time addressing concerns.",
+  },
+];
 
 export interface ServiceItem {
   slug: string;

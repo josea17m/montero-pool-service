@@ -189,7 +189,7 @@ export const GUIDES: GuideItem[] = [
       {
         heading: "Typical Pool Service Price Ranges in Greater Houston & Fort Bend",
         paragraphs: [
-          "Across Richmond, Katy, Sugar Land, Fulshear, and West Houston, professional full-service weekly residential pool maintenance typically falls between $175 and $265 per month (4 visits per month), depending on pool size, tree coverage, and chemical demand.",
+          "Across Richmond, Katy, Sugar Land, Fulshear, and West Houston, professional full-service weekly residential pool maintenance with M&T Pool Service starts at $190 per month (typically ranging from $190 to $265 per month depending on pool size, tree coverage, and chemical demand, with no annual lock-in contracts and a weekly digital report with photos after every visit).",
           "One-time services such as deep DE or cartridge filter cleanings generally range from $125 to $185 per cleaning (recommended every 3 to 6 months), while green-to-clean recoveries and equipment repairs are quoted upfront after inspecting your pool or equipment pad.",
         ],
       },

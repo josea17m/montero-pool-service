@@ -1,11 +1,11 @@
 ---
 import Layout from "../../layouts/Layout.astro";
-import { SITE, AREAS } from "../../data/site";
+import { SITE, AREAS, REAL_REVIEWS } from "../../data/site";
 
 const serviciosEs = [
   {
-    title: "Mantenimiento Semanal de Piscinas",
-    desc: "Prueba y balance químico completo (cloro, pH, alcalinidad, calcio), recolección de hojas, vaciado de canastas, cepillado de paredes/escalones, aspirado y revisión del equipo cada semana.",
+    title: "Mantenimiento Semanal de Piscinas (Desde $190/mes)",
+    desc: "Prueba y balance químico completo (cloro, pH, alcalinidad, calcio), recolección de hojas, vaciado de canastas, cepillado de paredes/escalones, aspirado, revisión del equipo y reporte digital con fotos después de cada visita.",
     href: "/services/pool-maintenance/",
     image: "/pool.webp",
     alt: "Mantenimiento semanal y limpieza de piscinas en Richmond, Katy y Houston TX",
@@ -40,7 +40,7 @@ const faqsEs = [
   },
   {
     q: "¿Cuánto cuesta el mantenimiento semanal de piscinas en Houston y Richmond?",
-    a: "El precio depende del tamaño de la piscina, vegetación cercana y tipo de servicio, sin contratos anuales obligatorios. Llámanos o escríbenos por WhatsApp al (321) 404-9902 para una cotización gratis el mismo día.",
+    a: "Nuestro mantenimiento semanal residencial comienza desde $190/mes sin contratos anuales obligatorios e incluye reporte digital con fotos después de cada visita. El precio exacto depende del tamaño de la piscina y árboles cercanos — llámanos o escríbenos por WhatsApp al (321) 404-9902 para una cotización gratis el mismo día.",
   },
   {
     q: "¿Pueden recuperar mi piscina si está completamente verde?",
@@ -118,7 +118,7 @@ const breadcrumbs = [
         </h1>
 
         <p class="text-white/65 text-lg md:text-xl font-light max-w-2xl leading-relaxed mb-10">
-          Mantenimiento semanal sin contratos, limpieza de filtros, recuperación de piscinas verdes y reparación de bombas, calentadores y equipos. Atención directa en español.
+          Mantenimiento semanal desde <strong class="text-white font-semibold">$190/mes</strong> sin contratos (con reporte digital y fotos cada visita), limpieza de filtros, recuperación de piscinas verdes y reparación de equipos. Atención directa en español.
         </p>
 
         <div class="flex flex-col sm:flex-row gap-4">
@@ -200,6 +200,37 @@ const breadcrumbs = [
               <p class="text-xs text-white/50">{area.neighborhoods.slice(0, 4).join(" · ")}</p>
               <p class="mt-2 text-[11px] font-mono text-white/35">ZIPs: {area.zips.slice(0, 3).join(", ")}</p>
             </a>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- Reseñas reales de Google -->
+    <section class="py-20 px-6 md:px-[5rem] xl:px-[8rem] bg-[#f7f8fb]">
+      <div class="max-w-6xl mx-auto">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+          <div>
+            <span class="section-label">5.0★ en Google</span>
+            <h2 class="mt-4 text-3xl md:text-4xl font-black text-deep">
+              Lo que dicen <span class="gradient-text">nuestros clientes</span>
+            </h2>
+          </div>
+          <a href={SITE.googleMapsUrl} target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-primary hover:underline">
+            Ver todas las reseñas en Google Maps ↗
+          </a>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+          {REAL_REVIEWS.slice(0, 2).map((review) => (
+            <figure class="bg-white rounded-2xl p-6 border border-gray-100 shadow-card flex flex-col justify-between gap-4">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-3">
+                  <div class="text-amber-400" aria-label="5 de 5 estrellas">★★★★★</div>
+                  <span class="text-[11px] font-semibold uppercase tracking-wider text-gray-400">Google · {review.date}</span>
+                </div>
+                <blockquote class="text-sm text-gray-600 font-light leading-relaxed">“{review.text}”</blockquote>
+              </div>
+              <figcaption class="text-sm font-bold text-deep pt-3 border-t border-gray-100">{review.author}</figcaption>
+            </figure>
           ))}
         </div>
       </div>

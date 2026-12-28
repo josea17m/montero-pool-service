@@ -4,7 +4,7 @@ import Services from "../sections/Services.astro";
 import Gallery from "../sections/Gallery.astro";
 import Contact from "../sections/Contact.astro";
 import Presentation from "../sections/Presentation.astro";
-import { SITE, AREAS, ADDITIONAL_CITIES } from "../data/site";
+import { SITE, AREAS, ADDITIONAL_CITIES, REAL_REVIEWS } from "../data/site";
 import { GUIDES } from "../data/guides";
 
 const faqs = [
@@ -18,7 +18,7 @@ const faqs = [
   },
   {
     q: "How much does weekly pool service cost in Houston and Richmond?",
-    a: "Pricing depends on pool size, screening/tree cover, and service type, with no long-term lock-in contracts. Call or text (321) 404-9902 or email info@mntpoolservice.com for a fast, free quote.",
+    a: "Weekly residential pool maintenance starts at $190/month with no long-term lock-in contracts and includes a weekly digital service report with photos of your pool. Final pricing depends on pool size and tree cover — call or text (321) 404-9902 or email info@mntpoolservice.com for a fast, free quote.",
   },
   {
     q: "Do you offer green-to-clean recovery, acid wash, and pool restoration?",
@@ -94,15 +94,39 @@ const alternates = [
             </a>
           </div>
         </div>
+        <!-- Real 5-star Google reviews in crawlable HTML (for visitors, Googlebot & AI search) -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5 mb-10" data-reveal>
+          {REAL_REVIEWS.map((review) => (
+            <figure class="bg-white rounded-2xl p-6 md:p-7 border border-gray-100 shadow-card flex flex-col justify-between gap-4">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-3">
+                  <div class="flex items-center gap-0.5 text-amber-400" aria-label="5 out of 5 stars">
+                    <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                  </div>
+                  <span class="text-[11px] font-semibold uppercase tracking-wider text-gray-400">
+                    {review.source} Review · {review.date}
+                  </span>
+                </div>
+                <blockquote class="text-sm md:text-[0.95rem] text-gray-600 font-light leading-relaxed">
+                  “{review.text}”
+                </blockquote>
+              </div>
+              <figcaption class="text-sm font-bold text-deep pt-3 border-t border-gray-100">
+                {review.author}
+              </figcaption>
+            </figure>
+          ))}
+        </div>
+
         <!-- Crawl-friendly local trust highlights -->
         <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-10" data-reveal>
           <div class="bg-white rounded-2xl p-6 border border-gray-100 shadow-card">
-            <p class="text-xs font-semibold uppercase tracking-wider text-primary mb-2">No Lock-In Contracts</p>
+            <p class="text-xs font-semibold uppercase tracking-wider text-primary mb-2">Starting at {SITE.startingWeeklyPrice} · No Contracts</p>
             <p class="text-sm text-gray-600 font-light leading-relaxed">Straightforward weekly service across Richmond, Katy, Sugar Land, Fulshear, and West Houston — we earn your trust every visit.</p>
           </div>
           <div class="bg-white rounded-2xl p-6 border border-gray-100 shadow-card">
-            <p class="text-xs font-semibold uppercase tracking-wider text-primary mb-2">Consistent Chemistry &amp; Updates</p>
-            <p class="text-sm text-gray-600 font-light leading-relaxed">Balanced chlorine, pH, alkalinity, and stabilizer plus proactive pump and filter checks built for Texas heat and storms.</p>
+            <p class="text-xs font-semibold uppercase tracking-wider text-primary mb-2">Weekly Photo &amp; Chemistry Report</p>
+            <p class="text-sm text-gray-600 font-light leading-relaxed">After every weekly visit you receive a detailed digital report with pool photos and water chemistry readings.</p>
           </div>
           <div class="bg-white rounded-2xl p-6 border border-gray-100 shadow-card">
             <p class="text-xs font-semibold uppercase tracking-wider text-primary mb-2">Bilingual Local Team</p>
