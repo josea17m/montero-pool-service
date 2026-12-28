@@ -189,7 +189,7 @@ export const GUIDES: GuideItem[] = [
       {
         heading: "Typical Pool Service Price Ranges in Greater Houston & Fort Bend",
         paragraphs: [
-          "Across Richmond, Katy, Sugar Land, Fulshear, and West Houston, M&T Pool Service offers three transparent weekly tiers with no annual lock-in contracts and a weekly digital report with pool photos: Chemical-Only / Partial service starting at $140/month (ideal for robotic cleaners), Full Weekly Maintenance starting at $190/month (typically $190–$265/month depending on size and tree cover), and our VIP All-Inclusive Plan starting at $215/month with 2 deep filter cleanings per year included.",
+          "Across Richmond, Katy, Sugar Land, Fulshear, and West Houston, M&T Pool Service offers three transparent weekly tiers with no annual lock-in contracts and a weekly digital report with pool photos: Chemical-Only / Partial service starting at $140/month (ideal for robotic cleaners), Full Weekly Maintenance starting at $180/month (typically $180–$260/month depending on size and tree cover), and our VIP All-Inclusive Plan starting at $215/month with 2 deep filter cleanings per year included.",
           "One-time services include DE or cartridge filter cleanings ($100–$140, recommended every 3–6 months), One-Time / Vacation Pool Cleanings starting at $85/visit for clear pools, Pre-Purchase Pool Inspections ($175 with written photo report), and free upfront quotes for green-to-clean recoveries and equipment repairs.",
         ],
       },
@@ -342,7 +342,7 @@ export const GUIDES: GuideItem[] = [
       {
         heading: "Real Maintenance Cost Comparison in Fort Bend & West Houston",
         paragraphs: [
-          "Weekly professional maintenance for both chlorine and saltwater pools with M&T Pool Service starts at $190/month (no long-term contracts, including a detailed weekly report with photos). Over 5 years, saltwater owners buy less bulk chlorine week to week, but should budget for periodic salt cell acid cleanings (every 3–6 months) and cell replacement every 3 to 5 years ($700–$1,200+ depending on brand and gallonage).",
+          "Weekly professional maintenance for both chlorine and saltwater pools with M&T Pool Service starts at $180/month (no long-term contracts, including a detailed weekly report with photos). Over 5 years, saltwater owners buy less bulk chlorine week to week, but should budget for periodic salt cell acid cleanings (every 3–6 months) and cell replacement every 3 to 5 years ($700–$1,200+ depending on brand and gallonage).",
           "Traditional chlorine pools have lower upfront equipment cost and zero salt corrosion risk on soft stone decking, making them a great fit for older established yards in Pecan Grove, First Colony, and Mission Bend.",
         ],
       },

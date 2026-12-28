@@ -10,7 +10,7 @@ const breadcrumbs = [
 const pricingFaqs = [
   {
     q: "What is the difference between Chemical-Only, Full Service, and the VIP Plan?",
-    a: "Chemical-Only (starting at $140/month) covers weekly water testing, chemical balancing, basket clearing, equipment checks, and photo reports — ideal if you run a robotic cleaner and skim/vacuum yourself. Full Weekly Service (starting at $190/month) adds full skimming, wall/step brushing, and floor vacuuming. Our VIP All-Inclusive Plan (starting at $215/month) includes everything in Full Service plus 2 deep DE or cartridge filter cleanings per year and priority repair scheduling.",
+    a: "Chemical-Only (starting at $140/month) covers weekly water testing, chemical balancing, basket clearing, equipment checks, and photo reports — ideal if you run a robotic cleaner and skim/vacuum yourself. Full Weekly Service (starting at $180/month) adds full skimming, wall/step brushing, and floor vacuuming. Our VIP All-Inclusive Plan (starting at $215/month) includes everything in Full Service plus 2 deep DE or cartridge filter cleanings per year and priority repair scheduling.",
   },
   {
     q: "Do you require an annual contract for any of your pool plans?",
@@ -43,10 +43,10 @@ const offerCatalogSchema = {
     {
       "@type": "Offer",
       name: "Full Weekly Pool Maintenance",
-      price: "190",
+      price: "180",
       priceCurrency: "USD",
       description:
-        "Starting at $190/month: complete 5-point weekly pool cleaning, water chemistry balancing, skimming, brushing, vacuuming, equipment check, and weekly photo report.",
+        "Starting at $180/month: complete 5-point weekly pool cleaning, water chemistry balancing, skimming, brushing, vacuuming, equipment check, and weekly photo report.",
       url: `${SITE.url}/services/pool-maintenance/`,
     },
     {
@@ -101,7 +101,7 @@ const faqSchema = {
 
 <Layout
   title="Pool Service Plans & Pricing | Chemical, Full, VIP & Inspections | Houston, TX | M&T Pool Service"
-  description="Transparent pool service plans in Richmond, Katy, Sugar Land, Fulshear & Houston, TX: Chemical-Only ($140/mo), Full Weekly ($190/mo), VIP + Filters ($215/mo), Filter Cleaning ($100–$140), One-Time Clean ($85) & Inspections ($175)."
+  description="Transparent pool service plans in Richmond, Katy, Sugar Land, Fulshear & Houston, TX: Chemical-Only ($140/mo), Full Weekly ($180/mo), VIP + Filters ($215/mo), Filter Cleaning ($100–$140), One-Time Clean ($85) & Inspections ($175)."
   breadcrumbs={breadcrumbs}
   extraSchemas={[offerCatalogSchema, faqSchema]}
 >
@@ -168,7 +168,7 @@ const faqSchema = {
             <h2 class="text-2xl font-bold text-deep">Full Weekly Service</h2>
             <p class="mt-3 flex items-baseline gap-1.5">
               <span class="text-sm text-gray-400 font-medium">Starting at</span>
-              <span class="text-4xl font-black gradient-text">$190</span>
+              <span class="text-4xl font-black gradient-text">$180</span>
               <span class="text-sm text-gray-500">/month</span>
             </p>
             <p class="mt-3 text-sm text-gray-500 font-light leading-relaxed">
@@ -299,7 +299,7 @@ const faqSchema = {
                 <p class="text-xs font-semibold uppercase tracking-wider text-gray-400 mb-2">1. Service Plan</p>
                 <div class="grid grid-cols-3 gap-2.5" data-group="plan">
                   <button type="button" data-val="140" class="est-btn px-3 py-3 rounded-xl border text-xs sm:text-sm font-semibold transition-all">Chemical ($140+)</button>
-                  <button type="button" data-val="190" class="est-btn active-est px-3 py-3 rounded-xl border text-xs sm:text-sm font-semibold transition-all">Full ($190+)</button>
+                  <button type="button" data-val="180" class="est-btn active-est px-3 py-3 rounded-xl border text-xs sm:text-sm font-semibold transition-all">Full ($180+)</button>
                   <button type="button" data-val="215" class="est-btn px-3 py-3 rounded-xl border text-xs sm:text-sm font-semibold transition-all">VIP ($215+)</button>
                 </div>
               </div>
@@ -337,7 +337,7 @@ const faqSchema = {
 
           <div class="lg:col-span-5 bg-deep text-white rounded-3xl p-7 text-center space-y-4">
             <p class="text-xs uppercase tracking-widest text-white/50 font-semibold">Estimated Monthly Rate</p>
-            <p id="estRange" class="text-4xl md:text-5xl font-black gradient-text">$190 – $210</p>
+            <p id="estRange" class="text-4xl md:text-5xl font-black gradient-text">$180 – $200</p>
             <p id="estSubtitle" class="text-xs text-white/60 leading-relaxed">
               Full Weekly Service · 4 visits/mo · No contracts · Weekly photo report included.
             </p>
@@ -416,7 +416,7 @@ const faqSchema = {
 
 <script>
   const state = {
-    plan: 190,
+    plan: 180,
     planLabel: "Full Weekly Service",
     size: 0,
     sizeLabel: "Small (<12k gal)",
