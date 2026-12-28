@@ -302,4 +302,125 @@ export const GUIDES: GuideItem[] = [
     ],
     relatedServiceSlug: "filter-cleaning",
   },
+  {
+    slug: "saltwater-vs-chlorine-pool-houston-tx",
+    href: "/guides/saltwater-vs-chlorine-pool-houston-tx/",
+    title: "Saltwater vs. Chlorine Pools in Houston, TX: Maintenance, Corrosion & Cost",
+    metaTitle: "Saltwater vs. Chlorine Pools in Houston, TX | M&T Pool Service",
+    metaDescription:
+      "Comparing saltwater and traditional chlorine pools in Richmond, Katy, Sugar Land & Fulshear, TX: stone corrosion, cell cleaning, weekly chemistry & real upkeep costs.",
+    category: "Pool Ownership",
+    readTime: "5 min read",
+    publishedDate: "2026-12-27",
+    updatedDate: "2026-12-27",
+    heroImage: "/pool2.webp",
+    heroImageWidth: 540,
+    heroImageHeight: 960,
+    heroAlt: "Sparkling saltwater residential swimming pool maintained in Katy and Sugar Land, TX",
+    summary:
+      "Saltwater pools are hugely popular across Katy, Sugar Land, Richmond, and Fulshear — but they are not maintenance-free. Here is how saltwater and traditional chlorine pools really compare in the Greater Houston climate.",
+    sections: [
+      {
+        heading: "How a Saltwater Pool Actually Works (Yes, It Still Uses Chlorine)",
+        paragraphs: [
+          "The biggest myth among new Texas pool owners is that a saltwater pool is chlorine-free. In reality, a salt chlorine generator (such as Pentair IntelliChlor, Hayward AquaRite, or Jandy AquaPure) uses electrolysis to convert dissolved pool salt (~3,000–3,500 ppm) into pure chlorine sanitizer automatically as water passes through the salt cell.",
+          "That steady, low-level chlorine generation produces silky-feeling water with fewer harsh chloramine odors — which is why so many families in Cinco Ranch, Aliana, Cross Creek Ranch, and Riverstone prefer saltwater systems.",
+        ],
+      },
+      {
+        heading: "Houston Climate Realities: Flagstone, pH Drift & Heavy Rain",
+        paragraphs: [
+          "Gulf Coast heat, torrential rainstorms, and popular Texas backyard finishes create a few specific quirks for saltwater pools:",
+        ],
+        bullets: [
+          "Constant pH Creep: Saltwater generators naturally push water pH upward every week, requiring consistent muriatic acid dosing so calcium scale does not build up on tile lines and inside the salt cell.",
+          "Soft Natural Stone Coping: Porous Oklahoma flagstone and soft limestone coping can flake or pit over years of splash-out salt crystals if not properly sealed and rinsed after heavy swim days.",
+          "Heavy Rain Dilution: A 4-inch Houston storm can wash out salt and cyanuric acid (stabilizer) rapidly, forcing the cell to run at 100% output and shortening cell lifespan unless levels are rebalanced promptly.",
+          "Winter Cold Water Cutoff: Most salt cells automatically stop generating chlorine when Houston pool water drops below ~52–55°F, meaning liquid chlorine must still be added manually during winter cold snaps.",
+        ],
+      },
+      {
+        heading: "Real Maintenance Cost Comparison in Fort Bend & West Houston",
+        paragraphs: [
+          "Weekly professional maintenance for both chlorine and saltwater pools with M&T Pool Service starts at $190/month (no long-term contracts, including a detailed weekly report with photos). Over 5 years, saltwater owners buy less bulk chlorine week to week, but should budget for periodic salt cell acid cleanings (every 3–6 months) and cell replacement every 3 to 5 years ($700–$1,200+ depending on brand and gallonage).",
+          "Traditional chlorine pools have lower upfront equipment cost and zero salt corrosion risk on soft stone decking, making them a great fit for older established yards in Pecan Grove, First Colony, and Mission Bend.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Does a saltwater pool still need weekly pool service in Houston?",
+        a: "Yes. Saltwater pools still require weekly pH and acid balancing, stabilizer checks, skimming, brushing, basket clearing, filter monitoring, and regular salt cell inspections to prevent calcium buildup and algae.",
+      },
+      {
+        q: "How often should my salt cell be inspected and cleaned?",
+        a: "We inspect salt cells every 3 months in Greater Houston and only perform gentle acid cleaning when white calcium scale is visibly forming on the titanium plates, which maximizes cell life.",
+      },
+      {
+        q: "Can M&T Pool Service repair or replace my Pentair, Hayward, or Jandy salt system?",
+        a: "Yes — we diagnose salt cell error lights, flow switches, control boards, and replacements across Richmond, Katy, Sugar Land, Fulshear, Missouri City, Rosenberg, Stafford, and West Houston.",
+      },
+    ],
+    relatedServiceSlug: "pool-maintenance",
+  },
+  {
+    slug: "pool-pump-repair-vs-replace-variable-speed-texas",
+    href: "/guides/pool-pump-repair-vs-replace-variable-speed-texas/",
+    title: "Pool Pump Loud, Leaking, or Dead? Repair vs. Variable-Speed Upgrade in Houston, TX",
+    metaTitle: "Pool Pump Repair vs. Variable-Speed Upgrade | Houston, TX | M&T Pool Service",
+    metaDescription:
+      "Noisy, leaking, or dead pool pump in Richmond, Katy, or Sugar Land, TX? Learn when a simple seal/motor repair makes sense vs. upgrading to a variable-speed pump.",
+    category: "Equipment Repair",
+    readTime: "5 min read",
+    publishedDate: "2026-12-27",
+    updatedDate: "2026-12-27",
+    heroImage: "/pool4.webp",
+    heroImageWidth: 540,
+    heroImageHeight: 960,
+    heroAlt: "Clear backyard swimming pool circulating smoothly with an energy-efficient pump in Houston, TX",
+    summary:
+      "When a pool pump starts screeching, dripping water under the motor, or tripping the breaker in 95°F Houston heat, you only have a few days before the water turns green. Here is how to decide honestly between repairing your pump or upgrading to a variable-speed model.",
+    sections: [
+      {
+        heading: "4 Common Pool Pump Problems We Can Often Repair Same Week",
+        paragraphs: [
+          "Not every noisy or leaking pump needs a full $1,500+ replacement. Many equipment pad failures across Richmond, Katy, Sugar Land, and West Houston are quick, affordable repairs when caught early:",
+        ],
+        bullets: [
+          "Water Dripping Between Motor & Pump Housing: Usually a worn mechanical shaft seal ($150–$275 repair). Catching it early prevents water from entering the motor bearings and rusting out the shaft.",
+          "Pump Hums for a Few Seconds Then Clicks Off: Frequently a failed start/run capacitor or seized impeller jammed with pine needles/pebbles — often a straightforward repair.",
+          "Pump Loses Prime or Pulls Air Bubbles: Typically caused by a dry/cracked pump lid O-ring, loose union nut, low pool water level, or suction-side diverter valve seal leak.",
+          "Loud Grinding or Screaming Noise: Worn motor bearings (usually caused by an old shaft seal leak). If the wet-end housing is still solid, a motor + seal swap may be cheaper than replacing the whole pump.",
+        ],
+      },
+      {
+        heading: "When Upgrading to a Variable-Speed Pump Pays for Itself in Texas",
+        paragraphs: [
+          "Since federal DOE efficiency regulations took effect, most older high-horsepower single-speed replacement motors are phased out anyway — and running an old 2 HP single-speed pump 8–10 hours a day in Greater Houston easily costs $60 to $110 per month in electricity.",
+          "Modern variable-speed pumps (such as Pentair IntelliFlo3, Hayward TriStar VS, or Jandy ePump) run whisper-quiet at lower RPMs for longer filtration cycles, cutting pool pump electricity usage by 50% to 75% — often saving $400 to $700 per year on Texas electric bills while improving water clarity and reducing filter strain.",
+        ],
+      },
+      {
+        heading: "Honest Diagnostics First — Text Us a 10-Second Video",
+        paragraphs: [
+          "You do not need to guess whether you need a shaft seal, capacitor, motor, or full variable-speed upgrade. Text or WhatsApp a short photo or 10-second video of your pump running (plus the label on the motor) to (321) 404-9902 and our technicians will give you an upfront repair vs. replacement recommendation across Richmond, Katy, Sugar Land, Fulshear, Missouri City, Rosenberg, Stafford, and West Houston.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How long can my pool go without a running pump in Houston summer heat?",
+        a: "In summer Texas temperatures (85–95°F+), stagnant pool water can start turning hazy or green in just 2 to 4 days. If your pump stops, brush daily and add liquid chlorine while waiting for fast repair.",
+      },
+      {
+        q: "Which variable-speed pool pump brands do you install and repair?",
+        a: "We diagnose, repair, and install Pentair, Hayward, and Jandy variable-speed pumps and integrate them with existing automation panels and freeze-protection sensors.",
+      },
+      {
+        q: "Do you offer upfront repair estimates before replacing parts?",
+        a: "Yes. We inspect your equipment pad, explain what failed and why, and give you a clear upfront quote before doing any work.",
+      },
+    ],
+    relatedServiceSlug: "pool-repair",
+  },
 ];

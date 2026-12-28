@@ -41,6 +41,12 @@ export const GET: APIRoute = () => {
   </url>`,
     ),
     `  <url>
+    <loc>${SITE.url}/pricing/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>`,
+    `  <url>
     <loc>${SITE.url}/guides/</loc>
     <lastmod>${LASTMOD}</lastmod>
     <changefreq>weekly</changefreq>

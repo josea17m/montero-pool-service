@@ -1,0 +1,352 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { SITE, AREAS } from "../data/site";
+
+const breadcrumbs = [
+  { name: "Home", url: "/" },
+  { name: "Pricing & Estimate", url: "/pricing/" },
+];
+
+const pricingFaqs = [
+  {
+    q: "How much does weekly pool maintenance cost with M&T Pool Service?",
+    a: "Weekly residential pool maintenance starts at $190/month (4 visits per month) with no annual contracts. Final pricing depends on pool size, attached spa, and tree coverage, and every visit includes a digital report with photos and water chemistry readings.",
+  },
+  {
+    q: "Are routine balancing chemicals included in weekly pool service?",
+    a: "We provide transparent, all-clear monthly quotes tailored to your pool's size and sanitizer type (chlorine or saltwater) with zero surprise add-on fees — we always ask before any specialty treatment like phosphate remover or salt bags.",
+  },
+  {
+    q: "How much is a DE or cartridge filter cleaning in Richmond, Katy, or Houston?",
+    a: "Deep tear-down DE and cartridge filter cleanings typically range from $125 to $185 depending on filter size and type, and are recommended every 3 to 6 months in the Greater Houston climate.",
+  },
+  {
+    q: "How do I get an exact quote for green-to-clean or equipment repair?",
+    a: "Text or WhatsApp a photo of your pool or equipment pad to (321) 404-9902, or use our instant estimator above to send your pool details for a free same-day quote.",
+  },
+];
+
+const offerCatalogSchema = {
+  "@context": "https://schema.org",
+  "@type": "OfferCatalog",
+  name: "M&T Pool Service Pricing — Greater Houston & Fort Bend, TX",
+  itemListElement: [
+    {
+      "@type": "Offer",
+      name: "Weekly Pool Maintenance",
+      price: "190",
+      priceCurrency: "USD",
+      description:
+        "Starting at $190/month for no-contract weekly pool cleaning, water chemistry balancing, brushing, skimming, vacuuming, equipment check, and weekly photo report.",
+      url: `${SITE.url}/services/pool-maintenance/`,
+    },
+    {
+      "@type": "Offer",
+      name: "DE & Cartridge Pool Filter Cleaning",
+      price: "125",
+      priceCurrency: "USD",
+      description:
+        "Typical range $125–$185 for full filter disassembly, grid/cartridge inspection, pressure washing, O-ring lubrication, and flow check.",
+      url: `${SITE.url}/services/filter-cleaning/`,
+    },
+  ],
+};
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: pricingFaqs.map((item) => ({
+    "@type": "Question",
+    name: item.q,
+    acceptedAnswer: { "@type": "Answer", text: item.a },
+  })),
+};
+---
+
+<Layout
+  title="Pool Service Pricing & Instant Estimator | Houston & Richmond, TX | M&T Pool Service"
+  description="Transparent pool service pricing in Richmond, Katy, Sugar Land, Fulshear & Houston, TX. Weekly pool cleaning from $190/mo with no contracts & weekly photo reports. (321) 404-9902."
+  breadcrumbs={breadcrumbs}
+  extraSchemas={[offerCatalogSchema, faqSchema]}
+>
+  <main class="px-6 md:px-[5rem] pt-[115px] pb-24 xl:px-[8rem] bg-[#f7f8fb]">
+    <div class="max-w-6xl mx-auto">
+      <!-- Breadcrumb -->
+      <div class="inline-flex items-center gap-2 mb-6 text-xs font-medium uppercase tracking-wide text-gray-500">
+        <a href="/" class="hover:text-primary transition-colors">Home</a>
+        <span>/</span>
+        <span class="text-primary">Pricing</span>
+      </div>
+
+      <!-- Heading -->
+      <div class="mb-12 max-w-3xl">
+        <span class="section-label">Transparent Pricing · No Contracts</span>
+        <h1 class="mt-4 text-4xl md:text-5xl font-black tracking-tight text-deep leading-tight">
+          Pool Service Pricing in <span class="gradient-text">Houston &amp; Fort Bend, TX</span>
+        </h1>
+        <p class="mt-4 text-gray-500 font-light text-lg leading-relaxed">
+          Honest, month-to-month rates with zero annual lock-in contracts. Every weekly visit includes a detailed digital service report with photos of your pool.
+        </p>
+      </div>
+
+      <!-- Core Pricing Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-14">
+        <div class="bg-white rounded-3xl p-8 border-2 border-primary/30 shadow-card flex flex-col justify-between relative">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-primary/10 text-primary mb-4">Most Popular</span>
+            <h2 class="text-2xl font-bold text-deep">Weekly Pool Maintenance</h2>
+            <p class="mt-3 flex items-baseline gap-1.5">
+              <span class="text-sm text-gray-400 font-medium">Starting at</span>
+              <span class="text-4xl font-black gradient-text">$190</span>
+              <span class="text-sm text-gray-500">/month</span>
+            </p>
+            <p class="mt-3 text-sm text-gray-500 font-light leading-relaxed">
+              Full 5-point weekly visit (4 visits/month) for chlorine or saltwater residential pools across Greater Houston.
+            </p>
+            <ul class="mt-5 space-y-2 text-sm text-gray-600">
+              <li>✓ Water chemistry testing &amp; balancing</li>
+              <li>✓ Skimming, basket clearing &amp; brushing</li>
+              <li>✓ Floor vacuuming &amp; equipment pad check</li>
+              <li>✓ Weekly digital report with pool photos</li>
+              <li>✓ Month-to-month — no annual contracts</li>
+            </ul>
+          </div>
+          <a
+            href="/#contact-us"
+            data-track-event="quote_click"
+            data-track-location="pricing_weekly"
+            class="mt-7 w-full text-center py-3.5 rounded-full font-semibold text-white transition-all hover:-translate-y-0.5 hover:shadow-glow"
+            style="background:linear-gradient(135deg,#1765CE,#0ea5e9)"
+          >
+            Get Exact Weekly Quote
+          </a>
+        </div>
+
+        <div class="bg-white rounded-3xl p-8 border border-gray-100 shadow-card flex flex-col justify-between">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-gray-100 text-gray-600 mb-4">Every 3–6 Months</span>
+            <h2 class="text-2xl font-bold text-deep">DE &amp; Cartridge Filter Cleaning</h2>
+            <p class="mt-3 flex items-baseline gap-1.5">
+              <span class="text-sm text-gray-400 font-medium">Typical</span>
+              <span class="text-4xl font-black text-deep">$125–$185</span>
+            </p>
+            <p class="mt-3 text-sm text-gray-500 font-light leading-relaxed">
+              Full filter tear-down and deep wash for Pentair, Hayward, and Jandy cartridge and DE tanks.
+            </p>
+            <ul class="mt-5 space-y-2 text-sm text-gray-600">
+              <li>✓ Safe shutdown &amp; depressurization</li>
+              <li>✓ Grid/cartridge tear &amp; manifold inspection</li>
+              <li>✓ Deep pressure wash &amp; degreasing</li>
+              <li>✓ Belly-band O-ring cleaning &amp; lubrication</li>
+              <li>✓ Fresh DE recharge &amp; clean PSI check</li>
+            </ul>
+          </div>
+          <a
+            href="/services/filter-cleaning/"
+            class="mt-7 w-full text-center py-3.5 rounded-full font-semibold text-primary border border-primary/25 hover:bg-primary/5 transition-colors"
+          >
+            See Filter Cleaning Process →
+          </a>
+        </div>
+
+        <div class="bg-white rounded-3xl p-8 border border-gray-100 shadow-card flex flex-col justify-between">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-gray-100 text-gray-600 mb-4">Same-Day Photo Quote</span>
+            <h2 class="text-2xl font-bold text-deep">Green-to-Clean &amp; Repairs</h2>
+            <p class="mt-3 flex items-baseline gap-1.5">
+              <span class="text-3xl font-black text-deep">Free Estimate</span>
+            </p>
+            <p class="mt-3 text-sm text-gray-500 font-light leading-relaxed">
+              Upfront quotes before any work starts — send a photo of your green pool or equipment pad via text or WhatsApp.
+            </p>
+            <ul class="mt-5 space-y-2 text-sm text-gray-600">
+              <li>✓ Green-to-clean algae recovery &amp; acid wash</li>
+              <li>✓ Pumps, motors &amp; variable-speed upgrades</li>
+              <li>✓ Gas, electric &amp; heat-pump heaters</li>
+              <li>✓ PVC freeze leaks, valves &amp; actuators</li>
+              <li>✓ Pentair, Hayward &amp; Jandy automation</li>
+            </ul>
+          </div>
+          <a
+            href={SITE.whatsappHref}
+            target="_blank"
+            rel="noopener noreferrer"
+            data-track-event="whatsapp_click"
+            data-track-location="pricing_repair"
+            class="mt-7 w-full text-center py-3.5 rounded-full font-semibold text-white transition-all hover:-translate-y-0.5"
+            style="background:#25D366"
+          >
+            WhatsApp Photo for Quote
+          </a>
+        </div>
+      </div>
+
+      <!-- Interactive Instant Weekly Estimator -->
+      <section class="bg-white rounded-3xl border border-gray-100 shadow-card p-7 md:p-10 mb-14" id="estimator">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-7 space-y-6">
+            <div>
+              <span class="section-label">Instant Estimator</span>
+              <h2 class="mt-3 text-2xl md:text-3xl font-black text-deep">
+                Estimate Your <span class="gradient-text">Weekly Pool Rate</span>
+              </h2>
+              <p class="mt-2 text-sm text-gray-500 font-light">
+                Select your pool details below to see a realistic monthly range in Richmond, Katy, Sugar Land, Fulshear, or West Houston.
+              </p>
+            </div>
+
+            <div class="space-y-4">
+              <div>
+                <p class="text-xs font-semibold uppercase tracking-wider text-gray-400 mb-2">1. Pool Size</p>
+                <div class="grid grid-cols-3 gap-2.5" data-group="size">
+                  <button type="button" data-val="0" class="est-btn active-est px-3 py-3 rounded-xl border text-xs sm:text-sm font-semibold transition-all">Small (&lt;12k gal)</button>
+                  <button type="button" data-val="20" class="est-btn px-3 py-3 rounded-xl border text-xs sm:text-sm font-semibold transition-all">Medium (12–20k)</button>
+                  <button type="button" data-val="45" class="est-btn px-3 py-3 rounded-xl border text-xs sm:text-sm font-semibold transition-all">Large (20k+ gal)</button>
+                </div>
+              </div>
+
+              <div>
+                <p class="text-xs font-semibold uppercase tracking-wider text-gray-400 mb-2">2. Trees &amp; Yard Debris</p>
+                <div class="grid grid-cols-3 gap-2.5" data-group="trees">
+                  <button type="button" data-val="0" class="est-btn active-est px-3 py-3 rounded-xl border text-xs sm:text-sm font-semibold transition-all">Light / Screened</button>
+                  <button type="button" data-val="15" class="est-btn px-3 py-3 rounded-xl border text-xs sm:text-sm font-semibold transition-all">Moderate Trees</button>
+                  <button type="button" data-val="30" class="est-btn px-3 py-3 rounded-xl border text-xs sm:text-sm font-semibold transition-all">Heavy Oak / Leaves</button>
+                </div>
+              </div>
+
+              <div class="flex flex-wrap gap-4 pt-1">
+                <label class="inline-flex items-center gap-2 text-sm font-medium text-deep cursor-pointer">
+                  <input id="optSpa" type="checkbox" class="w-4 h-4 accent-primary" />
+                  Attached Spa / Waterfall (+$10)
+                </label>
+                <label class="inline-flex items-center gap-2 text-sm font-medium text-deep cursor-pointer">
+                  <input id="optSalt" type="checkbox" class="w-4 h-4 accent-primary" />
+                  Saltwater System
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 bg-deep text-white rounded-3xl p-7 text-center space-y-4">
+            <p class="text-xs uppercase tracking-widest text-white/50 font-semibold">Estimated Monthly Rate</p>
+            <p id="estRange" class="text-4xl md:text-5xl font-black gradient-text">$190 – $210</p>
+            <p class="text-xs text-white/60 leading-relaxed">
+              Per month · Weekly service (4 visits/mo) · No long-term contracts · Detailed weekly photo report included.
+            </p>
+            <div class="pt-2 flex flex-col gap-3">
+              <a
+                id="estWaLink"
+                href={SITE.whatsappHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                data-track-event="whatsapp_click"
+                data-track-location="pricing_estimator"
+                class="w-full py-3.5 rounded-full font-semibold text-white text-sm transition-all hover:-translate-y-0.5"
+                style="background:#25D366"
+              >
+                Send This Estimate via WhatsApp
+              </a>
+              <a
+                href={SITE.phoneHref}
+                data-track-event="call_click"
+                data-track-location="pricing_estimator"
+                class="w-full py-3.5 rounded-full font-semibold text-white text-sm border border-white/20 bg-white/10 hover:bg-white/20 transition-all"
+              >
+                Call {SITE.phoneDisplay}
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="max-w-4xl mx-auto mb-14">
+        <div class="text-center mb-10">
+          <span class="section-label">Pricing FAQ</span>
+          <h2 class="mt-4 text-3xl font-black text-deep">Common Pricing Questions</h2>
+        </div>
+        <div class="flex flex-col gap-3">
+          {pricingFaqs.map((item) => (
+            <details class="group bg-white border border-gray-100 rounded-2xl overflow-hidden shadow-card">
+              <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer list-none font-semibold text-deep text-base select-none">
+                {item.q}
+                <span class="flex-shrink-0 w-6 h-6 rounded-full flex items-center justify-center bg-primary/10 text-primary group-open:rotate-45 transition-transform duration-300">+</span>
+              </summary>
+              <p class="px-6 pb-5 text-gray-500 text-sm font-light leading-relaxed">{item.a}</p>
+            </details>
+          ))}
+        </div>
+      </section>
+
+      <!-- Areas footer links -->
+      <div class="text-center">
+        <p class="text-xs font-semibold uppercase tracking-wider text-gray-400 mb-3">Areas We Serve</p>
+        <div class="flex flex-wrap justify-center gap-2">
+          {AREAS.map((area) => (
+            <a href={area.href} class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white border border-gray-200 text-deep hover:border-primary hover:text-primary transition-colors">
+              {area.city}, {area.state}
+            </a>
+          ))}
+        </div>
+      </div>
+    </div>
+  </main>
+</Layout>
+
+<style>
+  .est-btn {
+    border-color: #e5e7eb;
+    background: #f7f8fb;
+    color: #050a14;
+  }
+  .est-btn.active-est {
+    border-color: #1765CE;
+    background: rgba(23, 101, 206, 0.1);
+    color: #1765CE;
+  }
+</style>
+
+<script>
+  const state = { size: 0, sizeLabel: "Small (<12k gal)", trees: 0, treesLabel: "Light / Screened" };
+  const rangeEl = document.getElementById("estRange");
+  const waLink = document.getElementById("estWaLink") as HTMLAnchorElement | null;
+  const optSpa = document.getElementById("optSpa") as HTMLInputElement | null;
+  const optSalt = document.getElementById("optSalt") as HTMLInputElement | null;
+
+  function recalc() {
+    const low = 190 + state.size + state.trees + (optSpa?.checked ? 10 : 0);
+    const high = low + 20;
+    if (rangeEl) rangeEl.textContent = `$${low} – $${high}`;
+    if (waLink) {
+      const extras = [
+        optSpa?.checked ? "Attached Spa" : "",
+        optSalt?.checked ? "Saltwater" : "Chlorine",
+      ].filter(Boolean).join(", ");
+      const msg = `Hi M&T Pool Service! I used your pricing estimator: ${state.sizeLabel}, ${state.treesLabel} (${extras}) — estimated $${low}-$${high}/mo. Can I get an exact weekly quote?`;
+      waLink.href = `https://wa.me/13214049902?text=${encodeURIComponent(msg)}`;
+    }
+  }
+
+  document.querySelectorAll<HTMLElement>("[data-group]").forEach((group) => {
+    const key = group.dataset.group as "size" | "trees";
+    group.querySelectorAll<HTMLButtonElement>(".est-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        group.querySelectorAll(".est-btn").forEach((b) => b.classList.remove("active-est"));
+        btn.classList.add("active-est");
+        const val = parseInt(btn.dataset.val || "0", 10);
+        if (key === "size") {
+          state.size = val;
+          state.sizeLabel = btn.textContent?.trim() || "";
+        } else {
+          state.trees = val;
+          state.treesLabel = btn.textContent?.trim() || "";
+        }
+        recalc();
+      });
+    });
+  });
+
+  optSpa?.addEventListener("change", recalc);
+  optSalt?.addEventListener("change", recalc);
+  recalc();
+</script>
