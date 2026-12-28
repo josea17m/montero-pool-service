@@ -4,85 +4,77 @@ import { SITE, AREAS } from "../data/site";
 
 const breadcrumbs = [
   { name: "Home", url: "/" },
-  { name: "Pricing & Plans", url: "/pricing/" },
+  { name: "Service Plans", url: "/pricing/" },
 ];
 
 const pricingFaqs = [
   {
-    q: "What is the difference between Chemical-Only, Full Service, and the VIP Plan?",
-    a: "Chemical-Only (starting at $140/month) covers weekly water testing, chemical balancing, basket clearing, equipment checks, and photo reports — ideal if you run a robotic cleaner and skim/vacuum yourself. Full Weekly Service (starting at $180/month) adds full skimming, wall/step brushing, and floor vacuuming. Our VIP All-Inclusive Plan (starting at $215/month) includes everything in Full Service plus 2 deep DE or cartridge filter cleanings per year and priority repair scheduling.",
+    q: "What is the difference between Chemical-Only, Full Weekly Service, and the VIP Plan?",
+    a: "Chemical-Only / Partial covers weekly water testing, chemical balancing, basket clearing, equipment checks, and photo reports — ideal if you run a robotic cleaner and skim/vacuum yourself. Full Weekly Service adds full surface skimming, wall/step brushing, and floor vacuuming. Our VIP Annual Care Plan includes everything in Full Service plus 2 deep DE or cartridge filter cleanings per year and priority repair scheduling.",
+  },
+  {
+    q: "How do I get a price quote for my pool?",
+    a: "Because every backyard pool differs in gallonage, tree cover, and equipment setup, all final estimates are provided directly by our technician after a quick on-site check or photo review. Call or text (321) 404-9902 for a free quote.",
   },
   {
     q: "Do you require an annual contract for any of your pool plans?",
     a: "No long-term lock-in contracts. Every weekly plan is straightforward month-to-month service across Richmond, Katy, Sugar Land, Fulshear, Missouri City, Rosenberg, Stafford, and West Houston.",
   },
   {
-    q: "What is included in a Pre-Purchase Pool Inspection ($175)?",
+    q: "What is included in a Pre-Purchase Pool Inspection?",
     a: "Our 45-minute Pre-Purchase Pool Inspection evaluates the pool surface, tile, coping, pump, motor, filter pressure, heater operation, valves, salt cell, and visible equipment pad plumbing — delivered as a clear written digital report with photos, ideal for home buyers, sellers, and realtors.",
   },
   {
     q: "Can I book a one-time pool cleaning before a party or while on vacation?",
-    a: "Yes! Our One-Time / Vacation Clean starts at $85 per visit for clear, maintained pools (skimming, brushing, vacuuming, basket clearing, and water chemistry balancing). If a pool is green or neglected, text a photo to (321) 404-9902 for a free green-to-clean quote.",
+    a: "Yes! We offer One-Time and Vacation Pool Cleanings for clear, maintained pools (skimming, brushing, vacuuming, basket clearing, and water balancing). If a pool is green or neglected, text a photo to (321) 404-9902 for a free green-to-clean assessment.",
   },
 ];
 
 const offerCatalogSchema = {
   "@context": "https://schema.org",
   "@type": "OfferCatalog",
-  name: "M&T Pool Service Plans & Pricing — Greater Houston & Fort Bend, TX",
+  name: "M&T Pool Service Plans — Greater Houston & Fort Bend, TX",
   itemListElement: [
     {
       "@type": "Offer",
       name: "Chemical-Only / Partial Weekly Pool Plan",
-      price: "140",
-      priceCurrency: "USD",
       description:
-        "Starting at $140/month: weekly water chemistry testing & balancing, basket clearing, equipment pad inspection, and weekly digital photo report (homeowner handles skimming/vacuuming).",
+        "Weekly water chemistry testing & balancing, basket clearing, equipment pad inspection, and weekly digital photo report (homeowner handles skimming/vacuuming).",
       url: `${SITE.url}/pricing/`,
     },
     {
       "@type": "Offer",
       name: "Full Weekly Pool Maintenance",
-      price: "180",
-      priceCurrency: "USD",
       description:
-        "Starting at $180/month: complete 5-point weekly pool cleaning, water chemistry balancing, skimming, brushing, vacuuming, equipment check, and weekly photo report.",
+        "Complete 5-point weekly pool cleaning, water chemistry balancing, skimming, brushing, vacuuming, equipment check, and weekly photo report.",
       url: `${SITE.url}/services/pool-maintenance/`,
     },
     {
       "@type": "Offer",
       name: "VIP All-Inclusive Pool Care Plan",
-      price: "215",
-      priceCurrency: "USD",
       description:
-        "Starting at $215/month: full weekly pool service plus 2 deep DE or cartridge filter cleanings per year included and priority repair scheduling.",
+        "Full weekly pool service plus 2 deep DE or cartridge filter cleanings per year included and priority repair scheduling.",
       url: `${SITE.url}/pricing/`,
     },
     {
       "@type": "Offer",
       name: "DE & Cartridge Pool Filter Cleaning",
-      price: "100",
-      priceCurrency: "USD",
       description:
-        "$100–$140 for full filter disassembly, grid/cartridge inspection, deep pressure washing, O-ring lubrication, and flow check.",
+        "Full filter disassembly, grid/cartridge inspection, deep pressure washing, O-ring lubrication, and flow check.",
       url: `${SITE.url}/services/filter-cleaning/`,
     },
     {
       "@type": "Offer",
       name: "One-Time / Vacation / Party Pool Cleaning",
-      price: "85",
-      priceCurrency: "USD",
       description:
-        "Starting at $85/visit for one-time or vacation pool cleaning and water balancing on clear residential pools.",
+        "Single-visit or vacation pool cleaning and water balancing for clear residential pools.",
       url: `${SITE.url}/pricing/`,
     },
     {
       "@type": "Offer",
       name: "Pre-Purchase Pool Inspection (Home Buyers & Realtors)",
-      price: "175",
-      priceCurrency: "USD",
       description:
-        "$175 comprehensive residential pool & equipment inspection with written digital report and photos for buyers, sellers, and Fort Bend / Houston realtors.",
+        "Comprehensive residential pool & equipment inspection with written digital report and photos for buyers, sellers, and Fort Bend / Houston realtors.",
       url: `${SITE.url}/pricing/`,
     },
   ],
@@ -100,8 +92,8 @@ const faqSchema = {
 ---
 
 <Layout
-  title="Pool Service Plans & Pricing | Chemical, Full, VIP & Inspections | Houston, TX | M&T Pool Service"
-  description="Transparent pool service plans in Richmond, Katy, Sugar Land, Fulshear & Houston, TX: Chemical-Only ($140/mo), Full Weekly ($180/mo), VIP + Filters ($215/mo), Filter Cleaning ($100–$140), One-Time Clean ($85) & Inspections ($175)."
+  title="Pool Service Plans | Chemical-Only, Full Weekly, VIP & Inspections | Houston, TX | M&T Pool Service"
+  description="Flexible no-contract pool service plans in Richmond, Katy, Sugar Land, Fulshear & Houston, TX: Chemical-Only, Full Weekly, VIP + Filter Cleanings, One-Time Cleanings & Pre-Purchase Inspections. Free technician quote: (321) 404-9902."
   breadcrumbs={breadcrumbs}
   extraSchemas={[offerCatalogSchema, faqSchema]}
 >
@@ -111,23 +103,23 @@ const faqSchema = {
       <div class="inline-flex items-center gap-2 mb-6 text-xs font-medium uppercase tracking-wide text-gray-500">
         <a href="/" class="hover:text-primary transition-colors">Home</a>
         <span>/</span>
-        <span class="text-primary">Plans &amp; Pricing</span>
+        <span class="text-primary">Service Plans</span>
       </div>
 
       <!-- Heading -->
       <div class="mb-12 max-w-3xl">
-        <span class="section-label">Transparent Pricing · No Contracts</span>
+        <span class="section-label">Flexible Plans · No Contracts</span>
         <h1 class="mt-4 text-4xl md:text-5xl font-black tracking-tight text-deep leading-tight">
-          Pool Service Plans &amp; Pricing in <span class="gradient-text">Houston &amp; Fort Bend</span>
+          Pool Service Plans in <span class="gradient-text">Houston &amp; Fort Bend, TX</span>
         </h1>
         <p class="mt-4 text-gray-500 font-light text-lg leading-relaxed">
-          Choose the weekly plan that fits your pool — or book a one-time cleaning, filter service, or real-estate pool inspection. Every visit includes a digital report with photos.
+          Choose the weekly plan that fits your pool — or book a one-time cleaning, filter service, or real-estate pool inspection. Every visit includes a digital report with photos, and every quote is customized by our technician.
         </p>
       </div>
 
       <!-- 3 Monthly Weekly Plans -->
       <div class="mb-4">
-        <p class="text-xs font-semibold uppercase tracking-wider text-gray-400">Monthly Weekly Service Plans (4 Visits / Month · No Contracts)</p>
+        <p class="text-xs font-semibold uppercase tracking-wider text-gray-400">Weekly Service Plans (4 Visits / Month · No Contracts)</p>
       </div>
       <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-14">
         <!-- Partial / Chemical-Only -->
@@ -135,11 +127,7 @@ const faqSchema = {
           <div>
             <span class="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-gray-100 text-gray-600 mb-4">Best for Robotic Cleaners</span>
             <h2 class="text-2xl font-bold text-deep">Chemical-Only / Partial</h2>
-            <p class="mt-3 flex items-baseline gap-1.5">
-              <span class="text-sm text-gray-400 font-medium">Starting at</span>
-              <span class="text-4xl font-black text-deep">$140</span>
-              <span class="text-sm text-gray-500">/month</span>
-            </p>
+            <p class="mt-2 text-xs font-semibold uppercase tracking-wider text-primary">Custom Technician Quote</p>
             <p class="mt-3 text-sm text-gray-500 font-light leading-relaxed">
               We handle your water chemistry and equipment health every week while you handle netting and vacuuming.
             </p>
@@ -157,7 +145,7 @@ const faqSchema = {
             data-track-location="pricing_partial"
             class="mt-7 w-full text-center py-3.5 rounded-full font-semibold text-primary border border-primary/25 hover:bg-primary/5 transition-colors"
           >
-            Request Chemical-Only Quote
+            Request Free Quote
           </a>
         </div>
 
@@ -166,11 +154,7 @@ const faqSchema = {
           <div>
             <span class="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-primary/10 text-primary mb-4">Most Popular</span>
             <h2 class="text-2xl font-bold text-deep">Full Weekly Service</h2>
-            <p class="mt-3 flex items-baseline gap-1.5">
-              <span class="text-sm text-gray-400 font-medium">Starting at</span>
-              <span class="text-4xl font-black gradient-text">$180</span>
-              <span class="text-sm text-gray-500">/month</span>
-            </p>
+            <p class="mt-2 text-xs font-semibold uppercase tracking-wider text-primary">Custom Technician Quote</p>
             <p class="mt-3 text-sm text-gray-500 font-light leading-relaxed">
               Complete hands-free 5-point weekly pool care for chlorine or saltwater pools across Greater Houston.
             </p>
@@ -198,13 +182,9 @@ const faqSchema = {
           <div>
             <span class="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-white/10 text-accent mb-4">All-Inclusive · Filter Cleanings Included</span>
             <h2 class="text-2xl font-bold text-white">VIP Annual Care Plan</h2>
-            <p class="mt-3 flex items-baseline gap-1.5">
-              <span class="text-sm text-white/50 font-medium">Starting at</span>
-              <span class="text-4xl font-black gradient-text">$215</span>
-              <span class="text-sm text-white/60">/month</span>
-            </p>
+            <p class="mt-2 text-xs font-semibold uppercase tracking-wider text-accent">Custom Technician Quote</p>
             <p class="mt-3 text-sm text-white/65 font-light leading-relaxed">
-              Complete year-round peace of mind with your spring and fall filter cleanings built right into one simple monthly rate.
+              Complete year-round peace of mind with your spring and fall filter cleanings built right into one simple monthly plan.
             </p>
             <ul class="mt-5 space-y-2 text-sm text-white/80">
               <li>✓ Everything in Full Weekly Service</li>
@@ -235,7 +215,6 @@ const faqSchema = {
           <div>
             <p class="text-xs font-semibold uppercase tracking-wider text-primary mb-1">Every 3–6 Months</p>
             <h3 class="text-lg font-bold text-deep">DE &amp; Cartridge Filter Cleaning</h3>
-            <p class="mt-2 text-2xl font-black text-deep">$100–$140</p>
             <p class="mt-2 text-xs text-gray-500 font-light leading-relaxed">
               Full tear-down, grid/cartridge inspection, deep pressure wash, O-ring lube, DE recharge &amp; PSI check.
             </p>
@@ -247,19 +226,17 @@ const faqSchema = {
           <div>
             <p class="text-xs font-semibold uppercase tracking-wider text-primary mb-1">Parties &amp; Travel</p>
             <h3 class="text-lg font-bold text-deep">One-Time / Vacation Clean</h3>
-            <p class="mt-2 text-2xl font-black text-deep">From $85<span class="text-xs font-medium text-gray-400">/visit</span></p>
             <p class="mt-2 text-xs text-gray-500 font-light leading-relaxed">
               Single-visit skimming, brushing, vacuuming, basket clearing &amp; water balancing for clear pools before events or while out of town.
             </p>
           </div>
-          <a href="/#contact-us" data-track-event="quote_click" data-track-location="pricing_onetime" class="mt-4 text-xs font-semibold text-primary hover:underline">Book a visit →</a>
+          <a href="/#contact-us" data-track-event="quote_click" data-track-location="pricing_onetime" class="mt-4 text-xs font-semibold text-primary hover:underline">Request a quote →</a>
         </div>
 
         <div class="bg-white rounded-2xl p-6 border border-gray-100 shadow-card flex flex-col justify-between">
           <div>
             <p class="text-xs font-semibold uppercase tracking-wider text-primary mb-1">Home Buyers &amp; Realtors</p>
             <h3 class="text-lg font-bold text-deep">Pre-Purchase Pool Inspection</h3>
-            <p class="mt-2 text-2xl font-black text-deep">$175</p>
             <p class="mt-2 text-xs text-gray-500 font-light leading-relaxed">
               45-min evaluation of pump, filter, heater, valves, salt cell, surface &amp; visible leaks with a written photo report.
             </p>
@@ -271,9 +248,8 @@ const faqSchema = {
           <div>
             <p class="text-xs font-semibold uppercase tracking-wider text-primary mb-1">Same-Day Photo Quote</p>
             <h3 class="text-lg font-bold text-deep">Green-to-Clean &amp; Repairs</h3>
-            <p class="mt-2 text-2xl font-black text-deep">Free Estimate</p>
             <p class="mt-2 text-xs text-gray-500 font-light leading-relaxed">
-              Algae recovery, acid wash, pumps, heaters, valves &amp; Pentair/Hayward/Jandy automation. Text a photo for fast pricing.
+              Algae recovery, acid wash, pumps, heaters, valves &amp; Pentair/Hayward/Jandy automation. Text a photo for a fast estimate.
             </p>
           </div>
           <a href={SITE.whatsappHref} target="_blank" rel="noopener noreferrer" data-track-event="whatsapp_click" data-track-location="pricing_repair" class="mt-4 text-xs font-semibold text-primary hover:underline">WhatsApp a photo →</a>
@@ -284,10 +260,10 @@ const faqSchema = {
       <section class="bg-deep text-white rounded-3xl p-8 md:p-12 mb-14 text-center">
         <span class="section-label" style="color:rgba(56,189,248,0.9);background:rgba(56,189,248,0.08);border-color:rgba(56,189,248,0.2)">Exact Quotes</span>
         <h2 class="mt-4 text-3xl md:text-4xl font-black text-white">
-          Every Pool Is Different — <span class="gradient-text">Get an Exact Quote</span>
+          Every Pool Is Different — <span class="gradient-text">Get a Free Quote</span>
         </h2>
         <p class="mt-3 text-white/65 font-light max-w-2xl mx-auto text-sm md:text-base leading-relaxed">
-          All final estimates are provided directly by our technician after a quick visit or photo review of your pool and equipment pad — so your monthly rate is honest and accurate from day one.
+          All estimates are provided directly by our technician after a quick visit or photo review of your pool and equipment pad — so your rate is honest and accurate from day one.
         </p>
         <div class="mt-7 flex flex-col sm:flex-row gap-4 justify-center">
           <a
@@ -324,8 +300,8 @@ const faqSchema = {
       <!-- FAQ -->
       <section class="max-w-4xl mx-auto mb-14">
         <div class="text-center mb-10">
-          <span class="section-label">Pricing FAQ</span>
-          <h2 class="mt-4 text-3xl font-black text-deep">Common Pricing Questions</h2>
+          <span class="section-label">Plans FAQ</span>
+          <h2 class="mt-4 text-3xl font-black text-deep">Common Questions</h2>
         </div>
         <div class="flex flex-col gap-3">
           {pricingFaqs.map((item) => (

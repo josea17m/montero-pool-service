@@ -62,18 +62,6 @@ const serviceSchema = {
   serviceType: "Swimming Pool Cleaning & Maintenance",
   provider: { "@id": `${SITE.url}/#business` },
   areaServed: AREAS.map((a) => `${a.city}, ${a.state}`),
-  offers: {
-    "@type": "Offer",
-    priceCurrency: "USD",
-    price: "180",
-    priceSpecification: {
-      "@type": "UnitPriceSpecification",
-      price: "180",
-      priceCurrency: "USD",
-      unitText: "MONTH",
-    },
-    description: "Starting at $180/month for no-contract weekly residential pool maintenance with weekly photo & chemistry report.",
-  },
   description:
     "Weekly residential pool maintenance in Richmond, Katy, Sugar Land, Fulshear, and Houston, TX including water testing, chemical balancing, skimming, brushing, vacuuming, and equipment checks.",
 };
@@ -120,7 +108,7 @@ const relatedServices = SERVICES.filter((s) => s.slug !== "pool-maintenance");
           Weekly Pool <span class="gradient-text">Maintenance</span>
         </h1>
         <p class="text-white/65 text-lg font-light max-w-xl mx-auto leading-relaxed">
-          Consistent, no-contract weekly pool cleaning starting at <strong class="text-white font-semibold">$180/month</strong> across Richmond, Katy, Sugar Land, Fulshear, and Greater Houston — including a detailed photo &amp; chemistry report after every visit.
+          Consistent, no-contract weekly pool cleaning across Richmond, Katy, Sugar Land, Fulshear, and Greater Houston — including a detailed photo &amp; chemistry report after every visit.
         </p>
       </div>
     </section>
@@ -160,9 +148,9 @@ const relatedServices = SERVICES.filter((s) => s.slug !== "pool-maintenance");
               </svg>
             </div>
             <p class="font-bold text-deep text-lg mb-1">Flexible Weekly Plans</p>
-            <p class="text-xs text-gray-500 mb-3">Chemical-Only $140+ · Full $180+ · VIP + Filters $215+</p>
+            <p class="text-xs text-gray-500 mb-3">Chemical-Only · Full Weekly · VIP All-Inclusive</p>
             <div class="flex flex-col gap-1.5">
-              <a href="/pricing/" class="text-primary text-sm font-semibold underline underline-offset-2 hover:text-dark transition-colors">Compare all plans &amp; pricing →</a>
+              <a href="/pricing/" class="text-primary text-sm font-semibold underline underline-offset-2 hover:text-dark transition-colors">Compare all service plans →</a>
               <a href="/#contact-us" data-track-event="quote_click" data-track-location="service_card" data-track-service="pool-maintenance" class="text-gray-500 text-xs font-medium hover:text-primary transition-colors">Request a free quote</a>
             </div>
           </div>

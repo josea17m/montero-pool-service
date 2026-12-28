@@ -187,10 +187,10 @@ export const GUIDES: GuideItem[] = [
       "Homeowners in Aliana, Cinco Ranch, Pecan Grove, Riverstone, and Cross Creek Ranch often get wildly different quotes for weekly pool maintenance. Here is what drives real pricing in Greater Houston — and what should always be included.",
     sections: [
       {
-        heading: "Typical Pool Service Price Ranges in Greater Houston & Fort Bend",
+        heading: "How Pool Service Pricing Works in Greater Houston & Fort Bend",
         paragraphs: [
-          "Across Richmond, Katy, Sugar Land, Fulshear, and West Houston, M&T Pool Service offers three transparent weekly tiers with no annual lock-in contracts and a weekly digital report with pool photos: Chemical-Only / Partial service starting at $140/month (ideal for robotic cleaners), Full Weekly Maintenance starting at $180/month (typically $180–$260/month depending on size and tree cover), and our VIP All-Inclusive Plan starting at $215/month with 2 deep filter cleanings per year included.",
-          "One-time services include DE or cartridge filter cleanings ($100–$140, recommended every 3–6 months), One-Time / Vacation Pool Cleanings starting at $85/visit for clear pools, Pre-Purchase Pool Inspections ($175 with written photo report), and free upfront quotes for green-to-clean recoveries and equipment repairs.",
+          "Across Richmond, Katy, Sugar Land, Fulshear, and West Houston, M&T Pool Service offers three flexible weekly tiers with no annual lock-in contracts and a weekly digital report with pool photos: Chemical-Only / Partial service (ideal for robotic cleaners), Full Weekly Maintenance, and our VIP All-Inclusive Plan with 2 deep filter cleanings per year included.",
+          "One-time services include DE or cartridge filter cleanings (recommended every 3–6 months), One-Time / Vacation Pool Cleanings for clear pools, Pre-Purchase Pool Inspections (with written photo report), green-to-clean recoveries, and equipment repairs. Because every backyard pool is different, our technician evaluates your pool or equipment pad first and provides a clear, upfront custom quote before any work begins.",
         ],
       },
       {
@@ -342,7 +342,7 @@ export const GUIDES: GuideItem[] = [
       {
         heading: "Real Maintenance Cost Comparison in Fort Bend & West Houston",
         paragraphs: [
-          "Weekly professional maintenance for both chlorine and saltwater pools with M&T Pool Service starts at $180/month (no long-term contracts, including a detailed weekly report with photos). Over 5 years, saltwater owners buy less bulk chlorine week to week, but should budget for periodic salt cell acid cleanings (every 3–6 months) and cell replacement every 3 to 5 years ($700–$1,200+ depending on brand and gallonage).",
+          "M&T Pool Service maintains both chlorine and saltwater pools on month-to-month weekly plans with a detailed photo report after every visit (no long-term contracts). Over 5 years, saltwater owners buy less bulk chlorine week to week, but should plan for periodic salt cell inspections/cleanings and eventual salt cell replacement every 3 to 5 years depending on brand and gallonage.",
           "Traditional chlorine pools have lower upfront equipment cost and zero salt corrosion risk on soft stone decking, making them a great fit for older established yards in Pecan Grove, First Colony, and Mission Bend.",
         ],
       },
@@ -384,10 +384,10 @@ export const GUIDES: GuideItem[] = [
       {
         heading: "4 Common Pool Pump Problems We Can Often Repair Same Week",
         paragraphs: [
-          "Not every noisy or leaking pump needs a full $1,500+ replacement. Many equipment pad failures across Richmond, Katy, Sugar Land, and West Houston are quick, affordable repairs when caught early:",
+          "Not every noisy or leaking pump needs a full replacement. Many equipment pad failures across Richmond, Katy, Sugar Land, and West Houston are quick, affordable repairs when caught early:",
         ],
         bullets: [
-          "Water Dripping Between Motor & Pump Housing: Usually a worn mechanical shaft seal ($150–$275 repair). Catching it early prevents water from entering the motor bearings and rusting out the shaft.",
+          "Water Dripping Between Motor & Pump Housing: Usually a worn mechanical shaft seal. Catching it early prevents water from entering the motor bearings and rusting out the shaft.",
           "Pump Hums for a Few Seconds Then Clicks Off: Frequently a failed start/run capacitor or seized impeller jammed with pine needles/pebbles — often a straightforward repair.",
           "Pump Loses Prime or Pulls Air Bubbles: Typically caused by a dry/cracked pump lid O-ring, loose union nut, low pool water level, or suction-side diverter valve seal leak.",
           "Loud Grinding or Screaming Noise: Worn motor bearings (usually caused by an old shaft seal leak). If the wet-end housing is still solid, a motor + seal swap may be cheaper than replacing the whole pump.",
@@ -396,8 +396,8 @@ export const GUIDES: GuideItem[] = [
       {
         heading: "When Upgrading to a Variable-Speed Pump Pays for Itself in Texas",
         paragraphs: [
-          "Since federal DOE efficiency regulations took effect, most older high-horsepower single-speed replacement motors are phased out anyway — and running an old 2 HP single-speed pump 8–10 hours a day in Greater Houston easily costs $60 to $110 per month in electricity.",
-          "Modern variable-speed pumps (such as Pentair IntelliFlo3, Hayward TriStar VS, or Jandy ePump) run whisper-quiet at lower RPMs for longer filtration cycles, cutting pool pump electricity usage by 50% to 75% — often saving $400 to $700 per year on Texas electric bills while improving water clarity and reducing filter strain.",
+          "Since federal DOE efficiency regulations took effect, most older high-horsepower single-speed replacement motors are phased out anyway — and running an old 2 HP single-speed pump 8–10 hours a day in Greater Houston draws heavy electricity every month.",
+          "Modern variable-speed pumps (such as Pentair IntelliFlo3, Hayward TriStar VS, or Jandy ePump) run whisper-quiet at lower RPMs for longer filtration cycles, cutting pool pump electricity usage by 50% to 75% on Texas electric bills while improving water clarity and reducing filter strain.",
         ],
       },
       {

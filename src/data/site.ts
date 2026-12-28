@@ -25,9 +25,6 @@ export const SITE = {
     { days: "Saturday", time: "9:00 AM – 5:00 PM" },
     { days: "Sunday", time: "Closed" },
   ],
-  startingWeeklyPrice: "$180/mo",
-  startingWeeklyPriceFull: "$180/month",
-  startingWeeklyPriceEs: "$180/mes",
 } as const;
 
 export interface ReviewItem {
