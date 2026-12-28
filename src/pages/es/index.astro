@@ -15,44 +15,77 @@ import { SITE } from "../../data/site";
 const planesEs = [
   {
     name: "Semanal completo",
-    desc: "Lo hacemos todo, con fotos en cada visita.",
+    desc: "Limpieza completa de tu alberca o piscina, químicos balanceados y reporte con fotos en cada visita.",
   },
   {
     name: "Solo químicos o parcial",
-    desc: "Ideal si tienes robot.",
+    desc: "Balance semanal del agua y revisión de equipo. Ideal si tienes robot aspirador.",
   },
   {
     name: "Plan VIP todo incluido",
-    desc: "Suma 2 limpiezas de filtro al año y prioridad en reparaciones.",
+    desc: "Mantenimiento semanal más 2 limpiezas profundas de filtro al año y prioridad en reparaciones.",
+  },
+  {
+    name: "Limpieza profunda de filtros",
+    desc: "Lavado y desengrase de filtros DE y de cartucho (Pentair, Hayward y Jandy).",
   },
   {
     name: "Limpieza única o por vacaciones",
-    desc: "Para fiestas o cuando sales de viaje.",
+    desc: "Servicio puntual para fiestas, eventos o cuando sales de viaje.",
   },
   {
     name: "Inspección de compra-venta",
-    desc: "Reporte con fotos antes de comprar o vender.",
+    desc: "Revisión completa de alberca y equipos con reporte escrito y fotos antes de comprar o vender.",
   },
 ];
 
 const faqsEs = [
   {
-    q: "¿En qué ciudades ofrecen servicio de limpieza y reparación de piscinas?",
-    a: "Atendemos Richmond (Aliana, Pecan Grove, Harvest Green), Katy (Cinco Ranch, Firethorne, Grand Lakes), Sugar Land (First Colony, Riverstone, Greatwood), Fulshear (Cross Creek Ranch, Tamarron), West Houston / Mission Bend, Rosenberg, Missouri City, Stafford y Pearland, TX.",
+    q: "¿En qué ciudades ofrecen limpieza y mantenimiento de albercas y piscinas?",
+    a: "Atendemos Richmond (Aliana, Pecan Grove, Harvest Green), Katy (Cinco Ranch, Firethorne, Grand Lakes), Sugar Land (First Colony, Riverstone, Greatwood), Fulshear (Cross Creek Ranch, Tamarron), West Houston / Mission Bend, Missouri City (Sienna), Rosenberg, Stafford y Pearland, TX.",
   },
   {
-    q: "¿Cuánto cuesta el mantenimiento semanal de piscinas en Houston y Richmond?",
-    a: "Cada piscina es diferente, por lo que nuestro técnico entrega un estimado exacto sin compromiso según el tamaño de la piscina, árboles cercanos y plan elegido (Solo Químicos, Semanal Completo o Plan VIP), sin contratos anuales obligatorios. Llámanos o escríbenos por WhatsApp al (321) 404-9902 para una cotización gratis el mismo día.",
+    q: "¿Cómo cotizan el mantenimiento semanal de piscinas o albercas en Houston, Katy y Sugar Land?",
+    a: "Cada alberca es diferente, por lo que nuestro técnico entrega un estimado exacto sin compromiso según el tamaño, árboles cercanos y plan elegido (Solo Químicos, Semanal Completo o Plan VIP), sin contratos anuales obligatorios. Llámanos o escríbenos por WhatsApp al (321) 404-9902 para una cotización gratis el mismo día.",
   },
   {
-    q: "¿Pueden recuperar mi piscina si está completamente verde?",
-    a: "Sí. Nuestro servicio Green-to-Clean incluye tratamiento de choque contra algas, cepillado profundo, limpieza de filtros y balance químico para dejar el agua cristalina nuevamente en pocos días.",
+    q: "¿Pueden recuperar mi alberca o piscina si está completamente verde?",
+    a: "Sí. Nuestro servicio Green-to-Clean recupera albercas verdes con tratamiento de choque contra algas, cepillado profundo, limpieza de filtros y balance químico para dejar el agua cristalina nuevamente en pocos días.",
   },
   {
     q: "¿Reparan bombas, filtros, calentadores y sistemas de sal?",
-    a: "Sí. Trabajamos con las principales marcas como Pentair, Hayward y Jandy: bombas de velocidad variable, motores, calentadores, válvulas con fuga, plomería PVC dañada por heladas y sistemas de sal.",
+    a: "Sí. Reparamos e instalamos equipos de alberca de las principales marcas como Pentair, Hayward y Jandy: bombas de velocidad variable, motores, calentadores de gas y eléctricos, filtros DE y de cartucho, válvulas con fuga, plomería PVC dañada por heladas y sistemas de sal.",
+  },
+  {
+    q: "¿Cada cuánto hay que limpiar el filtro de mi alberca en Houston y Fort Bend?",
+    a: "Por el polen de roble, el calor y las lluvias en Houston, Sugar Land, Katy y Richmond, recomendamos lavar a fondo los filtros de cartucho o tierra diatomea (DE) cada 3 a 6 meses para cuidar la bomba y mantener el agua cristalina.",
   },
 ];
+
+const serviceSchemaEs = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  inLanguage: "es-US",
+  name: "Servicio, Limpieza y Mantenimiento de Piscinas y Albercas en Español",
+  serviceType: "Mantenimiento y limpieza de albercas y piscinas residenciales",
+  description:
+    "Empresa familiar bilingüe de mantenimiento semanal de albercas y piscinas, limpieza de filtros DE y de cartucho, recuperación de albercas verdes (Green-to-Clean) y reparación de bombas y calentadores en Richmond, Katy, Sugar Land, Fulshear, West Houston, Missouri City, Rosenberg y Stafford, TX. Sin contratos.",
+  url: `${SITE.url}/es/`,
+  provider: {
+    "@id": `${SITE.url}/#business`,
+  },
+  areaServed: [
+    "Richmond, TX",
+    "Katy, TX",
+    "Sugar Land, TX",
+    "Fulshear, TX",
+    "Houston, TX",
+    "Missouri City, TX",
+    "Rosenberg, TX",
+    "Stafford, TX",
+  ],
+  availableLanguage: ["Spanish", "English"],
+};
 
 const faqSchema = {
   "@context": "https://schema.org",
@@ -80,13 +113,13 @@ const breadcrumbs = [
 ---
 
 <Layout
-  title="Servicio y Limpieza de Piscinas en Houston y Richmond, TX | M&T Pool Service"
-  description="Empresa familiar de piscinas en Richmond, Katy, Sugar Land y Houston, TX. Limpieza semanal, filtros, piscinas verdes y reparación de equipos. (321) 404-9902."
-  imageAlt="Piscina residencial cristalina mantenida por M&T Pool Service en Houston y Richmond, TX"
+  title="Limpieza de Piscinas y Albercas en Houston, Katy y Sugar Land | M&T"
+  description="Mantenimiento semanal de albercas y piscinas en Richmond, Katy, Sugar Land, Fulshear y Houston, TX. Filtros, albercas verdes y reparación sin contratos. (321) 404-9902."
+  imageAlt="Alberca y piscina residencial cristalina mantenida por M&T Pool Service en Houston, Katy, Sugar Land y Richmond, TX"
   lang="es"
   alternates={alternates}
   breadcrumbs={breadcrumbs}
-  extraSchemas={[faqSchema]}
+  extraSchemas={[serviceSchemaEs, faqSchema]}
   overlayHeader
 >
   <main>
@@ -101,8 +134,8 @@ const breadcrumbs = [
     <section class="band bg-pool text-white on-dark">
       <div class="wrap grid lg:grid-cols-[1fr_1.7fr] gap-10 lg:gap-16">
         <div>
-          <h2 class="title-lg !text-white">Un plan para cada piscina</h2>
-          <p class="lead mt-5">Todos se cotizan gratis y ninguno te amarra a un contrato.</p>
+          <h2 class="title-lg !text-white">Un plan para cada piscina o alberca</h2>
+          <p class="lead mt-5">Todos se cotizan gratis con nuestro técnico y ninguno te amarra a un contrato.</p>
           <p class="mt-6"><a href="/pricing/" data-track-event="pricing_click" data-track-location="es_plans" class="link">Ver todos los planes</a></p>
         </div>
         <dl class="border-t-2 border-white">
