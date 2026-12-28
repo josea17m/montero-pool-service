@@ -9,6 +9,7 @@ export const SITE = {
   whatsappHref: "https://wa.me/13214049902",
   email: "info@mntpoolservice.com",
   instagramUrl: "https://www.instagram.com/mntpoolservice",
+  facebookUrl: "https://www.facebook.com/mntpoolservice/",
   nextdoorUrl: "https://nextdoor.com/page/montero-pool-service-richmond-tx",
   yelpUrl: "https://www.yelp.com/biz/m-and-t-pool-service-richmond",
   thumbtackUrl:
