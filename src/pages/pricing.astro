@@ -4,41 +4,59 @@ import { SITE, AREAS } from "../data/site";
 
 const breadcrumbs = [
   { name: "Home", url: "/" },
-  { name: "Pricing & Estimate", url: "/pricing/" },
+  { name: "Pricing & Plans", url: "/pricing/" },
 ];
 
 const pricingFaqs = [
   {
-    q: "How much does weekly pool maintenance cost with M&T Pool Service?",
-    a: "Weekly residential pool maintenance starts at $190/month (4 visits per month) with no annual contracts. Final pricing depends on pool size, attached spa, and tree coverage, and every visit includes a digital report with photos and water chemistry readings.",
+    q: "What is the difference between Chemical-Only, Full Service, and the VIP Plan?",
+    a: "Chemical-Only (starting at $140/month) covers weekly water testing, chemical balancing, basket clearing, equipment checks, and photo reports — ideal if you run a robotic cleaner and skim/vacuum yourself. Full Weekly Service (starting at $190/month) adds full skimming, wall/step brushing, and floor vacuuming. Our VIP All-Inclusive Plan (starting at $215/month) includes everything in Full Service plus 2 deep DE or cartridge filter cleanings per year and priority repair scheduling.",
   },
   {
-    q: "Are routine balancing chemicals included in weekly pool service?",
-    a: "We provide transparent, all-clear monthly quotes tailored to your pool's size and sanitizer type (chlorine or saltwater) with zero surprise add-on fees — we always ask before any specialty treatment like phosphate remover or salt bags.",
+    q: "Do you require an annual contract for any of your pool plans?",
+    a: "No long-term lock-in contracts. Every weekly plan is straightforward month-to-month service across Richmond, Katy, Sugar Land, Fulshear, Missouri City, Rosenberg, Stafford, and West Houston.",
   },
   {
-    q: "How much is a DE or cartridge filter cleaning in Richmond, Katy, or Houston?",
-    a: "Deep tear-down DE and cartridge filter cleanings range from $100 to $140 depending on filter size and type, and are recommended every 3 to 6 months in the Greater Houston climate.",
+    q: "What is included in a Pre-Purchase Pool Inspection ($175)?",
+    a: "Our 45-minute Pre-Purchase Pool Inspection evaluates the pool surface, tile, coping, pump, motor, filter pressure, heater operation, valves, salt cell, and visible equipment pad plumbing — delivered as a clear written digital report with photos, ideal for home buyers, sellers, and realtors.",
   },
   {
-    q: "How do I get an exact quote for green-to-clean or equipment repair?",
-    a: "Text or WhatsApp a photo of your pool or equipment pad to (321) 404-9902, or use our instant estimator above to send your pool details for a free same-day quote.",
+    q: "Can I book a one-time pool cleaning before a party or while on vacation?",
+    a: "Yes! Our One-Time / Vacation Clean starts at $85 per visit for clear, maintained pools (skimming, brushing, vacuuming, basket clearing, and water chemistry balancing). If a pool is green or neglected, text a photo to (321) 404-9902 for a free green-to-clean quote.",
   },
 ];
 
 const offerCatalogSchema = {
   "@context": "https://schema.org",
   "@type": "OfferCatalog",
-  name: "M&T Pool Service Pricing — Greater Houston & Fort Bend, TX",
+  name: "M&T Pool Service Plans & Pricing — Greater Houston & Fort Bend, TX",
   itemListElement: [
     {
       "@type": "Offer",
-      name: "Weekly Pool Maintenance",
+      name: "Chemical-Only / Partial Weekly Pool Plan",
+      price: "140",
+      priceCurrency: "USD",
+      description:
+        "Starting at $140/month: weekly water chemistry testing & balancing, basket clearing, equipment pad inspection, and weekly digital photo report (homeowner handles skimming/vacuuming).",
+      url: `${SITE.url}/pricing/`,
+    },
+    {
+      "@type": "Offer",
+      name: "Full Weekly Pool Maintenance",
       price: "190",
       priceCurrency: "USD",
       description:
-        "Starting at $190/month for no-contract weekly pool cleaning, water chemistry balancing, brushing, skimming, vacuuming, equipment check, and weekly photo report.",
+        "Starting at $190/month: complete 5-point weekly pool cleaning, water chemistry balancing, skimming, brushing, vacuuming, equipment check, and weekly photo report.",
       url: `${SITE.url}/services/pool-maintenance/`,
+    },
+    {
+      "@type": "Offer",
+      name: "VIP All-Inclusive Pool Care Plan",
+      price: "215",
+      priceCurrency: "USD",
+      description:
+        "Starting at $215/month: full weekly pool service plus 2 deep DE or cartridge filter cleanings per year included and priority repair scheduling.",
+      url: `${SITE.url}/pricing/`,
     },
     {
       "@type": "Offer",
@@ -46,8 +64,26 @@ const offerCatalogSchema = {
       price: "100",
       priceCurrency: "USD",
       description:
-        "Filter cleaning $100–$140 for full filter disassembly, grid/cartridge inspection, pressure washing, O-ring lubrication, and flow check.",
+        "$100–$140 for full filter disassembly, grid/cartridge inspection, deep pressure washing, O-ring lubrication, and flow check.",
       url: `${SITE.url}/services/filter-cleaning/`,
+    },
+    {
+      "@type": "Offer",
+      name: "One-Time / Vacation / Party Pool Cleaning",
+      price: "85",
+      priceCurrency: "USD",
+      description:
+        "Starting at $85/visit for one-time or vacation pool cleaning and water balancing on clear residential pools.",
+      url: `${SITE.url}/pricing/`,
+    },
+    {
+      "@type": "Offer",
+      name: "Pre-Purchase Pool Inspection (Home Buyers & Realtors)",
+      price: "175",
+      priceCurrency: "USD",
+      description:
+        "$175 comprehensive residential pool & equipment inspection with written digital report and photos for buyers, sellers, and Fort Bend / Houston realtors.",
+      url: `${SITE.url}/pricing/`,
     },
   ],
 };
@@ -64,8 +100,8 @@ const faqSchema = {
 ---
 
 <Layout
-  title="Pool Service Pricing & Instant Estimator | Houston & Richmond, TX | M&T Pool Service"
-  description="Transparent pool service pricing in Richmond, Katy, Sugar Land, Fulshear & Houston, TX. Weekly pool cleaning from $190/mo with no contracts & weekly photo reports. (321) 404-9902."
+  title="Pool Service Plans & Pricing | Chemical, Full, VIP & Inspections | Houston, TX | M&T Pool Service"
+  description="Transparent pool service plans in Richmond, Katy, Sugar Land, Fulshear & Houston, TX: Chemical-Only ($140/mo), Full Weekly ($190/mo), VIP + Filters ($215/mo), Filter Cleaning ($100–$140), One-Time Clean ($85) & Inspections ($175)."
   breadcrumbs={breadcrumbs}
   extraSchemas={[offerCatalogSchema, faqSchema]}
 >
@@ -75,40 +111,75 @@ const faqSchema = {
       <div class="inline-flex items-center gap-2 mb-6 text-xs font-medium uppercase tracking-wide text-gray-500">
         <a href="/" class="hover:text-primary transition-colors">Home</a>
         <span>/</span>
-        <span class="text-primary">Pricing</span>
+        <span class="text-primary">Plans &amp; Pricing</span>
       </div>
 
       <!-- Heading -->
       <div class="mb-12 max-w-3xl">
         <span class="section-label">Transparent Pricing · No Contracts</span>
         <h1 class="mt-4 text-4xl md:text-5xl font-black tracking-tight text-deep leading-tight">
-          Pool Service Pricing in <span class="gradient-text">Houston &amp; Fort Bend, TX</span>
+          Pool Service Plans &amp; Pricing in <span class="gradient-text">Houston &amp; Fort Bend</span>
         </h1>
         <p class="mt-4 text-gray-500 font-light text-lg leading-relaxed">
-          Honest, month-to-month rates with zero annual lock-in contracts. Every weekly visit includes a detailed digital service report with photos of your pool.
+          Choose the weekly plan that fits your pool — or book a one-time cleaning, filter service, or real-estate pool inspection. Every visit includes a digital report with photos.
         </p>
       </div>
 
-      <!-- Core Pricing Cards -->
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-14">
-        <div class="bg-white rounded-3xl p-8 border-2 border-primary/30 shadow-card flex flex-col justify-between relative">
+      <!-- 3 Monthly Weekly Plans -->
+      <div class="mb-4">
+        <p class="text-xs font-semibold uppercase tracking-wider text-gray-400">Monthly Weekly Service Plans (4 Visits / Month · No Contracts)</p>
+      </div>
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-14">
+        <!-- Partial / Chemical-Only -->
+        <div class="bg-white rounded-3xl p-8 border border-gray-100 shadow-card flex flex-col justify-between">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-gray-100 text-gray-600 mb-4">Best for Robotic Cleaners</span>
+            <h2 class="text-2xl font-bold text-deep">Chemical-Only / Partial</h2>
+            <p class="mt-3 flex items-baseline gap-1.5">
+              <span class="text-sm text-gray-400 font-medium">Starting at</span>
+              <span class="text-4xl font-black text-deep">$140</span>
+              <span class="text-sm text-gray-500">/month</span>
+            </p>
+            <p class="mt-3 text-sm text-gray-500 font-light leading-relaxed">
+              We handle your water chemistry and equipment health every week while you handle netting and vacuuming.
+            </p>
+            <ul class="mt-5 space-y-2 text-sm text-gray-600">
+              <li>✓ Weekly water testing &amp; chemical balancing</li>
+              <li>✓ Empty skimmer &amp; pump baskets</li>
+              <li>✓ Equipment pad &amp; filter PSI check</li>
+              <li>✓ Weekly digital report with pool photos</li>
+              <li>✓ Month-to-month — no annual contracts</li>
+            </ul>
+          </div>
+          <a
+            href="/#contact-us"
+            data-track-event="quote_click"
+            data-track-location="pricing_partial"
+            class="mt-7 w-full text-center py-3.5 rounded-full font-semibold text-primary border border-primary/25 hover:bg-primary/5 transition-colors"
+          >
+            Request Chemical-Only Quote
+          </a>
+        </div>
+
+        <!-- Full Service (Most Popular) -->
+        <div class="bg-white rounded-3xl p-8 border-2 border-primary/40 shadow-card flex flex-col justify-between relative">
           <div>
             <span class="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-primary/10 text-primary mb-4">Most Popular</span>
-            <h2 class="text-2xl font-bold text-deep">Weekly Pool Maintenance</h2>
+            <h2 class="text-2xl font-bold text-deep">Full Weekly Service</h2>
             <p class="mt-3 flex items-baseline gap-1.5">
               <span class="text-sm text-gray-400 font-medium">Starting at</span>
               <span class="text-4xl font-black gradient-text">$190</span>
               <span class="text-sm text-gray-500">/month</span>
             </p>
             <p class="mt-3 text-sm text-gray-500 font-light leading-relaxed">
-              Full 5-point weekly visit (4 visits/month) for chlorine or saltwater residential pools across Greater Houston.
+              Complete hands-free 5-point weekly pool care for chlorine or saltwater pools across Greater Houston.
             </p>
             <ul class="mt-5 space-y-2 text-sm text-gray-600">
-              <li>✓ Water chemistry testing &amp; balancing</li>
-              <li>✓ Skimming, basket clearing &amp; brushing</li>
-              <li>✓ Floor vacuuming &amp; equipment pad check</li>
+              <li>✓ Everything in Chemical-Only Plan</li>
+              <li>✓ Full surface skimming &amp; debris netting</li>
+              <li>✓ Brush walls, steps, tile &amp; benches</li>
+              <li>✓ Floor vacuuming as needed</li>
               <li>✓ Weekly digital report with pool photos</li>
-              <li>✓ Month-to-month — no annual contracts</li>
             </ul>
           </div>
           <a
@@ -118,86 +189,123 @@ const faqSchema = {
             class="mt-7 w-full text-center py-3.5 rounded-full font-semibold text-white transition-all hover:-translate-y-0.5 hover:shadow-glow"
             style="background:linear-gradient(135deg,#1765CE,#0ea5e9)"
           >
-            Get Exact Weekly Quote
+            Get Full Service Quote
           </a>
         </div>
 
-        <div class="bg-white rounded-3xl p-8 border border-gray-100 shadow-card flex flex-col justify-between">
+        <!-- VIP All-Inclusive -->
+        <div class="bg-deep text-white rounded-3xl p-8 border border-white/10 shadow-card flex flex-col justify-between">
           <div>
-            <span class="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-gray-100 text-gray-600 mb-4">Every 3–6 Months</span>
-            <h2 class="text-2xl font-bold text-deep">DE &amp; Cartridge Filter Cleaning</h2>
+            <span class="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-white/10 text-accent mb-4">All-Inclusive · Filter Cleanings Included</span>
+            <h2 class="text-2xl font-bold text-white">VIP Annual Care Plan</h2>
             <p class="mt-3 flex items-baseline gap-1.5">
-              <span class="text-sm text-gray-400 font-medium">Typical</span>
-              <span class="text-4xl font-black text-deep">$100–$140</span>
+              <span class="text-sm text-white/50 font-medium">Starting at</span>
+              <span class="text-4xl font-black gradient-text">$215</span>
+              <span class="text-sm text-white/60">/month</span>
             </p>
-            <p class="mt-3 text-sm text-gray-500 font-light leading-relaxed">
-              Full filter tear-down and deep wash for Pentair, Hayward, and Jandy cartridge and DE tanks.
+            <p class="mt-3 text-sm text-white/65 font-light leading-relaxed">
+              Complete year-round peace of mind with your spring and fall filter cleanings built right into one simple monthly rate.
             </p>
-            <ul class="mt-5 space-y-2 text-sm text-gray-600">
-              <li>✓ Safe shutdown &amp; depressurization</li>
-              <li>✓ Grid/cartridge tear &amp; manifold inspection</li>
-              <li>✓ Deep pressure wash &amp; degreasing</li>
-              <li>✓ Belly-band O-ring cleaning &amp; lubrication</li>
-              <li>✓ Fresh DE recharge &amp; clean PSI check</li>
+            <ul class="mt-5 space-y-2 text-sm text-white/80">
+              <li>✓ Everything in Full Weekly Service</li>
+              <li>✓ <strong>2 DE / Cartridge Filter Cleanings / yr included</strong></li>
+              <li>✓ Priority scheduling for equipment repairs</li>
+              <li>✓ Seasonal freeze-guard &amp; storm checkups</li>
+              <li>✓ Weekly digital report with pool photos</li>
             </ul>
           </div>
           <a
-            href="/services/filter-cleaning/"
-            class="mt-7 w-full text-center py-3.5 rounded-full font-semibold text-primary border border-primary/25 hover:bg-primary/5 transition-colors"
-          >
-            See Filter Cleaning Process →
-          </a>
-        </div>
-
-        <div class="bg-white rounded-3xl p-8 border border-gray-100 shadow-card flex flex-col justify-between">
-          <div>
-            <span class="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-gray-100 text-gray-600 mb-4">Same-Day Photo Quote</span>
-            <h2 class="text-2xl font-bold text-deep">Green-to-Clean &amp; Repairs</h2>
-            <p class="mt-3 flex items-baseline gap-1.5">
-              <span class="text-3xl font-black text-deep">Free Estimate</span>
-            </p>
-            <p class="mt-3 text-sm text-gray-500 font-light leading-relaxed">
-              Upfront quotes before any work starts — send a photo of your green pool or equipment pad via text or WhatsApp.
-            </p>
-            <ul class="mt-5 space-y-2 text-sm text-gray-600">
-              <li>✓ Green-to-clean algae recovery &amp; acid wash</li>
-              <li>✓ Pumps, motors &amp; variable-speed upgrades</li>
-              <li>✓ Gas, electric &amp; heat-pump heaters</li>
-              <li>✓ PVC freeze leaks, valves &amp; actuators</li>
-              <li>✓ Pentair, Hayward &amp; Jandy automation</li>
-            </ul>
-          </div>
-          <a
-            href={SITE.whatsappHref}
-            target="_blank"
-            rel="noopener noreferrer"
-            data-track-event="whatsapp_click"
-            data-track-location="pricing_repair"
+            href="/#contact-us"
+            data-track-event="quote_click"
+            data-track-location="pricing_vip"
             class="mt-7 w-full text-center py-3.5 rounded-full font-semibold text-white transition-all hover:-translate-y-0.5"
-            style="background:#25D366"
+            style="background:linear-gradient(135deg,#1765CE,#0ea5e9)"
           >
-            WhatsApp Photo for Quote
+            Get VIP Plan Quote
           </a>
+        </div>
+      </div>
+
+      <!-- One-Time & Specialty Services -->
+      <div class="mb-4">
+        <p class="text-xs font-semibold uppercase tracking-wider text-gray-400">One-Time, Seasonal &amp; Specialty Services</p>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-14">
+        <div class="bg-white rounded-2xl p-6 border border-gray-100 shadow-card flex flex-col justify-between">
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-wider text-primary mb-1">Every 3–6 Months</p>
+            <h3 class="text-lg font-bold text-deep">DE &amp; Cartridge Filter Cleaning</h3>
+            <p class="mt-2 text-2xl font-black text-deep">$100–$140</p>
+            <p class="mt-2 text-xs text-gray-500 font-light leading-relaxed">
+              Full tear-down, grid/cartridge inspection, deep pressure wash, O-ring lube, DE recharge &amp; PSI check.
+            </p>
+          </div>
+          <a href="/services/filter-cleaning/" class="mt-4 text-xs font-semibold text-primary hover:underline">See process →</a>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 border border-gray-100 shadow-card flex flex-col justify-between">
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-wider text-primary mb-1">Parties &amp; Travel</p>
+            <h3 class="text-lg font-bold text-deep">One-Time / Vacation Clean</h3>
+            <p class="mt-2 text-2xl font-black text-deep">From $85<span class="text-xs font-medium text-gray-400">/visit</span></p>
+            <p class="mt-2 text-xs text-gray-500 font-light leading-relaxed">
+              Single-visit skimming, brushing, vacuuming, basket clearing &amp; water balancing for clear pools before events or while out of town.
+            </p>
+          </div>
+          <a href="/#contact-us" data-track-event="quote_click" data-track-location="pricing_onetime" class="mt-4 text-xs font-semibold text-primary hover:underline">Book a visit →</a>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 border border-gray-100 shadow-card flex flex-col justify-between">
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-wider text-primary mb-1">Home Buyers &amp; Realtors</p>
+            <h3 class="text-lg font-bold text-deep">Pre-Purchase Pool Inspection</h3>
+            <p class="mt-2 text-2xl font-black text-deep">$175</p>
+            <p class="mt-2 text-xs text-gray-500 font-light leading-relaxed">
+              45-min evaluation of pump, filter, heater, valves, salt cell, surface &amp; visible leaks with a written photo report.
+            </p>
+          </div>
+          <a href="/#contact-us" data-track-event="quote_click" data-track-location="pricing_inspection" class="mt-4 text-xs font-semibold text-primary hover:underline">Schedule inspection →</a>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 border border-gray-100 shadow-card flex flex-col justify-between">
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-wider text-primary mb-1">Same-Day Photo Quote</p>
+            <h3 class="text-lg font-bold text-deep">Green-to-Clean &amp; Repairs</h3>
+            <p class="mt-2 text-2xl font-black text-deep">Free Estimate</p>
+            <p class="mt-2 text-xs text-gray-500 font-light leading-relaxed">
+              Algae recovery, acid wash, pumps, heaters, valves &amp; Pentair/Hayward/Jandy automation. Text a photo for fast pricing.
+            </p>
+          </div>
+          <a href={SITE.whatsappHref} target="_blank" rel="noopener noreferrer" data-track-event="whatsapp_click" data-track-location="pricing_repair" class="mt-4 text-xs font-semibold text-primary hover:underline">WhatsApp a photo →</a>
         </div>
       </div>
 
       <!-- Interactive Instant Weekly Estimator -->
       <section class="bg-white rounded-3xl border border-gray-100 shadow-card p-7 md:p-10 mb-14" id="estimator">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-          <div class="lg:col-span-7 space-y-6">
+          <div class="lg:col-span-7 space-y-5">
             <div>
               <span class="section-label">Instant Estimator</span>
               <h2 class="mt-3 text-2xl md:text-3xl font-black text-deep">
-                Estimate Your <span class="gradient-text">Weekly Pool Rate</span>
+                Estimate Your <span class="gradient-text">Monthly Pool Rate</span>
               </h2>
               <p class="mt-2 text-sm text-gray-500 font-light">
-                Select your pool details below to see a realistic monthly range in Richmond, Katy, Sugar Land, Fulshear, or West Houston.
+                Pick your plan and pool details to see a realistic monthly range in Richmond, Katy, Sugar Land, Fulshear, or West Houston.
               </p>
             </div>
 
             <div class="space-y-4">
               <div>
-                <p class="text-xs font-semibold uppercase tracking-wider text-gray-400 mb-2">1. Pool Size</p>
+                <p class="text-xs font-semibold uppercase tracking-wider text-gray-400 mb-2">1. Service Plan</p>
+                <div class="grid grid-cols-3 gap-2.5" data-group="plan">
+                  <button type="button" data-val="140" class="est-btn px-3 py-3 rounded-xl border text-xs sm:text-sm font-semibold transition-all">Chemical ($140+)</button>
+                  <button type="button" data-val="190" class="est-btn active-est px-3 py-3 rounded-xl border text-xs sm:text-sm font-semibold transition-all">Full ($190+)</button>
+                  <button type="button" data-val="215" class="est-btn px-3 py-3 rounded-xl border text-xs sm:text-sm font-semibold transition-all">VIP ($215+)</button>
+                </div>
+              </div>
+
+              <div>
+                <p class="text-xs font-semibold uppercase tracking-wider text-gray-400 mb-2">2. Pool Size</p>
                 <div class="grid grid-cols-3 gap-2.5" data-group="size">
                   <button type="button" data-val="0" class="est-btn active-est px-3 py-3 rounded-xl border text-xs sm:text-sm font-semibold transition-all">Small (&lt;12k gal)</button>
                   <button type="button" data-val="20" class="est-btn px-3 py-3 rounded-xl border text-xs sm:text-sm font-semibold transition-all">Medium (12–20k)</button>
@@ -206,7 +314,7 @@ const faqSchema = {
               </div>
 
               <div>
-                <p class="text-xs font-semibold uppercase tracking-wider text-gray-400 mb-2">2. Trees &amp; Yard Debris</p>
+                <p class="text-xs font-semibold uppercase tracking-wider text-gray-400 mb-2">3. Trees &amp; Yard Debris</p>
                 <div class="grid grid-cols-3 gap-2.5" data-group="trees">
                   <button type="button" data-val="0" class="est-btn active-est px-3 py-3 rounded-xl border text-xs sm:text-sm font-semibold transition-all">Light / Screened</button>
                   <button type="button" data-val="15" class="est-btn px-3 py-3 rounded-xl border text-xs sm:text-sm font-semibold transition-all">Moderate Trees</button>
@@ -230,8 +338,8 @@ const faqSchema = {
           <div class="lg:col-span-5 bg-deep text-white rounded-3xl p-7 text-center space-y-4">
             <p class="text-xs uppercase tracking-widest text-white/50 font-semibold">Estimated Monthly Rate</p>
             <p id="estRange" class="text-4xl md:text-5xl font-black gradient-text">$190 – $210</p>
-            <p class="text-xs text-white/60 leading-relaxed">
-              Per month · Weekly service (4 visits/mo) · No long-term contracts · Detailed weekly photo report included.
+            <p id="estSubtitle" class="text-xs text-white/60 leading-relaxed">
+              Full Weekly Service · 4 visits/mo · No contracts · Weekly photo report included.
             </p>
             <div class="pt-2 flex flex-col gap-3">
               <a
@@ -307,34 +415,57 @@ const faqSchema = {
 </style>
 
 <script>
-  const state = { size: 0, sizeLabel: "Small (<12k gal)", trees: 0, treesLabel: "Light / Screened" };
+  const state = {
+    plan: 190,
+    planLabel: "Full Weekly Service",
+    size: 0,
+    sizeLabel: "Small (<12k gal)",
+    trees: 0,
+    treesLabel: "Light / Screened",
+  };
   const rangeEl = document.getElementById("estRange");
+  const subEl = document.getElementById("estSubtitle");
   const waLink = document.getElementById("estWaLink") as HTMLAnchorElement | null;
   const optSpa = document.getElementById("optSpa") as HTMLInputElement | null;
   const optSalt = document.getElementById("optSalt") as HTMLInputElement | null;
 
   function recalc() {
-    const low = 190 + state.size + state.trees + (optSpa?.checked ? 10 : 0);
+    // Chemical-only scales less with trees since homeowner skims/vacuums
+    const treeAdder = state.plan === 140 ? Math.round(state.trees * 0.35) : state.trees;
+    const sizeAdder = state.plan === 140 ? Math.round(state.size * 0.6) : state.size;
+    const low = state.plan + sizeAdder + treeAdder + (optSpa?.checked ? 10 : 0);
     const high = low + 20;
     if (rangeEl) rangeEl.textContent = `$${low} – $${high}`;
+    if (subEl) {
+      const note =
+        state.plan === 140
+          ? "Chemical-Only / Partial · Weekly water chemistry, baskets & photo report."
+          : state.plan === 215
+            ? "VIP All-Inclusive · Full weekly care + 2 filter cleanings/yr included."
+            : "Full Weekly Service · 4 visits/mo · No contracts · Weekly photo report included.";
+      subEl.textContent = note;
+    }
     if (waLink) {
       const extras = [
         optSpa?.checked ? "Attached Spa" : "",
         optSalt?.checked ? "Saltwater" : "Chlorine",
       ].filter(Boolean).join(", ");
-      const msg = `Hi M&T Pool Service! I used your pricing estimator: ${state.sizeLabel}, ${state.treesLabel} (${extras}) — estimated $${low}-$${high}/mo. Can I get an exact weekly quote?`;
+      const msg = `Hi M&T Pool Service! I used your pricing estimator: ${state.planLabel}, ${state.sizeLabel}, ${state.treesLabel} (${extras}) — estimated $${low}-$${high}/mo. Can I get an exact quote?`;
       waLink.href = `https://wa.me/13214049902?text=${encodeURIComponent(msg)}`;
     }
   }
 
   document.querySelectorAll<HTMLElement>("[data-group]").forEach((group) => {
-    const key = group.dataset.group as "size" | "trees";
+    const key = group.dataset.group as "plan" | "size" | "trees";
     group.querySelectorAll<HTMLButtonElement>(".est-btn").forEach((btn) => {
       btn.addEventListener("click", () => {
         group.querySelectorAll(".est-btn").forEach((b) => b.classList.remove("active-est"));
         btn.classList.add("active-est");
         const val = parseInt(btn.dataset.val || "0", 10);
-        if (key === "size") {
+        if (key === "plan") {
+          state.plan = val;
+          state.planLabel = val === 140 ? "Chemical-Only Plan" : val === 215 ? "VIP All-Inclusive Plan" : "Full Weekly Service";
+        } else if (key === "size") {
           state.size = val;
           state.sizeLabel = btn.textContent?.trim() || "";
         } else {
