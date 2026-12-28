@@ -1,187 +1,197 @@
 ---
 import { SITE } from "../data/site";
+import Icon from "../components/Icon.astro";
+import TileBand from "../components/TileBand.astro";
+
+interface Props {
+  lang?: "en" | "es";
+}
+
+const { lang = "en" } = Astro.props;
+const isEs = lang === "es";
+const loc = isEs ? "es_contact" : "contact";
+
+const t = isEs
+  ? {
+      id: "contacto",
+      title: "Cuéntanos de tu piscina",
+      lead: "Contestamos el mismo día, en español o en inglés.",
+      text: "Mensaje de texto",
+      hours: "Horario",
+      days: [["Lunes a viernes", "7 am a 6 pm"], ["Sábado", "9 am a 5 pm"], ["Domingo", "Cerrado"]],
+      maps: "Ver en Google Maps",
+      formName: "contact-es",
+      action: "/es/",
+      event: "es_contact_form",
+      name: "Nombre",
+      email: "Correo electrónico",
+      phone: "Teléfono",
+      service: "¿Qué necesitas?",
+      location: "Ciudad o ZIP",
+      message: "¿Cómo podemos ayudarte?",
+      optional: "opcional",
+      options: [
+        ["", "Elige uno"],
+        ["Mantenimiento Semanal", "Mantenimiento semanal"],
+        ["Limpieza de Filtros", "Limpieza de filtro"],
+        ["Recuperación Piscina Verde", "Piscina verde"],
+        ["Reparación de Equipos", "Reparación de equipo"],
+        ["Otro", "Otra cosa"],
+      ],
+      submit: "Pedir mi cotización",
+      sending: "Enviando…",
+      error: "No se pudo enviar. Inténtalo otra vez o llámanos al",
+      doneTitle: "¡Gracias! Ya nos llegó",
+      done: "Te contestamos hoy mismo por teléfono o desde",
+    }
+  : {
+      id: "contact-us",
+      title: "Tell us about your pool",
+      lead: "We answer the same day, in English or Spanish.",
+      text: "Text us",
+      hours: "Hours",
+      days: [["Monday to Friday", "7 am to 6 pm"], ["Saturday", "9 am to 5 pm"], ["Sunday", "Closed"]],
+      maps: "Find us on Google Maps",
+      formName: "contact",
+      action: "/",
+      event: "contact_form",
+      name: "Name",
+      email: "Email",
+      phone: "Phone",
+      service: "What do you need?",
+      location: "City or ZIP",
+      message: "How can we help?",
+      optional: "optional",
+      options: [
+        ["", "Pick one"],
+        ["Weekly Pool Maintenance", "Weekly maintenance"],
+        ["Pool Filter Cleaning", "Filter cleaning"],
+        ["Green-to-Clean / Restoration", "Green pool"],
+        ["Equipment Repair", "Equipment repair"],
+        ["Other", "Something else"],
+      ],
+      submit: "Ask for my free quote",
+      sending: "Sending…",
+      error: "That didn't go through. Please try again, or call us at",
+      doneTitle: "Thanks, we got it",
+      done: "We'll get back to you today by phone or from",
+    };
 ---
 
-<section class="py-28 px-6 md:px-[5rem] xl:px-[8rem] bg-[#f7f8fb]" id="contact-us">
-  <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20">
+<section class="bg-pool-deep on-dark" id={t.id}>
+  <div class="wrap band grid lg:grid-cols-[1fr_1.2fr] gap-12 lg:gap-20 text-white">
+    <div data-track-view="contact_section_view">
+      <h2 class="title-lg !text-white">{t.title}</h2>
+      <p class="lead mt-5 max-w-[28em]">{t.lead}</p>
 
-    <!-- Left -->
-    <div class="flex flex-col gap-8" data-reveal="left" data-track-view="contact_section_view">
-      <div>
-        <span class="section-label">Contact Us</span>
-        <h2 class="mt-5 text-4xl md:text-5xl font-black tracking-tight text-deep leading-tight">
-          Let's get your<br/> pool <span class="gradient-text">perfect.</span>
-        </h2>
-        <p class="mt-4 text-gray-500 text-lg font-light leading-relaxed">
-          Reach out for a free quote or to schedule a service in Richmond, Katy, Sugar Land, Fulshear, or Houston. We respond same day — English &amp; Español.
+      <a href={SITE.phoneHref} data-track-event="call_click" data-track-location={loc} class="mt-8 inline-block font-display font-extrabold text-[clamp(2rem,4vw,2.9rem)] leading-none whitespace-nowrap hover:text-sun">
+        {SITE.phoneDisplay}
+      </a>
+      <p class="mt-5 flex flex-wrap gap-3">
+        <a href={SITE.smsHref} data-track-event="imessage_click" data-track-location={loc} class="btn btn-line"><Icon name="text" />{t.text}</a>
+        <a href={SITE.whatsappHref} target="_blank" rel="noopener noreferrer" data-track-event="whatsapp_click" data-track-location={loc} class="btn btn-line"><Icon name="whatsapp" />WhatsApp</a>
+      </p>
+
+      <h3 class="mt-10 font-bold text-[1.125rem] !text-white">{t.hours}</h3>
+      <dl class="mt-2 max-w-[21rem]">
+        {t.days.map(([day, time]) => (
+          <div class="flex justify-between gap-6 py-1.5 border-b border-white/30"><dt>{day}</dt><dd class="font-semibold">{time}</dd></div>
+        ))}
+      </dl>
+      <p class="mt-6 flex flex-col items-start gap-2">
+        <a href={`mailto:${SITE.email}`} data-track-event="email_click" data-track-location={loc} class="link">{SITE.email}</a>
+        <a href={SITE.googleMapsUrl} target="_blank" rel="noopener noreferrer" data-track-event="google_maps_click" data-track-location={loc} class="link">{t.maps}</a>
+      </p>
+    </div>
+
+    <div class="contact-card bg-white text-body rounded-xl p-6 sm:p-9 self-start">
+      <form
+        id="contactForm"
+        name={t.formName}
+        method="POST"
+        data-netlify="true"
+        netlify-honeypot="bot-field"
+        data-action={t.action}
+        data-event-location={t.event}
+        data-sending={t.sending}
+        class="grid sm:grid-cols-2 gap-5"
+      >
+        <input type="hidden" name="form-name" value={t.formName} />
+        <p class="hidden"><input name="bot-field" tabindex="-1" autocomplete="off" /></p>
+
+        <div class="field sm:col-span-2">
+          <label for="cf-name">{t.name}</label>
+          <input id="cf-name" type="text" name="name" autocomplete="name" required />
+        </div>
+        <div class="field">
+          <label for="cf-email">{t.email}</label>
+          <input id="cf-email" type="email" name="email" autocomplete="email" required />
+        </div>
+        <div class="field">
+          <label for="cf-phone">{t.phone} <span class="font-normal text-body">({t.optional})</span></label>
+          <input id="cf-phone" type="tel" name="phone" autocomplete="tel" />
+        </div>
+        <div class="field">
+          <label for="cf-service">{t.service} <span class="font-normal text-body">({t.optional})</span></label>
+          <select id="cf-service" name="service">
+            {t.options.map(([value, label]) => <option value={value}>{label}</option>)}
+          </select>
+        </div>
+        <div class="field">
+          <label for="cf-location">{t.location} <span class="font-normal text-body">({t.optional})</span></label>
+          <input id="cf-location" type="text" name="location" autocomplete="postal-code" />
+        </div>
+        <div class="field sm:col-span-2">
+          <label for="cf-message">{t.message}</label>
+          <textarea id="cf-message" name="message" rows="4" required></textarea>
+        </div>
+
+        <p id="formError" hidden role="alert" class="sm:col-span-2 font-semibold text-[#A3260F]">
+          {t.error} <a href={SITE.phoneHref} class="underline whitespace-nowrap">{SITE.phoneDisplay}</a>.
         </p>
-      </div>
+        <button id="submitBtn" type="submit" class="btn btn-ink sm:col-span-2">{t.submit}</button>
+      </form>
 
-      <!-- Contact cards -->
-      <div class="flex flex-col gap-4">
-        <a href={SITE.phoneHref} data-track-event="call_click" data-track-location="contact" class="group flex items-center gap-5 p-5 bg-white rounded-2xl border border-gray-100 shadow-card hover:shadow-card-hover hover:-translate-y-0.5 transition-all duration-300">
-          <div class="w-12 h-12 rounded-xl flex items-center justify-center flex-shrink-0" style="background:linear-gradient(135deg,rgba(23,101,206,0.1),rgba(14,165,233,0.1))">
-            <svg class="w-5 h-5 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 0 1-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 0 0-1.091-.852H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25Z" />
-            </svg>
-          </div>
-          <div>
-            <p class="text-xs text-gray-400 font-medium uppercase tracking-wide">Phone</p>
-            <p class="text-base font-semibold text-deep group-hover:text-primary transition-colors">{SITE.phoneInternational}</p>
-          </div>
-        </a>
-
-        <a href={`mailto:${SITE.email}`} data-track-event="email_click" data-track-location="contact" class="group flex items-center gap-5 p-5 bg-white rounded-2xl border border-gray-100 shadow-card hover:shadow-card-hover hover:-translate-y-0.5 transition-all duration-300">
-          <div class="w-12 h-12 rounded-xl flex items-center justify-center flex-shrink-0" style="background:linear-gradient(135deg,rgba(23,101,206,0.1),rgba(14,165,233,0.1))">
-            <svg class="w-5 h-5 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75" />
-            </svg>
-          </div>
-          <div>
-            <p class="text-xs text-gray-400 font-medium uppercase tracking-wide">Email</p>
-            <p class="text-base font-semibold text-deep group-hover:text-primary transition-colors">{SITE.email}</p>
-          </div>
-        </a>
-
-        <a href={SITE.googleMapsUrl} target="_blank" rel="noopener noreferrer" data-track-event="google_maps_click" data-track-location="contact" class="group flex items-center gap-5 p-5 bg-white rounded-2xl border border-gray-100 shadow-card hover:shadow-card-hover hover:-translate-y-0.5 transition-all duration-300">
-          <div class="w-12 h-12 rounded-xl flex items-center justify-center flex-shrink-0" style="background:linear-gradient(135deg,rgba(23,101,206,0.1),rgba(14,165,233,0.1))">
-            <svg class="w-5 h-5 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" />
-              <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1 1 15 0Z" />
-            </svg>
-          </div>
-          <div>
-            <p class="text-xs text-gray-400 font-medium uppercase tracking-wide">Google Business Profile</p>
-            <p class="text-base font-semibold text-deep group-hover:text-primary transition-colors">View M&amp;T Pool Service on Google Maps →</p>
-          </div>
-        </a>
-
-        <!-- Hours -->
-        <div class="p-5 bg-white rounded-2xl border border-gray-100 shadow-card">
-          <p class="text-xs text-gray-400 font-medium uppercase tracking-wide mb-3">Business Hours</p>
-          <div class="grid grid-cols-2 gap-y-1.5 text-sm">
-            <span class="text-gray-500">Mon – Fri</span><span class="font-medium text-deep">7:00 AM – 6:00 PM</span>
-            <span class="text-gray-500">Saturday</span><span class="font-medium text-deep">9:00 AM – 5:00 PM</span>
-            <span class="text-gray-500">Sunday</span><span class="font-medium text-primary">Closed</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- Messaging CTAs -->
-      <div class="grid grid-cols-2 gap-4">
-        <a href={SITE.whatsappHref} rel="noopener noreferrer" target="_blank"
-          data-track-event="whatsapp_click" data-track-location="contact"
-          class="group flex items-center justify-center gap-3 py-4 rounded-2xl font-semibold text-white transition-all duration-300 hover:-translate-y-0.5 hover:shadow-lg"
-          style="background:#25D366">
-          <img class="w-5 h-5" width="20" height="20" src="/whatsapp.webp" alt="WhatsApp" />
-          WhatsApp
-        </a>
-        <a href={SITE.smsHref}
-          data-track-event="imessage_click" data-track-location="contact"
-          class="group flex items-center justify-center gap-3 py-4 rounded-2xl font-semibold text-white transition-all duration-300 hover:-translate-y-0.5 hover:shadow-lg"
-          style="background:#0B84FF">
-          <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
-            <path d="M12 2C6.477 2 2 6.14 2 11.25c0 2.945 1.543 5.568 3.93 7.234v3.292a.5.5 0 00.806.398l3.185-2.223h.001c.66.19 1.353.299 2.078.299 5.523 0 10-4.14 10-9.25S17.523 2 12 2zm-3.5 10.5a1.5 1.5 0 110-3 1.5 1.5 0 010 3zm3.5 0a1.5 1.5 0 110-3 1.5 1.5 0 010 3zm3.5 0a1.5 1.5 0 110-3 1.5 1.5 0 010 3z"/>
-          </svg>
-          Text / iMessage
-        </a>
+      <div id="formSuccess" hidden tabindex="-1" class="py-10">
+        <h3 class="title-lg">{t.doneTitle}</h3>
+        <p class="lead mt-4">{t.done} <a href={`mailto:${SITE.email}`} class="link !text-pool">{SITE.email}</a>.</p>
       </div>
     </div>
-
-    <!-- Right: Form -->
-    <div data-reveal="right">
-      <div id="formWrapper">
-        <form
-          id="contactForm"
-          name="contact"
-          method="POST"
-          data-netlify="true"
-          netlify-honeypot="bot-field"
-          class="bg-white rounded-3xl border border-gray-100 shadow-card p-8 lg:p-10 flex flex-col gap-5"
-        >
-          <input type="hidden" name="form-name" value="contact" />
-          <p class="hidden"><input name="bot-field" /></p>
-
-          <div>
-            <h3 class="text-2xl font-bold text-deep">Request a free quote</h3>
-            <p class="text-gray-400 text-sm mt-1">We'll get back to you within a few hours.</p>
-          </div>
-
-          <div class="flex flex-col gap-4">
-            <input type="text" name="name" placeholder="Full Name *" required
-              class="w-full bg-[#f7f8fb] border border-gray-200 focus:bg-white rounded-xl px-4 py-3.5 text-sm text-deep placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all" />
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              <input type="email" name="email" placeholder="Email Address *" required
-                class="w-full bg-[#f7f8fb] border border-gray-200 focus:bg-white rounded-xl px-4 py-3.5 text-sm text-deep placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all" />
-              <input type="tel" name="phone" placeholder="Phone Number"
-                class="w-full bg-[#f7f8fb] border border-gray-200 focus:bg-white rounded-xl px-4 py-3.5 text-sm text-deep placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all" />
-            </div>
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              <select name="service" aria-label="Service needed"
-                class="w-full bg-[#f7f8fb] border border-gray-200 focus:bg-white rounded-xl px-4 py-3.5 text-sm text-deep focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all">
-                <option value="">Service Needed (Optional)</option>
-                <option value="Weekly Pool Maintenance">Weekly Pool Maintenance</option>
-                <option value="Pool Filter Cleaning">Pool Filter Cleaning</option>
-                <option value="Green-to-Clean / Restoration">Green-to-Clean / Restoration</option>
-                <option value="Equipment Repair">Pool Equipment Repair</option>
-                <option value="Other">Other</option>
-              </select>
-              <input type="text" name="location" placeholder="City or ZIP (e.g. Richmond 77406)"
-                class="w-full bg-[#f7f8fb] border border-gray-200 focus:bg-white rounded-xl px-4 py-3.5 text-sm text-deep placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all" />
-            </div>
-            <textarea name="message" rows="4" placeholder="Tell us about your pool or what needs fixing *" required
-              class="w-full bg-[#f7f8fb] border border-gray-200 focus:bg-white rounded-xl px-4 py-3.5 text-sm text-deep placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all resize-none"></textarea>
-          </div>
-
-          <button id="submitBtn" type="submit"
-            class="w-full py-4 rounded-xl font-semibold text-white text-base transition-all duration-300 hover:-translate-y-0.5 hover:shadow-glow flex items-center justify-center gap-2"
-            style="background:linear-gradient(135deg,#1765CE,#0ea5e9)">
-            Send Message
-          </button>
-        </form>
-
-        <!-- Success state -->
-        <div id="formSuccess" class="hidden bg-white rounded-3xl border border-gray-100 shadow-card p-8 lg:p-10 flex flex-col items-center justify-center text-center gap-5 min-h-[400px]">
-          <div class="w-16 h-16 rounded-full flex items-center justify-center" style="background:linear-gradient(135deg,#1765CE,#0ea5e9)">
-            <svg class="w-8 h-8 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" />
-            </svg>
-          </div>
-          <div>
-            <h3 class="text-2xl font-bold text-deep mb-2">Message sent!</h3>
-            <p class="text-gray-500 font-light">Thanks for reaching out. Our team will reply shortly from <span class="text-primary font-medium">{SITE.email}</span> or call you directly.</p>
-          </div>
-          <a href="/" class="mt-2 text-sm text-gray-400 hover:text-primary transition-colors underline underline-offset-2">Back to home</a>
-        </div>
-      </div>
-
-      <script>
-        import { trackEvent } from "../lib/analytics";
-
-        const form = document.getElementById('contactForm') as HTMLFormElement;
-        const success = document.getElementById('formSuccess')!;
-        const btn = document.getElementById('submitBtn') as HTMLButtonElement;
-
-        form?.addEventListener('submit', async (e) => {
-          e.preventDefault();
-          btn.disabled = true;
-          btn.innerHTML = `<svg class="w-5 h-5 animate-spin" fill="none" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"/><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v8z"/></svg> Sending…`;
-
-          try {
-            const data = new FormData(form);
-            const res = await fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams(data as any).toString() });
-            if (!res.ok) throw new Error('Form submission failed');
-            trackEvent('contact_form_submit', { location: 'contact_form' });
-            form.classList.add('hidden');
-            success.classList.remove('hidden');
-          } catch {
-            btn.disabled = false;
-            btn.innerHTML = 'Send Message';
-            alert('Something went wrong. Please try again or call us directly at (321) 404-9902.');
-          }
-        });
-      </script>
-    </div>
-
   </div>
+  <TileBand />
 </section>
+
+<script>
+  import { trackEvent } from "../lib/analytics";
+
+  const form = document.getElementById("contactForm") as HTMLFormElement | null;
+  const success = document.getElementById("formSuccess") as HTMLElement;
+  const error = document.getElementById("formError") as HTMLElement;
+  const btn = document.getElementById("submitBtn") as HTMLButtonElement;
+
+  form?.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const label = btn.textContent;
+    btn.disabled = true;
+    btn.textContent = form.dataset.sending ?? "";
+    error.hidden = true;
+
+    try {
+      const res = await fetch(form.dataset.action ?? "/", {
+        method: "POST",
+        headers: { "Content-Type": "application/x-www-form-urlencoded" },
+        body: new URLSearchParams(new FormData(form) as any).toString(),
+      });
+      if (!res.ok) throw new Error("Form submission failed");
+      trackEvent("contact_form_submit", { location: form.dataset.eventLocation ?? "contact_form" });
+      form.hidden = true;
+      form.style.display = "none";
+      success.hidden = false;
+      success.focus();
+    } catch {
+      btn.disabled = false;
+      btn.textContent = label;
+      error.hidden = false;
+    }
+  });
+</script>

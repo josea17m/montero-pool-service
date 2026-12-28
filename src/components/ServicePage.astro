@@ -1,0 +1,105 @@
+---
+import Layout from "../layouts/Layout.astro";
+import PageHero from "./PageHero.astro";
+import CtaBand from "./CtaBand.astro";
+import Faq from "./Faq.astro";
+import AreaLinks from "./AreaLinks.astro";
+import { SERVICES } from "../data/site";
+
+interface Props {
+  slug: string;
+  metaTitle: string;
+  metaDescription: string;
+  schemas: Record<string, unknown>[];
+  breadcrumbs: Array<{ name: string; url: string }>;
+  crumb: string;
+  title: string;
+  lead: string;
+  image: { src: string; alt: string; width: number; height: number; position?: string };
+  stepsTitle: string;
+  stepsIntro: string;
+  /** true when the items happen in order; false for a plain list (e.g. things we repair) */
+  ordered?: boolean;
+  steps: Array<{ title: string; desc: string }>;
+  areasPrefix: string;
+  faqTitle: string;
+  faqs: Array<{ q: string; a: string }>;
+  cta: { title: string; text: string; quoteLabel?: string };
+}
+
+const props = Astro.props;
+const { ordered = true } = props;
+const List = ordered ? "ol" : "ul";
+const related = SERVICES.filter((s) => s.slug !== props.slug);
+---
+
+<Layout
+  title={props.metaTitle}
+  description={props.metaDescription}
+  breadcrumbs={props.breadcrumbs}
+  extraSchemas={props.schemas}
+  preloadHeroImage={props.image.src}
+>
+  <main>
+    <PageHero
+      title={props.title}
+      lead={props.lead}
+      image={props.image}
+      crumbs={[{ name: "Home", href: "/" }, { name: "Services", href: "/#services" }, { name: props.crumb }]}
+    >
+      <a href="/#contact-us" data-track-event="quote_click" data-track-location="service_card" data-track-service={props.slug} class="btn btn-ink mt-8">
+        {props.cta.quoteLabel ?? "Get a free quote"}
+      </a>
+    </PageHero>
+
+    <section class="band bg-white">
+      <div class="wrap grid lg:grid-cols-[1fr_1.5fr] gap-10 lg:gap-20">
+        <div>
+          <div class="lg:sticky lg:top-28">
+            <h2 class="title-lg">{props.stepsTitle}</h2>
+            <p class="lead mt-5">{props.stepsIntro}</p>
+          </div>
+        </div>
+        <List class="border-t-2 border-ink">
+          {props.steps.map((step, i) => (
+            <li class:list={["py-6 border-b border-aqua-line", ordered && "grid grid-cols-[2.5rem_1fr]"]}>
+              {ordered && <span class="font-display font-extrabold text-pool text-[1.5rem] leading-[1.3]" aria-hidden="true">{i + 1}</span>}
+              <div>
+                <h3 class="title-md">{step.title}</h3>
+                <p class="mt-2">{step.desc}</p>
+              </div>
+            </li>
+          ))}
+        </List>
+      </div>
+    </section>
+
+    <slot />
+
+    <section class="band bg-aqua">
+      <div class="wrap grid lg:grid-cols-[1fr_1.5fr] gap-10 lg:gap-20">
+        <h2 class="title-lg">{props.faqTitle}</h2>
+        <Faq items={props.faqs} />
+      </div>
+    </section>
+
+    <section class="py-14 md:py-20 bg-white">
+      <div class="wrap grid md:grid-cols-2 gap-10 lg:gap-20">
+        <div>
+          <h2 class="title-md mb-4">Where we do this</h2>
+          <AreaLinks prefix={props.areasPrefix} />
+        </div>
+        <div>
+          <h2 class="title-md mb-4">Also from us</h2>
+          <ul class="flex flex-wrap gap-x-6 gap-y-2">
+            {related.map((s) => (
+              <li><a href={s.href} data-track-event="service_click" data-track-location="related" data-track-service={s.slug} class="link">{s.name}</a></li>
+            ))}
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <CtaBand title={props.cta.title} text={props.cta.text} quoteLabel={props.cta.quoteLabel} location="service_cta" service={props.slug} />
+  </main>
+</Layout>

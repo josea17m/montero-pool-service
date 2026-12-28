@@ -1,189 +1,182 @@
 ---
+import { SITE } from "../data/site";
+import Icon from "./Icon.astro";
+
 interface Props {
   lang?: "en" | "es";
+  /** Transparent over the photos at the top of the page, white once scrolled */
+  overlay?: boolean;
 }
 
-const { lang = "en" } = Astro.props;
+const { lang = "en", overlay = false } = Astro.props;
 const isEs = lang === "es";
+
+const links = [
+  { href: isEs ? "/es/#servicios" : "/#services", label: isEs ? "Servicios" : "Services", event: "services_nav_click" },
+  { href: "/pricing/", label: isEs ? "Planes" : "Plans", event: "pricing_click" },
+  { href: isEs ? "/es/#areas" : "/#service-areas", label: isEs ? "Vecindarios" : "Neighborhoods", event: "areas_nav_click" },
+  { href: "/gallery/", label: isEs ? "Fotos" : "Photos", event: "gallery_click" },
+  { href: "/guides/", label: isEs ? "Consejos" : "Pool tips", event: "guides_click" },
+];
+const language = {
+  href: isEs ? "/" : "/es/",
+  hreflang: isEs ? "en-US" : "es-US",
+  label: isEs ? "English" : "Español",
+};
+const quote = {
+  href: isEs ? "/es/#contacto" : "/#contact-us",
+  label: isEs ? "Cotización gratis" : "Free quote",
+};
 ---
 
-<!-- Navbar: transparent on hero, frosted glass on scroll -->
-<nav
-  id="navbar"
-  aria-label={isEs ? "Navegación principal" : "Main navigation"}
-  class="fixed top-0 w-full z-50 transition-all duration-500 px-6 md:px-[5rem] xl:px-[8rem]"
->
-  <div class="flex justify-between items-center h-[70px]">
-    <!-- Logo -->
-    <a href={isEs ? "/es/" : "/"} class="flex items-center gap-3 group">
-      <img src="/logo.png?v=2" alt="M&T Pool Service Logo" width="36" height="36" class="h-9 w-9 object-contain" />
-      <span style="font-family:'Fredoka',sans-serif;font-weight:600;letter-spacing:0.01em;" class="text-xl text-white transition-colors duration-300" id="navBrand">
-        M&T Pool Service
-      </span>
+<header id="siteHeader" class:list={["site-header", overlay && "is-overlay is-top"]}>
+  <div class="wrap flex items-center justify-between gap-6 h-[4.5rem]">
+    <a href={isEs ? "/es/" : "/"} class="flex items-center gap-2.5 shrink-0">
+      <img src="/logo.png?v=2" alt="" width="44" height="44" class="h-11 w-11 object-contain" />
+      <span class="font-display font-extrabold text-[1.3rem] leading-none whitespace-nowrap">M&amp;T Pool Service</span>
     </a>
 
-    <!-- Desktop links -->
-    <div class="hidden md:flex items-center gap-1">
-      <a
-        href={isEs ? "/es/#servicios" : "/#services"}
-        data-track-event="services_nav_click"
-        data-track-location="navbar"
-        class="nav-link px-4 py-2 rounded-full text-sm font-medium text-white/80 hover:text-white group-[.scrolled]:text-deep/70 hover:bg-white/10 transition-all duration-200"
-      >
-        {isEs ? "Servicios" : "Services"}
+    <nav class="hidden lg:flex items-center gap-6 xl:gap-7" aria-label={isEs ? "Navegación principal" : "Main navigation"}>
+      {links.map((link) => (
+        <a href={link.href} data-track-event={link.event} data-track-location="navbar" class="nav-link">{link.label}</a>
+      ))}
+      <a href={language.href} hreflang={language.hreflang} lang={isEs ? "en" : "es"} data-track-event="language_switch" data-track-location="navbar" class="nav-link">
+        {language.label}
       </a>
-      <a
-        href={isEs ? "/es/#areas" : "/#service-areas"}
-        data-track-event="areas_nav_click"
-        data-track-location="navbar"
-        class="nav-link px-4 py-2 rounded-full text-sm font-medium text-white/80 hover:text-white group-[.scrolled]:text-deep/70 hover:bg-white/10 transition-all duration-200"
-      >
-        {isEs ? "Áreas" : "Areas"}
+    </nav>
+
+    <div class="hidden lg:flex items-center gap-5 shrink-0">
+      <a href={SITE.phoneHref} data-track-event="call_click" data-track-location="navbar" class="hidden xl:inline-flex items-center gap-2 font-bold hover:underline underline-offset-4 whitespace-nowrap">
+        <Icon name="phone" class="w-[1.1rem] h-[1.1rem]" />
+        {SITE.phoneDisplay}
       </a>
-      <a
-        href="/gallery/"
-        data-track-event="gallery_click"
-        data-track-location="navbar"
-        class="nav-link px-4 py-2 rounded-full text-sm font-medium text-white/80 hover:text-white group-[.scrolled]:text-deep/70 hover:bg-white/10 transition-all duration-200"
-      >
-        {isEs ? "Galería" : "Gallery"}
-      </a>
-      <a
-        href="/pricing/"
-        data-track-event="pricing_click"
-        data-track-location="navbar"
-        class="nav-link px-4 py-2 rounded-full text-sm font-medium text-white/80 hover:text-white group-[.scrolled]:text-deep/70 hover:bg-white/10 transition-all duration-200"
-      >
-        {isEs ? "Planes" : "Plans"}
-      </a>
-      <a
-        href="/guides/"
-        data-track-event="guides_click"
-        data-track-location="navbar"
-        class="nav-link px-4 py-2 rounded-full text-sm font-medium text-white/80 hover:text-white group-[.scrolled]:text-deep/70 hover:bg-white/10 transition-all duration-200"
-      >
-        {isEs ? "Guías" : "Guides"}
-      </a>
-      <a
-        href={isEs ? "/" : "/es/"}
-        hreflang={isEs ? "en-US" : "es-US"}
-        data-track-event="language_switch"
-        data-track-location="navbar"
-        class="nav-link px-3 py-2 rounded-full text-xs font-semibold uppercase tracking-wider text-white/75 hover:text-white hover:bg-white/10 transition-all duration-200"
-      >
-        {isEs ? "EN" : "ES"}
-      </a>
-      <a
-        href={isEs ? "/es/#contacto" : "/#contact-us"}
-        data-track-event="quote_click"
-        data-track-location="navbar"
-        class="nav-cta ml-2 px-5 py-2 rounded-full text-sm font-semibold bg-white/10 border border-white/20 text-white hover:bg-white hover:text-primary transition-all duration-300"
-      >
-        {isEs ? "Cotizar Gratis" : "Get a Quote"}
+      <a href={quote.href} data-track-event="quote_click" data-track-location="navbar" class="nav-cta btn btn-ink !min-h-[2.75rem] !px-5 whitespace-nowrap">
+        {quote.label}
       </a>
     </div>
 
-    <!-- Mobile burger -->
-    <button id="menuBurger" class="md:hidden p-2 rounded-xl text-white transition-colors" aria-label={isEs ? "Abrir menú" : "Open menu"}>
-      <svg id="iconOpen" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-        <line x1="3" y1="6"  x2="19" y2="6"/>
-        <line x1="3" y1="12" x2="19" y2="12"/>
-        <line x1="3" y1="18" x2="19" y2="18"/>
-      </svg>
-      <svg id="iconClose" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" class="hidden">
-        <line x1="4" y1="4" x2="20" y2="20"/>
-        <line x1="20" y1="4" x2="4" y2="20"/>
+    <button
+      id="menuButton"
+      type="button"
+      class="lg:hidden inline-flex items-center gap-2 h-11 px-3 -mr-3 font-semibold"
+      aria-expanded="false"
+      aria-controls="mobileMenu"
+    >
+      <span id="menuLabel" data-open={isEs ? "Cerrar" : "Close"} data-closed={isEs ? "Menú" : "Menu"}>{isEs ? "Menú" : "Menu"}</span>
+      <svg width="22" height="16" viewBox="0 0 22 16" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" aria-hidden="true">
+        <path class="bar-top" d="M2 3h18" />
+        <path class="bar-bottom" d="M2 13h18" />
       </svg>
     </button>
   </div>
-</nav>
 
-<!-- Mobile menu -->
-<div
-  id="mobileMenu"
-  class="fixed inset-0 z-40 flex flex-col bg-deep/98 backdrop-blur-xl pt-[70px] translate-x-full transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)]"
->
-  <div class="flex flex-col items-center justify-center flex-1 gap-2 px-6">
-    <a href={isEs ? "/es/#servicios" : "/#services"} data-track-event="services_nav_click" data-track-location="mobile_menu" class="menu-link-mobile w-full py-4 text-center text-2xl font-semibold text-white/90 hover:text-white border-b border-white/10 transition-colors">
-      {isEs ? "Servicios" : "Services"}
-    </a>
-    <a href={isEs ? "/es/#areas" : "/#service-areas"} data-track-event="areas_nav_click" data-track-location="mobile_menu" class="menu-link-mobile w-full py-4 text-center text-2xl font-semibold text-white/90 hover:text-white border-b border-white/10 transition-colors">
-      {isEs ? "Áreas de Servicio" : "Service Areas"}
-    </a>
-    <a href="/gallery/" data-track-event="gallery_click" data-track-location="mobile_menu" class="menu-link-mobile w-full py-4 text-center text-2xl font-semibold text-white/90 hover:text-white border-b border-white/10 transition-colors">
-      {isEs ? "Galería" : "Gallery"}
-    </a>
-    <a href="/pricing/" data-track-event="pricing_click" data-track-location="mobile_menu" class="menu-link-mobile w-full py-4 text-center text-2xl font-semibold text-white/90 hover:text-white border-b border-white/10 transition-colors">
-      {isEs ? "Planes" : "Plans"}
-    </a>
-    <a href="/guides/" data-track-event="guides_click" data-track-location="mobile_menu" class="menu-link-mobile w-full py-4 text-center text-2xl font-semibold text-white/90 hover:text-white border-b border-white/10 transition-colors">
-      {isEs ? "Guías" : "Pool Guides"}
-    </a>
-    <a href={isEs ? "/" : "/es/"} hreflang={isEs ? "en-US" : "es-US"} data-track-event="language_switch" data-track-location="mobile_menu" class="menu-link-mobile w-full py-4 text-center text-xl font-medium text-accent hover:text-white border-b border-white/10 transition-colors">
-      {isEs ? "View in English" : "Ver en Español"}
-    </a>
-    <a href={isEs ? "/es/#contacto" : "/#contact-us"} data-track-event="quote_click" data-track-location="mobile_menu_cta" class="menu-link-mobile mt-6 px-10 py-4 rounded-full bg-brand-gradient text-white text-xl font-semibold shadow-glow">
-      {isEs ? "Pedir Cotización Gratis" : "Get a Free Quote"}
-    </a>
-  </div>
-</div>
+  <nav id="mobileMenu" hidden class="lg:hidden absolute inset-x-0 top-full bg-white border-b border-aqua-line max-h-[calc(100dvh-4.5rem)] overflow-y-auto" aria-label={isEs ? "Menú móvil" : "Mobile menu"}>
+    <div class="wrap pt-2 pb-8">
+      {links.map((link) => (
+        <a href={link.href} data-track-event={link.event} data-track-location="mobile_menu" class="menu-link">{link.label}</a>
+      ))}
+      <a href={language.href} hreflang={language.hreflang} lang={isEs ? "en" : "es"} data-track-event="language_switch" data-track-location="mobile_menu" class="menu-link">
+        {isEs ? "View in English" : "Ver en español"}
+      </a>
+      <a href={quote.href} data-track-event="quote_click" data-track-location="mobile_menu_cta" class="btn btn-ink w-full mt-6">
+        {quote.label}
+      </a>
+    </div>
+  </nav>
+</header>
 
 <style>
-  /* Scrolled state — set via JS */
-  #navbar.scrolled {
-    background: rgba(255,255,255,0.88);
-    backdrop-filter: blur(20px);
-    -webkit-backdrop-filter: blur(20px);
-    border-bottom: 1px solid rgba(0,0,0,0.06);
-    box-shadow: 0 1px 30px rgba(0,0,0,0.06);
+  .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: #fff;
+    border-bottom: 1px solid theme("colors.aqua.line");
+    color: theme("colors.ink");
+    transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
   }
-  #navbar.scrolled .nav-link {
-    color: #050a14;
+  /* absolute until the script runs, so it is never white text on white */
+  .is-overlay {
+    position: absolute;
+    inset-inline: 0;
   }
-  #navbar.scrolled .nav-link:hover {
-    background: rgba(23,101,206,0.08);
-    color: #1765CE;
+  .is-overlay.is-ready {
+    position: fixed;
   }
-  #navbar.scrolled .nav-cta {
-    background: linear-gradient(135deg, #1765CE, #0ea5e9);
+  .is-top {
+    background: transparent;
     border-color: transparent;
-    color: white;
+    color: #fff;
   }
-  #navbar.scrolled #navBrand {
-    color: #050a14 !important;
+  .is-top :focus-visible {
+    outline-color: theme("colors.sun.DEFAULT");
   }
-  #navbar.scrolled button {
-    color: #050a14;
+  .is-top .nav-cta {
+    background: #fff;
+    color: theme("colors.ink");
   }
-  .font-brand { font-family: 'Fredoka', sans-serif; }
+  .nav-link {
+    font-weight: 550;
+    text-underline-offset: 0.4em;
+    text-decoration-thickness: 3px;
+    text-decoration-color: theme("colors.sun.DEFAULT");
+    white-space: nowrap;
+  }
+  .nav-link:hover {
+    text-decoration-line: underline;
+  }
+  .menu-link {
+    display: block;
+    padding-block: 0.85rem;
+    border-bottom: 1px solid theme("colors.aqua.line");
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: theme("colors.ink");
+  }
+  .bar-top,
+  .bar-bottom {
+    transform-origin: 11px 8px;
+    transition: transform 0.2s ease;
+  }
+  [aria-expanded="true"] .bar-top {
+    transform: translateY(5px) rotate(45deg);
+    transform-origin: 11px 3px;
+  }
+  [aria-expanded="true"] .bar-bottom {
+    transform: translateY(-5px) rotate(-45deg);
+    transform-origin: 11px 13px;
+  }
 </style>
 
 <script>
-  const navbar     = document.getElementById('navbar')!;
-  const burger     = document.getElementById('menuBurger')!;
-  const mobileMenu = document.getElementById('mobileMenu')!;
-  const iconOpen   = document.getElementById('iconOpen')!;
-  const iconClose  = document.getElementById('iconClose')!;
-  const mobileLinks = document.querySelectorAll('.menu-link-mobile');
+  const button = document.getElementById("menuButton") as HTMLButtonElement;
+  const menu = document.getElementById("mobileMenu") as HTMLElement;
+  const label = document.getElementById("menuLabel") as HTMLElement;
 
-  const isTransparent = document.body.dataset.transparentNav === 'true';
-  if (!isTransparent) navbar.classList.add('scrolled');
+  const header = document.getElementById("siteHeader") as HTMLElement;
+  const overlay = header.classList.contains("is-overlay");
+  const syncTop = () => overlay && header.classList.toggle("is-top", window.scrollY < 24 && menu.hidden);
+  if (overlay) {
+    header.classList.add("is-ready");
+    window.addEventListener("scroll", syncTop, { passive: true });
+  }
 
-  const onScroll = () => {
-    if (!isTransparent || window.scrollY > 60) navbar.classList.add('scrolled');
-    else navbar.classList.remove('scrolled');
+  const setOpen = (open: boolean) => {
+    menu.hidden = !open;
+    button.setAttribute("aria-expanded", String(open));
+    label.textContent = (open ? label.dataset.open : label.dataset.closed) ?? "";
+    syncTop();
   };
-  window.addEventListener('scroll', onScroll, { passive: true });
-  if (isTransparent) onScroll();
 
-  let open = false;
-  const toggleMenu = () => {
-    open = !open;
-    mobileMenu.style.transform = open ? 'translateX(0)' : 'translateX(100%)';
-    iconOpen.classList.toggle('hidden', open);
-    iconClose.classList.toggle('hidden', !open);
-    document.body.style.overflow = open ? 'hidden' : '';
-  };
-  burger.addEventListener('click', toggleMenu);
-  mobileLinks.forEach(l => l.addEventListener('click', () => { if (open) toggleMenu(); }));
+  button.addEventListener("click", () => setOpen(menu.hidden));
+  menu.addEventListener("click", (e) => {
+    if ((e.target as HTMLElement).closest("a")) setOpen(false);
+  });
+  syncTop();
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && !menu.hidden) {
+      setOpen(false);
+      button.focus();
+    }
+  });
 </script>

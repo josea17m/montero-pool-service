@@ -111,10 +111,10 @@ export const GUIDES: GuideItem[] = [
     readTime: "5 min read",
     publishedDate: "2026-12-26",
     updatedDate: "2026-12-26",
-    heroImage: "/pool-restore.webp",
-    heroImageWidth: 960,
-    heroImageHeight: 960,
-    heroAlt: "Before and after green-to-clean pool recovery in Richmond and Houston, TX",
+    heroImage: "/photos/blue-tile-pool.webp",
+    heroImageWidth: 916,
+    heroImageHeight: 908,
+    heroAlt: "Clear pool with blue waterline tile cared for in the Houston area",
     summary:
       "After a Gulf Coast thunderstorm, hurricane, or summer pump failure, a crystal-blue Houston pool can turn dark emerald green in under 72 hours. Here is why it happens, how chemical green-to-clean works, and when draining is actually safe in Texas.",
     sections: [

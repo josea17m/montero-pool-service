@@ -1,0 +1,21 @@
+---
+interface Props {
+  lang?: "en" | "es";
+}
+
+const { lang = "en" } = Astro.props;
+const isEs = lang === "es";
+---
+
+<section class="pt-[clamp(4rem,8vw,7rem)] pb-10 md:pb-12 bg-white">
+  <div class="wrap grid lg:grid-cols-[1.1fr_1fr] gap-5 lg:gap-16 lg:items-end">
+    <h2 class="title-lg">
+      {isEs ? "Somos una familia, y este también es nuestro vecindario" : "We're a family business, and this is our neighborhood too"}
+    </h2>
+    <p class="lead">
+      {isEs
+        ? "Más de siete años y 500 piscinas entre Richmond y el oeste de Houston. Llegamos cuando dijimos y te mandamos fotos de cada visita."
+        : "Seven-plus years and over 500 pools between Richmond and west Houston. We show up when we said we would and send you photos of every visit."}
+    </p>
+  </div>
+</section>

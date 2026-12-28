@@ -1,0 +1,32 @@
+---
+import { SITE } from "../data/site";
+import Icon from "./Icon.astro";
+
+interface Props {
+  title: string;
+  text: string;
+  location: string;
+  service?: string;
+  quoteLabel?: string;
+}
+
+const { title, text, location, service, quoteLabel = "Get a free quote" } = Astro.props;
+---
+
+<section class="bg-pool text-white on-dark">
+  <div class="wrap py-14 md:py-20 grid lg:grid-cols-[1.2fr_1fr] gap-8 lg:gap-16 items-center">
+    <div>
+      <h2 class="title-lg !text-white">{title}</h2>
+      <p class="lead mt-4 max-w-[34em]">{text}</p>
+    </div>
+    <div class="flex flex-col sm:flex-row lg:flex-col xl:flex-row gap-3 lg:justify-end">
+      <a href="/#contact-us" data-track-event="quote_click" data-track-location={location} data-track-service={service} class="btn btn-sun">
+        {quoteLabel}
+      </a>
+      <a href={SITE.phoneHref} data-track-event="call_click" data-track-location={location} data-track-service={service} class="btn btn-line whitespace-nowrap">
+        <Icon name="phone" />
+        {SITE.phoneDisplay}
+      </a>
+    </div>
+  </div>
+</section>

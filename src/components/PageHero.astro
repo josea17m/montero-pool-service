@@ -1,0 +1,47 @@
+---
+import TileBand from "./TileBand.astro";
+
+interface Props {
+  title: string;
+  lead: string;
+  crumbs: Array<{ name: string; href?: string }>;
+  image?: { src: string; alt: string; width: number; height: number; position?: string };
+}
+
+const { title, lead, crumbs, image } = Astro.props;
+---
+
+<section class="bg-aqua">
+  <div class:list={["wrap grid gap-x-12", image && "md:grid-cols-[1.35fr_1fr]"]}>
+    <div class="py-10 md:py-16 lg:py-20 self-center">
+      <nav aria-label="Breadcrumb" class="mb-6">
+        <ol class="flex flex-wrap gap-x-2 text-[0.95rem]">
+          {crumbs.map((crumb, i) => (
+            <li class="flex gap-2">
+              {i > 0 && <span aria-hidden="true">/</span>}
+              {crumb.href ? <a href={crumb.href} class="link">{crumb.name}</a> : <span aria-current="page">{crumb.name}</span>}
+            </li>
+          ))}
+        </ol>
+      </nav>
+      <h1 class="title-xl !text-[clamp(2.3rem,4.6vw,4rem)]">{title}</h1>
+      <p class="lead mt-5 max-w-[36em]">{lead}</p>
+      <slot />
+    </div>
+    {image && (
+      <div class="relative -mx-[clamp(1.25rem,4vw,3rem)] md:mx-0 h-64 md:h-auto md:min-h-[26rem]">
+        <img
+          src={image.src}
+          alt={image.alt}
+          width={image.width}
+          height={image.height}
+          fetchpriority="high"
+          decoding="sync"
+          class="absolute inset-0 w-full h-full object-cover"
+          style={`object-position:${image.position ?? "center"}`}
+        />
+      </div>
+    )}
+  </div>
+  <TileBand />
+</section>

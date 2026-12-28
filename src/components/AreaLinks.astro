@@ -1,0 +1,16 @@
+---
+import { AREAS } from "../data/site";
+
+interface Props {
+  prefix?: string;
+  exclude?: string;
+}
+
+const { prefix = "", exclude } = Astro.props;
+---
+
+<ul class="flex flex-wrap gap-x-6 gap-y-2">
+  {AREAS.filter((area) => area.slug !== exclude).map((area) => (
+    <li><a href={area.href} class="link">{prefix}{area.city}, {area.state}</a></li>
+  ))}
+</ul>

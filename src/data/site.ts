@@ -33,6 +33,7 @@ export interface ReviewItem {
   source: "Google";
   rating: 5;
   text: string;
+  lang?: "en" | "es";
 }
 
 export const REAL_REVIEWS: ReviewItem[] = [
@@ -63,6 +64,21 @@ export const REAL_REVIEWS: ReviewItem[] = [
     source: "Google",
     rating: 5,
     text: "I love the way this company is dedicated to their craft and spends time addressing concerns.",
+  },
+  {
+    author: "Robmary Arrieta",
+    date: "2025",
+    source: "Google",
+    rating: 5,
+    text: "Excellent service, professional, attentive staff. For that and more, I recommend them. If you want a beautiful pool, you know who to call.",
+  },
+  {
+    author: "Enmanuel Suarez",
+    date: "2025",
+    source: "Google",
+    rating: 5,
+    lang: "es",
+    text: "Excelente muy responsable y buen servicio",
   },
 ];
 

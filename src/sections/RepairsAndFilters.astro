@@ -1,0 +1,62 @@
+---
+interface Props {
+  lang?: "en" | "es";
+}
+
+const { lang = "en" } = Astro.props;
+const isEs = lang === "es";
+
+const symptoms = isEs
+  ? ["La bomba suena fuerte o no arranca", "El spa no calienta", "Hay una fuga cerca del equipo", "El sistema de sal o la app no responden"]
+  : ["The pump is loud, or won't start", "The spa won't heat up", "There's a leak by the equipment", "The salt system or app stopped working"];
+---
+
+<section class="band bg-white">
+  <div class="wrap">
+    <div class="grid lg:grid-cols-[1fr_1.35fr] gap-10 lg:gap-16">
+      <div>
+        <h2 class="title-lg">{isEs ? "¿Algo no anda bien? Lo reparamos" : "Something acting up? We fix that too"}</h2>
+        <p class="lead mt-5 max-w-[30em]">
+          {isEs
+            ? "Manda una foto y llegamos preparados."
+            : "Text us a photo and we'll come prepared."}
+        </p>
+        <p class="mt-6">
+          <a href="/services/pool-repair/" data-track-event="service_click" data-track-location="services_grid" data-track-service="pool-repair" class="link">
+            {isEs ? "Todo lo que reparamos" : "Everything we repair"}
+          </a>
+        </p>
+      </div>
+      <ul class="border-t-2 border-ink">
+        {symptoms.map((symptom) => (
+          <li class="py-4 border-b border-aqua-line font-bold text-ink text-[1.125rem] leading-snug">{symptom}</li>
+        ))}
+      </ul>
+    </div>
+
+    <div class="mt-16 md:mt-24 grid md:grid-cols-[1fr_1.2fr] bg-aqua rounded-xl overflow-hidden">
+      <img
+        src="/filter-beforeafter.webp"
+        alt={isEs ? "Cartucho de filtro de piscina recién lavado, apoyado en una pared de ladrillo" : "Freshly washed pool filter cartridge leaning against a brick wall"}
+        width="720"
+        height="960"
+        loading="lazy"
+        decoding="async"
+        class="w-full h-72 md:h-full md:max-h-[27rem] object-cover object-[50%_35%]"
+      />
+      <div class="p-7 md:p-12 self-center">
+        <h2 class="title-lg !text-[clamp(1.7rem,3vw,2.5rem)]">{isEs ? "¿Cuándo lavaron tu filtro por última vez?" : "When was your filter last cleaned?"}</h2>
+        <p class="lead text-ink mt-4 max-w-[32em]">
+          {isEs
+            ? "Aquí conviene hacerlo cada 3 a 6 meses."
+            : "Around here it's due every 3 to 6 months."}
+        </p>
+        <p class="mt-6">
+          <a href="/services/filter-cleaning/" data-track-event="service_click" data-track-location="services_grid" data-track-service="filter-cleaning" class="link !text-ink">
+            {isEs ? "Ver la limpieza de filtros" : "See how we clean filters"}
+          </a>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,29 @@
+---
+import { AREAS, SITE } from "../data/site";
+
+interface Props {
+  lang?: "en" | "es";
+}
+
+const { lang = "en" } = Astro.props;
+const isEs = lang === "es";
+---
+
+<section class="band bg-aqua" id={isEs ? "areas" : "service-areas"}>
+  <div class="wrap">
+    <h2 class="title-lg max-w-[18em]">{isEs ? "¿Vives por aquí? Entonces somos vecinos" : "Live around here? Then we're neighbors"}</h2>
+    <ul class="mt-9 grid grid-cols-2 lg:grid-cols-4 gap-x-6 md:gap-x-10 border-t-2 border-ink">
+      {AREAS.map((area) => (
+        <li class="border-b border-ink/20">
+          <a href={area.href} data-track-event="area_click" data-track-location="home_areas_grid" class="block py-4 md:py-5 title-md text-ink hover:text-pool hover:underline decoration-sun decoration-[3px] underline-offset-[0.25em]">
+            {area.city}<span class="sr-only">, {area.state}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+    <p class="mt-6">
+      {isEs ? "¿No ves la tuya? " : "Don't see yours? "}
+      <a href={SITE.phoneHref} data-track-event="call_click" data-track-location={isEs ? "es_areas" : "home_areas"} class="link">{isEs ? "Llámanos" : "Give us a call"}</a>
+    </p>
+  </div>
+</section>

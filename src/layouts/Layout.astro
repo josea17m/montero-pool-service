@@ -1,6 +1,10 @@
 ---
+import "@fontsource/sansita/800.css";
+import "@fontsource-variable/asap";
+import "../styles/global.css";
 import Navbar from "../components/Navbar.astro";
 import Footer from "../sections/Footer.astro";
+import ContactBar from "../components/ContactBar.astro";
 import { SITE, SERVICES } from "../data/site";
 
 interface AlternateLink {
@@ -14,11 +18,12 @@ interface BreadcrumbItem {
 }
 
 interface Props {
+  /** Header sits transparent over a full-bleed photo hero */
+  overlayHeader?: boolean;
   title?: string;
   description?: string;
   image?: string;
   imageAlt?: string;
-  transparentNav?: boolean;
   lang?: "en" | "es";
   noindex?: boolean;
   alternates?: AlternateLink[];
@@ -32,13 +37,13 @@ const {
   description = "Weekly pool maintenance, DE & cartridge filter cleaning, green-to-clean recovery & equipment repair in Richmond, Katy, Sugar Land & Houston, TX. (321) 404-9902.",
   image = "/og-image.jpg",
   imageAlt = "Crystal clear residential swimming pool serviced by M&T Pool Service in Greater Houston, TX",
-  transparentNav = false,
   lang = "en",
   noindex = false,
   alternates = [],
   breadcrumbs = [],
   extraSchemas = [],
   preloadHeroImage,
+  overlayHeader = false,
 } = Astro.props;
 
 const rawPath = Astro.url.pathname;
@@ -70,7 +75,7 @@ const localBusinessSchema = {
   name: SITE.name,
   alternateName: [...SITE.alternateNames],
   description:
-    "Residential weekly pool maintenance, cartridge and DE filter cleaning, green-to-clean pool restoration, and pool equipment repair serving Richmond, Katy, Sugar Land, Fulshear, Mission Bend, and Greater Houston, TX.",
+    "Family-owned residential pool service: weekly maintenance, cartridge and DE filter cleaning, green-to-clean pool restoration, and pool equipment repair serving Richmond, Katy, Sugar Land, Fulshear, Mission Bend, and Greater Houston, TX.",
   url: `${SITE.url}/`,
   telephone: "+1-321-404-9902",
   email: SITE.email,
@@ -159,7 +164,7 @@ const allSchemas = [
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#050a14" />
+    <meta name="theme-color" content="#FFC233" />
 
     <title>{title}</title>
     <meta name="description" content={description} />
@@ -214,167 +219,24 @@ const allSchemas = [
     <meta name="geo.position" content={`${SITE.geo.latitude};${SITE.geo.longitude}`} />
     <meta name="ICBM" content={`${SITE.geo.latitude}, ${SITE.geo.longitude}`} />
 
-    <!-- Fonts (non-render-blocking for faster mobile FCP/LCP) -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="preload"
-      as="style"
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&family=Fredoka:wght@600&display=swap"
-      onload="this.onload=null;this.rel='stylesheet'"
-    />
-    <noscript>
-      <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&family=Fredoka:wght@600&display=swap"
-        rel="stylesheet"
-      />
-    </noscript>
-
     <meta name="generator" content={Astro.generator} />
     {allSchemas.map((schema) => (
       <script type="application/ld+json" set:html={JSON.stringify(schema)} />
     ))}
   </head>
   <body
-    data-transparent-nav={transparentNav ? "true" : "false"}
     data-umami-id={umamiWebsiteId || undefined}
     data-analytics-disabled={isPreviewBuild ? "1" : undefined}
   >
-    <Navbar lang={lang} />
+    <Navbar lang={lang} overlay={overlayHeader} />
     <slot />
     <Footer lang={lang} />
+    <ContactBar lang={lang} />
 
     <!-- Analytics (Umami Cloud, cookieless, real users only) -->
     <script>
       import { initAnalytics } from "../lib/analytics";
       initAnalytics();
     </script>
-
-    <!-- Progressive scroll reveal: content stays visible by default for crawlers & no-JS -->
-    <script>
-      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      const revealEls = Array.from(document.querySelectorAll<HTMLElement>('[data-reveal]'));
-
-      if (!prefersReducedMotion && 'IntersectionObserver' in window && revealEls.length > 0) {
-        const observer = new IntersectionObserver(
-          (entries) => {
-            entries.forEach((entry) => {
-              if (entry.isIntersecting) {
-                const target = entry.target as HTMLElement;
-                const delay = parseInt(target.dataset.delay ?? '0', 10);
-                window.setTimeout(() => {
-                  target.classList.add('in-view');
-                }, Number.isFinite(delay) ? delay : 0);
-                observer.unobserve(target);
-              }
-            });
-          },
-          { threshold: 0.05, rootMargin: '0px 0px -24px 0px' }
-        );
-
-        revealEls.forEach((el) => {
-          const rect = el.getBoundingClientRect();
-          if (rect.top < window.innerHeight * 0.95) {
-            el.classList.add('in-view');
-          } else {
-            el.classList.add('reveal-ready');
-            observer.observe(el);
-          }
-        });
-      }
-    </script>
   </body>
 </html>
-
-<style is:global>
-  :root {
-    --primary: #1765CE;
-    --accent:  #0ea5e9;
-    --deep:    #050a14;
-  }
-
-  * {
-    box-sizing: border-box;
-    padding: 0;
-    margin: 0;
-    scroll-behavior: smooth;
-    outline: none;
-  }
-
-  body {
-    font-family: 'Inter', system-ui, -apple-system, sans-serif;
-    color: #050a14;
-    background-color: #ffffff;
-    -webkit-font-smoothing: antialiased;
-    -moz-osx-font-smoothing: grayscale;
-  }
-
-  /* ── Progressive Scroll Reveal (visible by default for crawlers & LCP) ── */
-  [data-reveal].reveal-ready {
-    opacity: 0;
-    transform: translateY(24px);
-    transition: opacity 0.65s cubic-bezier(0.16,1,0.3,1),
-                transform 0.65s cubic-bezier(0.16,1,0.3,1);
-  }
-  [data-reveal="left"].reveal-ready {
-    transform: translateX(-24px);
-  }
-  [data-reveal="right"].reveal-ready {
-    transform: translateX(24px);
-  }
-  [data-reveal="scale"].reveal-ready {
-    transform: scale(0.94);
-  }
-  [data-reveal].reveal-ready.in-view {
-    opacity: 1;
-    transform: none;
-  }
-
-  /* ── Gradient text ── */
-  .gradient-text {
-    background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-  }
-
-  /* ── Gradient border card ── */
-  .gradient-border {
-    position: relative;
-    background: #fff;
-    border-radius: 20px;
-  }
-  .gradient-border::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    border-radius: 20px;
-    padding: 1px;
-    background: linear-gradient(135deg, #1765CE, #0ea5e9);
-    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
-    -webkit-mask-composite: xor;
-    mask-composite: exclude;
-    opacity: 0;
-    transition: opacity 0.3s ease;
-    pointer-events: none;
-  }
-  .gradient-border:hover::before {
-    opacity: 1;
-  }
-
-  /* ── Section label ── */
-  .section-label {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    font-size: 0.7rem;
-    font-weight: 600;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    color: var(--primary);
-    background: rgba(23,101,206,0.08);
-    border: 1px solid rgba(23,101,206,0.15);
-    border-radius: 99px;
-    padding: 6px 14px;
-  }
-</style>

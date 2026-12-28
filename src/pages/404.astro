@@ -1,6 +1,8 @@
 ---
 import Layout from "../layouts/Layout.astro";
-import { SITE, AREAS } from "../data/site";
+import AreaLinks from "../components/AreaLinks.astro";
+import Icon from "../components/Icon.astro";
+import { SITE } from "../data/site";
 ---
 
 <Layout
@@ -8,39 +10,16 @@ import { SITE, AREAS } from "../data/site";
   description="The page you are looking for could not be found. Explore M&T Pool Service maintenance, filter cleaning, repair, and restoration services in Greater Houston, TX."
   noindex={true}
 >
-  <main class="min-h-[80dvh] flex items-center justify-center px-6 pt-[110px] pb-20 bg-[#f7f8fb]">
-    <div class="max-w-xl mx-auto text-center">
-      <span class="section-label">404</span>
-      <h1 class="mt-5 text-4xl md:text-5xl font-black text-deep">
-        Page not <span class="gradient-text">found.</span>
-      </h1>
-      <p class="mt-4 text-gray-500 font-light text-base md:text-lg">
-        The link may have moved, but we're ready to help keep your pool crystal clear across Richmond, Katy, Sugar Land, Fulshear, and Houston, TX.
-      </p>
-
-      <div class="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
-        <a
-          href="/"
-          class="px-8 py-4 rounded-full font-semibold text-white transition-all duration-300 hover:-translate-y-0.5 hover:shadow-glow"
-          style="background:linear-gradient(135deg,#1765CE,#0ea5e9)"
-        >
-          Back to Home
-        </a>
-        <a
-          href={SITE.phoneHref}
-          class="px-8 py-4 rounded-full font-semibold text-deep border border-gray-200 bg-white hover:border-primary hover:text-primary transition-all duration-300"
-        >
-          Call {SITE.phoneDisplay}
-        </a>
+  <main class="bg-aqua">
+    <div class="wrap py-20 md:py-28">
+      <h1 class="title-xl max-w-[12em]">We couldn't find that page</h1>
+      <p class="lead mt-6 max-w-[34em]">The link may have moved. Head back home, or call us and we'll point you the right way.</p>
+      <div class="mt-8 flex flex-col sm:flex-row gap-3">
+        <a href="/" class="btn btn-ink">Back to home</a>
+        <a href={SITE.phoneHref} class="btn btn-line"><Icon name="phone" />{SITE.phoneDisplay}</a>
       </div>
-
-      <div class="mt-10 flex flex-wrap justify-center gap-3 text-sm">
-        {AREAS.map((area) => (
-          <a href={area.href} class="px-3.5 py-1.5 rounded-full bg-white border border-gray-200 text-gray-600 hover:border-primary hover:text-primary transition-colors">
-            {area.city}, TX
-          </a>
-        ))}
-      </div>
+      <h2 class="title-md mt-14 mb-4">Looking for your city?</h2>
+      <AreaLinks />
     </div>
   </main>
 </Layout>

@@ -1,6 +1,11 @@
 ---
 import Layout from "../layouts/Layout.astro";
-import { SITE, AREAS } from "../data/site";
+import PageHero from "../components/PageHero.astro";
+import CtaBand from "../components/CtaBand.astro";
+import Faq from "../components/Faq.astro";
+import AreaLinks from "../components/AreaLinks.astro";
+import Icon from "../components/Icon.astro";
+import { SITE } from "../data/site";
 
 const breadcrumbs = [
   { name: "Home", url: "/" },
@@ -89,6 +94,49 @@ const faqSchema = {
     acceptedAnswer: { "@type": "Answer", text: item.a },
   })),
 };
+
+const plans = [
+  { name: "Chemical-only", note: "You skim and vacuum, or your robot does", track: "pricing_partial" },
+  { name: "Full weekly", note: "We do all of it. Our most popular plan", track: "pricing_weekly" },
+  { name: "VIP annual care", note: "All of it, plus your filter cleanings", track: "pricing_vip" },
+];
+
+// One flag per plan, in the same order as `plans`.
+const features = [
+  { name: "Water testing and chemical balancing", plans: [true, true, true] },
+  { name: "Skimmer and pump baskets emptied", plans: [true, true, true] },
+  { name: "Equipment and filter pressure check", plans: [true, true, true] },
+  { name: "Report with photos after every visit", plans: [true, true, true] },
+  { name: "Leaves and debris netted", plans: [false, true, true] },
+  { name: "Walls, steps, tile and benches brushed", plans: [false, true, true] },
+  { name: "Floor vacuumed as needed", plans: [false, true, true] },
+  { name: "2 deep filter cleanings a year (DE or cartridge)", plans: [false, false, true] },
+  { name: "Priority scheduling for repairs", plans: [false, false, true] },
+  { name: "Seasonal freeze-guard and storm checkups", plans: [false, false, true] },
+];
+
+const oneTime = [
+  {
+    name: "Filter cleaning",
+    desc: "Full tear-down, grid or cartridge inspection, pressure wash, O-ring lube, DE recharge and pressure check. Due every 3 to 6 months.",
+    link: { label: "See how we do it", href: "/services/filter-cleaning/", event: "service_click", location: "pricing_filter" },
+  },
+  {
+    name: "One-time or vacation clean",
+    desc: "One visit of skimming, brushing, vacuuming, baskets and balancing for a clear pool, before a party or while you're away.",
+    link: { label: "Ask for a quote", href: "/#contact-us", event: "quote_click", location: "pricing_onetime" },
+  },
+  {
+    name: "Pre-purchase pool inspection",
+    desc: "Buying or selling a house? A 45-minute check of the pump, filter, heater, valves, salt cell, surface and visible leaks, with a written photo report.",
+    link: { label: "Schedule an inspection", href: "/#contact-us", event: "quote_click", location: "pricing_inspection" },
+  },
+  {
+    name: "Green pools and repairs",
+    desc: "Algae recovery, acid wash, pumps, heaters, valves and Pentair, Hayward or Jandy automation. Send a photo for a fast estimate.",
+    link: { label: "WhatsApp us a photo", href: SITE.whatsappHref, event: "whatsapp_click", location: "pricing_repair" },
+  },
+];
 ---
 
 <Layout
@@ -97,236 +145,111 @@ const faqSchema = {
   breadcrumbs={breadcrumbs}
   extraSchemas={[offerCatalogSchema, faqSchema]}
 >
-  <main class="px-6 md:px-[5rem] pt-[115px] pb-24 xl:px-[8rem] bg-[#f7f8fb]">
-    <div class="max-w-6xl mx-auto">
-      <!-- Breadcrumb -->
-      <div class="inline-flex items-center gap-2 mb-6 text-xs font-medium uppercase tracking-wide text-gray-500">
-        <a href="/" class="hover:text-primary transition-colors">Home</a>
-        <span>/</span>
-        <span class="text-primary">Service Plans</span>
-      </div>
+  <main>
+    <PageHero
+      title="Pool service plans in Houston & Fort Bend, TX"
+      lead="Pick how much you want us to do. Every plan is month to month, every visit comes with photos, and a technician quotes your pool for free."
+      crumbs={[{ name: "Home", href: "/" }, { name: "Service plans" }]}
+    />
 
-      <!-- Heading -->
-      <div class="mb-12 max-w-3xl">
-        <span class="section-label">Flexible Plans · No Contracts</span>
-        <h1 class="mt-4 text-4xl md:text-5xl font-black tracking-tight text-deep leading-tight">
-          Pool Service Plans in <span class="gradient-text">Houston &amp; Fort Bend, TX</span>
-        </h1>
-        <p class="mt-4 text-gray-500 font-light text-lg leading-relaxed">
-          Choose the weekly plan that fits your pool — or book a one-time cleaning, filter service, or real-estate pool inspection. Every visit includes a digital report with photos, and every quote is customized by our technician.
-        </p>
-      </div>
+    <section class="band bg-white">
+      <div class="wrap">
+        <h2 class="title-lg">Weekly plans</h2>
 
-      <!-- 3 Monthly Weekly Plans -->
-      <div class="mb-4">
-        <p class="text-xs font-semibold uppercase tracking-wider text-gray-400">Weekly Service Plans (4 Visits / Month · No Contracts)</p>
-      </div>
-      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-14">
-        <!-- Partial / Chemical-Only -->
-        <div class="bg-white rounded-3xl p-8 border border-gray-100 shadow-card flex flex-col justify-between">
-          <div>
-            <span class="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-gray-100 text-gray-600 mb-4">Best for Robotic Cleaners</span>
-            <h2 class="text-2xl font-bold text-deep">Chemical-Only / Partial</h2>
-            <p class="mt-2 text-xs font-semibold uppercase tracking-wider text-primary">Custom Technician Quote</p>
-            <p class="mt-3 text-sm text-gray-500 font-light leading-relaxed">
-              We handle your water chemistry and equipment health every week while you handle netting and vacuuming.
-            </p>
-            <ul class="mt-5 space-y-2 text-sm text-gray-600">
-              <li>✓ Weekly water testing &amp; chemical balancing</li>
-              <li>✓ Empty skimmer &amp; pump baskets</li>
-              <li>✓ Equipment pad &amp; filter PSI check</li>
-              <li>✓ Weekly digital report with pool photos</li>
-              <li>✓ Month-to-month — no annual contracts</li>
-            </ul>
-          </div>
-          <a
-            href="/#contact-us"
-            data-track-event="quote_click"
-            data-track-location="pricing_partial"
-            class="mt-7 w-full text-center py-3.5 rounded-full font-semibold text-primary border border-primary/25 hover:bg-primary/5 transition-colors"
-          >
-            Request Free Quote
-          </a>
-        </div>
+        <!-- Wide screens: one table to compare -->
+        <table class="hidden md:table w-full mt-10 text-left">
+          <thead>
+            <tr class="align-bottom">
+              <th scope="col" class="pb-5 pr-6 w-[34%] font-normal">Four visits a month</th>
+              {plans.map((plan, i) => (
+                <th scope="col" class:list={["p-5 w-[22%] align-top font-normal", i === 1 && "bg-sun rounded-t-xl"]}>
+                  <span class="block title-md text-ink">{plan.name}</span>
+                  <span class="block mt-1 text-ink">{plan.note}</span>
+                </th>
+              ))}
+            </tr>
+          </thead>
+          <tbody>
+            {features.map((feature) => (
+              <tr>
+                <th scope="row" class="py-3.5 pr-6 border-t border-aqua-line font-semibold text-ink">{feature.name}</th>
+                {feature.plans.map((included, i) => (
+                  <td class:list={["px-5 border-t", i === 1 ? "bg-sun border-ink/20" : "border-aqua-line"]}>
+                    {included ? (
+                      <><Icon name="check" class="w-6 h-6 text-ink" /><span class="sr-only">Included</span></>
+                    ) : (
+                      <span class="text-[0.95rem]">Not included</span>
+                    )}
+                  </td>
+                ))}
+              </tr>
+            ))}
+            <tr>
+              <td class="border-t border-aqua-line pr-6 py-5">No contract on any of them.</td>
+              {plans.map((plan, i) => (
+                <td class:list={["p-5 border-t", i === 1 ? "bg-sun border-ink/20 rounded-b-xl" : "border-aqua-line"]}>
+                  <a href="/#contact-us" data-track-event="quote_click" data-track-location={plan.track} class:list={["btn w-full", i === 1 ? "btn-ink" : "btn-line"]} aria-label={`Get a free quote for ${plan.name}`}>Free quote</a>
+                </td>
+              ))}
+            </tr>
+          </tbody>
+        </table>
 
-        <!-- Full Service (Most Popular) -->
-        <div class="bg-white rounded-3xl p-8 border-2 border-primary/40 shadow-card flex flex-col justify-between relative">
-          <div>
-            <span class="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-primary/10 text-primary mb-4">Most Popular</span>
-            <h2 class="text-2xl font-bold text-deep">Full Weekly Service</h2>
-            <p class="mt-2 text-xs font-semibold uppercase tracking-wider text-primary">Custom Technician Quote</p>
-            <p class="mt-3 text-sm text-gray-500 font-light leading-relaxed">
-              Complete hands-free 5-point weekly pool care for chlorine or saltwater pools across Greater Houston.
-            </p>
-            <ul class="mt-5 space-y-2 text-sm text-gray-600">
-              <li>✓ Everything in Chemical-Only Plan</li>
-              <li>✓ Full surface skimming &amp; debris netting</li>
-              <li>✓ Brush walls, steps, tile &amp; benches</li>
-              <li>✓ Floor vacuuming as needed</li>
-              <li>✓ Weekly digital report with pool photos</li>
-            </ul>
-          </div>
-          <a
-            href="/#contact-us"
-            data-track-event="quote_click"
-            data-track-location="pricing_weekly"
-            class="mt-7 w-full text-center py-3.5 rounded-full font-semibold text-white transition-all hover:-translate-y-0.5 hover:shadow-glow"
-            style="background:linear-gradient(135deg,#1765CE,#0ea5e9)"
-          >
-            Get Full Service Quote
-          </a>
-        </div>
-
-        <!-- VIP All-Inclusive -->
-        <div class="bg-deep text-white rounded-3xl p-8 border border-white/10 shadow-card flex flex-col justify-between">
-          <div>
-            <span class="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-white/10 text-accent mb-4">All-Inclusive · Filter Cleanings Included</span>
-            <h2 class="text-2xl font-bold text-white">VIP Annual Care Plan</h2>
-            <p class="mt-2 text-xs font-semibold uppercase tracking-wider text-accent">Custom Technician Quote</p>
-            <p class="mt-3 text-sm text-white/65 font-light leading-relaxed">
-              Complete year-round peace of mind with your spring and fall filter cleanings built right into one simple monthly plan.
-            </p>
-            <ul class="mt-5 space-y-2 text-sm text-white/80">
-              <li>✓ Everything in Full Weekly Service</li>
-              <li>✓ <strong>2 DE / Cartridge Filter Cleanings / yr included</strong></li>
-              <li>✓ Priority scheduling for equipment repairs</li>
-              <li>✓ Seasonal freeze-guard &amp; storm checkups</li>
-              <li>✓ Weekly digital report with pool photos</li>
-            </ul>
-          </div>
-          <a
-            href="/#contact-us"
-            data-track-event="quote_click"
-            data-track-location="pricing_vip"
-            class="mt-7 w-full text-center py-3.5 rounded-full font-semibold text-white transition-all hover:-translate-y-0.5"
-            style="background:linear-gradient(135deg,#1765CE,#0ea5e9)"
-          >
-            Get VIP Plan Quote
-          </a>
-        </div>
-      </div>
-
-      <!-- One-Time & Specialty Services -->
-      <div class="mb-4">
-        <p class="text-xs font-semibold uppercase tracking-wider text-gray-400">One-Time, Seasonal &amp; Specialty Services</p>
-      </div>
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-14">
-        <div class="bg-white rounded-2xl p-6 border border-gray-100 shadow-card flex flex-col justify-between">
-          <div>
-            <p class="text-xs font-semibold uppercase tracking-wider text-primary mb-1">Every 3–6 Months</p>
-            <h3 class="text-lg font-bold text-deep">DE &amp; Cartridge Filter Cleaning</h3>
-            <p class="mt-2 text-xs text-gray-500 font-light leading-relaxed">
-              Full tear-down, grid/cartridge inspection, deep pressure wash, O-ring lube, DE recharge &amp; PSI check.
-            </p>
-          </div>
-          <a href="/services/filter-cleaning/" class="mt-4 text-xs font-semibold text-primary hover:underline">See process →</a>
-        </div>
-
-        <div class="bg-white rounded-2xl p-6 border border-gray-100 shadow-card flex flex-col justify-between">
-          <div>
-            <p class="text-xs font-semibold uppercase tracking-wider text-primary mb-1">Parties &amp; Travel</p>
-            <h3 class="text-lg font-bold text-deep">One-Time / Vacation Clean</h3>
-            <p class="mt-2 text-xs text-gray-500 font-light leading-relaxed">
-              Single-visit skimming, brushing, vacuuming, basket clearing &amp; water balancing for clear pools before events or while out of town.
-            </p>
-          </div>
-          <a href="/#contact-us" data-track-event="quote_click" data-track-location="pricing_onetime" class="mt-4 text-xs font-semibold text-primary hover:underline">Request a quote →</a>
-        </div>
-
-        <div class="bg-white rounded-2xl p-6 border border-gray-100 shadow-card flex flex-col justify-between">
-          <div>
-            <p class="text-xs font-semibold uppercase tracking-wider text-primary mb-1">Home Buyers &amp; Realtors</p>
-            <h3 class="text-lg font-bold text-deep">Pre-Purchase Pool Inspection</h3>
-            <p class="mt-2 text-xs text-gray-500 font-light leading-relaxed">
-              45-min evaluation of pump, filter, heater, valves, salt cell, surface &amp; visible leaks with a written photo report.
-            </p>
-          </div>
-          <a href="/#contact-us" data-track-event="quote_click" data-track-location="pricing_inspection" class="mt-4 text-xs font-semibold text-primary hover:underline">Schedule inspection →</a>
-        </div>
-
-        <div class="bg-white rounded-2xl p-6 border border-gray-100 shadow-card flex flex-col justify-between">
-          <div>
-            <p class="text-xs font-semibold uppercase tracking-wider text-primary mb-1">Same-Day Photo Quote</p>
-            <h3 class="text-lg font-bold text-deep">Green-to-Clean &amp; Repairs</h3>
-            <p class="mt-2 text-xs text-gray-500 font-light leading-relaxed">
-              Algae recovery, acid wash, pumps, heaters, valves &amp; Pentair/Hayward/Jandy automation. Text a photo for a fast estimate.
-            </p>
-          </div>
-          <a href={SITE.whatsappHref} target="_blank" rel="noopener noreferrer" data-track-event="whatsapp_click" data-track-location="pricing_repair" class="mt-4 text-xs font-semibold text-primary hover:underline">WhatsApp a photo →</a>
-        </div>
-      </div>
-
-      <!-- Free Technician Estimate CTA -->
-      <section class="bg-deep text-white rounded-3xl p-8 md:p-12 mb-14 text-center">
-        <span class="section-label" style="color:rgba(56,189,248,0.9);background:rgba(56,189,248,0.08);border-color:rgba(56,189,248,0.2)">Exact Quotes</span>
-        <h2 class="mt-4 text-3xl md:text-4xl font-black text-white">
-          Every Pool Is Different — <span class="gradient-text">Get a Free Quote</span>
-        </h2>
-        <p class="mt-3 text-white/65 font-light max-w-2xl mx-auto text-sm md:text-base leading-relaxed">
-          All estimates are provided directly by our technician after a quick visit or photo review of your pool and equipment pad — so your rate is honest and accurate from day one.
-        </p>
-        <div class="mt-7 flex flex-col sm:flex-row gap-4 justify-center">
-          <a
-            href="/#contact-us"
-            data-track-event="quote_click"
-            data-track-location="pricing_cta"
-            class="px-8 py-4 rounded-full font-semibold text-white transition-all hover:-translate-y-0.5 hover:shadow-glow"
-            style="background:linear-gradient(135deg,#1765CE,#0ea5e9)"
-          >
-            Request Free Quote
-          </a>
-          <a
-            href={SITE.whatsappHref}
-            target="_blank"
-            rel="noopener noreferrer"
-            data-track-event="whatsapp_click"
-            data-track-location="pricing_cta"
-            class="px-8 py-4 rounded-full font-semibold text-white transition-all hover:-translate-y-0.5"
-            style="background:#25D366"
-          >
-            WhatsApp {SITE.phoneDisplay}
-          </a>
-          <a
-            href={SITE.phoneHref}
-            data-track-event="call_click"
-            data-track-location="pricing_cta"
-            class="px-8 py-4 rounded-full font-semibold text-white border border-white/20 bg-white/10 hover:bg-white/20 transition-all"
-          >
-            Call {SITE.phoneDisplay}
-          </a>
-        </div>
-      </section>
-
-      <!-- FAQ -->
-      <section class="max-w-4xl mx-auto mb-14">
-        <div class="text-center mb-10">
-          <span class="section-label">Plans FAQ</span>
-          <h2 class="mt-4 text-3xl font-black text-deep">Common Questions</h2>
-        </div>
-        <div class="flex flex-col gap-3">
-          {pricingFaqs.map((item) => (
-            <details class="group bg-white border border-gray-100 rounded-2xl overflow-hidden shadow-card">
-              <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer list-none font-semibold text-deep text-base select-none">
-                {item.q}
-                <span class="flex-shrink-0 w-6 h-6 rounded-full flex items-center justify-center bg-primary/10 text-primary group-open:rotate-45 transition-transform duration-300">+</span>
-              </summary>
-              <p class="px-6 pb-5 text-gray-500 text-sm font-light leading-relaxed">{item.a}</p>
-            </details>
-          ))}
-        </div>
-      </section>
-
-      <!-- Areas footer links -->
-      <div class="text-center">
-        <p class="text-xs font-semibold uppercase tracking-wider text-gray-400 mb-3">Areas We Serve</p>
-        <div class="flex flex-wrap justify-center gap-2">
-          {AREAS.map((area) => (
-            <a href={area.href} class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white border border-gray-200 text-deep hover:border-primary hover:text-primary transition-colors">
-              {area.city}, {area.state}
-            </a>
+        <!-- Phones: one list per plan -->
+        <div class="md:hidden mt-8 space-y-10">
+          {plans.map((plan, i) => (
+            <div class:list={[i === 1 ? "bg-sun rounded-xl p-6 -mx-2" : "border-t-2 border-ink pt-5"]}>
+              <h3 class="title-md">{plan.name}</h3>
+              <p class="text-ink mt-1">{plan.note}</p>
+              <ul class="mt-4 space-y-2.5">
+                {features.filter((f) => f.plans[i]).map((f) => (
+                  <li class="flex gap-3 text-ink"><Icon name="check" class="w-5 h-5 mt-0.5 shrink-0" />{f.name}</li>
+                ))}
+              </ul>
+              <a href="/#contact-us" data-track-event="quote_click" data-track-location={plan.track} class:list={["btn w-full mt-6", i === 1 ? "btn-ink" : "btn-line"]}>Free quote</a>
+            </div>
           ))}
         </div>
       </div>
-    </div>
+    </section>
+
+    <section class="band bg-pool text-white on-dark">
+      <div class="wrap grid lg:grid-cols-[1fr_1.7fr] gap-10 lg:gap-16">
+        <h2 class="title-lg !text-white">Just need us once?</h2>
+        <ul class="border-t-2 border-white">
+          {oneTime.map((item) => (
+            <li class="py-5 border-b border-white/40">
+              <h3 class="title-md !text-white">{item.name}</h3>
+              <p class="mt-2 max-w-[60ch]">{item.desc}</p>
+              <a
+                href={item.link.href}
+                data-track-event={item.link.event}
+                data-track-location={item.link.location}
+                target={item.link.href.startsWith("http") ? "_blank" : undefined}
+                rel={item.link.href.startsWith("http") ? "noopener noreferrer" : undefined}
+                class="link inline-block mt-3"
+              >{item.link.label}</a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+
+    <section class="band bg-white">
+      <div class="wrap grid lg:grid-cols-[1fr_1.7fr] gap-10 lg:gap-16">
+        <div>
+          <h2 class="title-lg">Questions about plans</h2>
+          <h3 class="mt-10 mb-3 font-bold text-[1.125rem]">Where we work</h3>
+          <AreaLinks />
+        </div>
+        <Faq items={pricingFaqs} />
+      </div>
+    </section>
+
+    <CtaBand
+      title="Every pool is different, so we quote yours"
+      text="A technician gives you the price after a quick visit or a few photos of your pool and equipment."
+      location="pricing_cta"
+    />
   </main>
 </Layout>

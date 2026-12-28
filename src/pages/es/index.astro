@@ -1,35 +1,37 @@
 ---
 import Layout from "../../layouts/Layout.astro";
-import { SITE, AREAS, REAL_REVIEWS } from "../../data/site";
+import Hero from "../../sections/Hero.astro";
+import Family from "../../sections/Family.astro";
+import Weekly from "../../sections/Weekly.astro";
+import GreenToClean from "../../sections/GreenToClean.astro";
+import RepairsAndFilters from "../../sections/RepairsAndFilters.astro";
+import Backyards from "../../sections/Backyards.astro";
+import Reviews from "../../sections/Reviews.astro";
+import Areas from "../../sections/Areas.astro";
+import Contact from "../../sections/Contact.astro";
+import Faq from "../../components/Faq.astro";
+import { SITE } from "../../data/site";
 
-const serviciosEs = [
+const planesEs = [
   {
-    title: "Mantenimiento Semanal de Piscinas",
-    desc: "Prueba y balance químico completo (cloro, pH, alcalinidad, calcio), recolección de hojas, vaciado de canastas, cepillado de paredes/escalones, aspirado, revisión del equipo y reporte digital con fotos después de cada visita.",
-    href: "/services/pool-maintenance/",
-    image: "/pool.webp",
-    alt: "Mantenimiento semanal y limpieza de piscinas en Richmond, Katy y Houston TX",
+    name: "Semanal completo",
+    desc: "Lo hacemos todo, con fotos en cada visita.",
   },
   {
-    title: "Limpieza Profunda de Filtros (DE y Cartucho)",
-    desc: "Desarmado completo del filtro, inspección de cartuchos o rejillas DE, lavado a presión con desengrasante, lubricación de empaques (O-rings) y verificación de presión y flujo.",
-    href: "/services/filter-cleaning/",
-    image: "/filter-beforeafter.webp",
-    alt: "Limpieza de filtros de piscina antes y después en Houston y Sugar Land TX",
+    name: "Solo químicos o parcial",
+    desc: "Ideal si tienes robot.",
   },
   {
-    title: "Recuperación de Piscinas Verdes y Lavado con Ácido",
-    desc: "Transformamos piscinas verdes o descuidadas (Green-to-Clean) con choque de cloro, cepillado intensivo, lavado con ácido (acid wash), limpieza de azulejos y balance total del agua.",
-    href: "/services/pool-restore/",
-    image: "/pool-restore.webp",
-    alt: "Recuperación de piscina verde y lavado con ácido en Richmond y Katy TX",
+    name: "Plan VIP todo incluido",
+    desc: "Suma 2 limpiezas de filtro al año y prioridad en reparaciones.",
   },
   {
-    title: "Reparación de Bombas, Calentadores y Equipos",
-    desc: "Diagnóstico rápido y reparación de bombas, motores, calentadores de gas y eléctricos, fugas en tubería PVC, válvulas y sistemas de automatización Pentair, Hayward y Jandy.",
-    href: "/services/pool-repair/",
-    image: "/pool6.webp",
-    alt: "Reparación de bombas y equipos de piscina en Houston, Katy y Sugar Land TX",
+    name: "Limpieza única o por vacaciones",
+    desc: "Para fiestas o cuando sales de viaje.",
+  },
+  {
+    name: "Inspección de compra-venta",
+    desc: "Reporte con fotos antes de comprar o vender.",
   },
 ];
 
@@ -79,395 +81,50 @@ const breadcrumbs = [
 
 <Layout
   title="Servicio y Limpieza de Piscinas en Houston y Richmond, TX | M&T Pool Service"
-  description="Limpieza semanal de piscinas, filtros, recuperación de piscinas verdes y reparación de equipos en Richmond, Katy, Sugar Land y Houston, TX. (321) 404-9902."
+  description="Empresa familiar de piscinas en Richmond, Katy, Sugar Land y Houston, TX. Limpieza semanal, filtros, piscinas verdes y reparación de equipos. (321) 404-9902."
   imageAlt="Piscina residencial cristalina mantenida por M&T Pool Service en Houston y Richmond, TX"
-  transparentNav={true}
   lang="es"
   alternates={alternates}
   breadcrumbs={breadcrumbs}
   extraSchemas={[faqSchema]}
-  preloadHeroImage="/presentation-image.webp"
+  overlayHeader
 >
-  <main class="w-full">
-    <!-- Hero -->
-    <section class="relative min-h-[92dvh] w-full flex items-center justify-center overflow-hidden bg-deep">
-      <div class="absolute top-[-10%] right-[-5%] w-[650px] h-[650px] rounded-full bg-primary/20 blur-[120px] pointer-events-none"></div>
-      <div class="absolute bottom-[-15%] left-[-5%] w-[450px] h-[450px] rounded-full bg-accent/15 blur-[100px] pointer-events-none"></div>
-      <div class="absolute inset-0">
-        <img
-          src="/presentation-image.webp"
-          width="810"
-          height="1080"
-          fetchpriority="high"
-          decoding="async"
-          alt="Servicio y mantenimiento profesional de piscinas en Richmond, Katy y Houston, TX"
-          class="w-full h-full object-cover opacity-20"
-        />
-        <div class="absolute inset-0 bg-gradient-to-b from-deep/60 via-deep/55 to-deep/90"></div>
-      </div>
+  <main>
+    <Hero lang="es" />
+    <Family lang="es" />
+    <Backyards lang="es" />
+    <Reviews lang="es" />
+    <Weekly lang="es" />
+    <GreenToClean lang="es" />
+    <RepairsAndFilters lang="es" />
 
-      <div class="relative z-10 flex flex-col items-center text-center px-6 md:px-12 max-w-5xl mx-auto pt-[90px] pb-16">
-        <div class="inline-flex items-center gap-2 mb-7 px-4 py-2 rounded-full border border-white/15 bg-white/8 text-white/85 text-sm font-medium">
-          <span class="flex h-2 w-2 rounded-full bg-accent animate-pulse"></span>
-          Richmond, Katy, Sugar Land, Fulshear y Houston, TX
+    <section class="band bg-pool text-white on-dark">
+      <div class="wrap grid lg:grid-cols-[1fr_1.7fr] gap-10 lg:gap-16">
+        <div>
+          <h2 class="title-lg !text-white">Un plan para cada piscina</h2>
+          <p class="lead mt-5">Todos se cotizan gratis y ninguno te amarra a un contrato.</p>
+          <p class="mt-6"><a href="/pricing/" data-track-event="pricing_click" data-track-location="es_plans" class="link">Ver todos los planes</a></p>
         </div>
-
-        <h1 class="text-white font-black leading-[1.06] tracking-tight mb-6" style="font-size:clamp(2.3rem,6.5vw,5rem)">
-          Servicio y Limpieza de <span class="gradient-text">Piscinas</span><br/>
-          en Houston y <span class="gradient-text">Richmond, TX.</span>
-        </h1>
-
-        <p class="text-white/65 text-lg md:text-xl font-light max-w-2xl leading-relaxed mb-10">
-          Mantenimiento semanal sin contratos (con reporte digital y fotos en cada visita), limpieza de filtros, recuperación de piscinas verdes y reparación de equipos. Atención directa en español.
-        </p>
-
-        <div class="flex flex-col sm:flex-row gap-4">
-          <a
-            href="#contacto"
-            data-track-event="quote_click"
-            data-track-location="es_hero"
-            class="px-8 py-4 rounded-full font-semibold text-base text-white transition-all duration-300 hover:-translate-y-0.5"
-            style="background:linear-gradient(135deg,#1765CE,#0ea5e9);box-shadow:0 0 40px rgba(23,101,206,0.4)"
-          >
-            Pedir Cotización Gratis
-          </a>
-          <a
-            href={SITE.whatsappHref}
-            target="_blank"
-            rel="noopener noreferrer"
-            data-track-event="whatsapp_click"
-            data-track-location="es_hero"
-            class="px-8 py-4 rounded-full font-semibold text-base text-white transition-all duration-300 hover:-translate-y-0.5"
-            style="background:#25D366"
-          >
-            WhatsApp {SITE.phoneDisplay}
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- Servicios -->
-    <section class="py-24 px-6 md:px-[5rem] xl:px-[8rem] bg-[#f7f8fb]" id="servicios">
-      <div class="max-w-6xl mx-auto">
-        <div class="mb-14">
-          <span class="section-label">Nuestros Servicios</span>
-          <h2 class="mt-4 text-3xl md:text-5xl font-black text-deep">
-            Todo lo que tu piscina <span class="gradient-text">necesita.</span>
-          </h2>
-          <p class="mt-4 text-gray-500 font-light max-w-xl text-lg">
-            Cuidamos tu agua y tu equipo todo el año contra el calor de Texas, las lluvias fuertes y las heladas de invierno.
-          </p>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-          {serviciosEs.map((s) => (
-            <div class="gradient-border bg-white rounded-2xl overflow-hidden shadow-card flex flex-col">
-              <div class="h-52 overflow-hidden">
-                <img loading="lazy" width="600" height="400" src={s.image} alt={s.alt} class="w-full h-full object-cover" />
-              </div>
-              <div class="p-8 flex flex-col flex-1 justify-between">
-                <div>
-                  <h3 class="text-xl font-bold text-deep mb-2">{s.title}</h3>
-                  <p class="text-gray-500 text-sm font-light leading-relaxed">{s.desc}</p>
-                </div>
-                <a href={s.href} class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-primary hover:underline">
-                  Ver detalles del servicio →
-                </a>
-              </div>
+        <dl class="border-t-2 border-white">
+          {planesEs.map((plan) => (
+            <div class="py-4 border-b border-white/40 grid sm:grid-cols-[1fr_1.4fr] gap-x-8 gap-y-1">
+              <dt class="font-bold text-[1.125rem] leading-snug">{plan.name}</dt>
+              <dd>{plan.desc}</dd>
             </div>
           ))}
-        </div>
-
-        <!-- Planes flexibles y servicios adicionales -->
-        <div class="mt-10 bg-white rounded-3xl border border-gray-100 shadow-card p-7 md:p-9">
-          <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
-            <div>
-              <p class="text-xs font-semibold uppercase tracking-wider text-primary">Planes Flexibles · Sin Contratos</p>
-              <h3 class="text-2xl font-black text-deep mt-1">Opciones para cada tipo de piscina</h3>
-            </div>
-            <a href="/pricing/" class="inline-flex items-center gap-1.5 text-sm font-semibold text-primary hover:underline">
-              Ver todos los planes →
-            </a>
-          </div>
-          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-sm">
-            <div class="p-4 rounded-2xl bg-[#f7f8fb] border border-gray-100">
-              <p class="font-bold text-deep">Solo Químicos / Parcial</p>
-              <p class="text-primary font-semibold text-xs uppercase tracking-wider mt-1">Cotización Gratis</p>
-              <p class="text-xs text-gray-500 mt-1">Balance químico semanal, canastas, revisión de equipo y reporte con fotos (ideal si tienes robot).</p>
-            </div>
-            <div class="p-4 rounded-2xl bg-[#f7f8fb] border border-primary/25">
-              <p class="font-bold text-deep">Plan VIP Todo Incluido</p>
-              <p class="text-primary font-semibold text-xs uppercase tracking-wider mt-1">Cotización Gratis</p>
-              <p class="text-xs text-gray-500 mt-1">Servicio semanal completo + 2 limpiezas profundas de filtro al año incluidas + prioridad en reparaciones.</p>
-            </div>
-            <div class="p-4 rounded-2xl bg-[#f7f8fb] border border-gray-100">
-              <p class="font-bold text-deep">Limpieza Única / Vacaciones</p>
-              <p class="text-primary font-semibold text-xs uppercase tracking-wider mt-1">Cotización Gratis</p>
-              <p class="text-xs text-gray-500 mt-1">Visita puntual para fiestas, eventos o cuando sales de viaje (piscinas con agua clara).</p>
-            </div>
-            <div class="p-4 rounded-2xl bg-[#f7f8fb] border border-gray-100">
-              <p class="font-bold text-deep">Inspección Compra-Venta</p>
-              <p class="text-primary font-semibold text-xs uppercase tracking-wider mt-1">Cotización Gratis</p>
-              <p class="text-xs text-gray-500 mt-1">Revisión completa de equipo, filtros, válvulas y estructura con reporte digital y fotos para compradores y Realtors.</p>
-            </div>
-          </div>
-        </div>
+        </dl>
       </div>
     </section>
 
-    <!-- Áreas -->
-    <section class="py-24 px-6 md:px-[5rem] xl:px-[8rem] bg-deep text-white" id="areas">
-      <div class="max-w-6xl mx-auto">
-        <div class="mb-12">
-          <span class="section-label" style="color:rgba(56,189,248,0.9);background:rgba(56,189,248,0.08);border-color:rgba(56,189,248,0.2)">Áreas de Servicio</span>
-          <h2 class="mt-4 text-3xl md:text-5xl font-black">
-            Rutas Semanales en <span class="gradient-text">Houston y Fort Bend</span>
-          </h2>
-          <p class="mt-4 text-white/55 font-light max-w-2xl">
-            Atendemos casas en Richmond, Katy, Sugar Land, Fulshear, West Houston / Mission Bend, Rosenberg, Missouri City, Stafford y Pearland.
-          </p>
-        </div>
+    <Areas lang="es" />
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-          {AREAS.map((area) => (
-            <a href={area.href} class="bg-white/5 border border-white/10 rounded-2xl p-6 hover:bg-white/10 hover:border-accent/40 transition-all">
-              <h3 class="text-lg font-bold text-white mb-1">{area.city}, {area.state} →</h3>
-              <p class="text-xs text-white/50">{area.neighborhoods.slice(0, 4).join(" · ")}</p>
-              <p class="mt-2 text-[11px] font-mono text-white/35">ZIPs: {area.zips.slice(0, 3).join(", ")}</p>
-            </a>
-          ))}
-        </div>
+    <section class="band bg-white">
+      <div class="wrap grid lg:grid-cols-[1fr_1.7fr] gap-10 lg:gap-16">
+        <h2 class="title-lg">Lo que más nos preguntan</h2>
+        <Faq items={faqsEs} />
       </div>
     </section>
 
-    <!-- Reseñas reales de Google -->
-    <section class="py-20 px-6 md:px-[5rem] xl:px-[8rem] bg-[#f7f8fb]">
-      <div class="max-w-6xl mx-auto">
-        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
-          <div>
-            <span class="section-label">5.0★ en Google</span>
-            <h2 class="mt-4 text-3xl md:text-4xl font-black text-deep">
-              Lo que dicen <span class="gradient-text">nuestros clientes</span>
-            </h2>
-          </div>
-          <a href={SITE.googleMapsUrl} target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-primary hover:underline">
-            Ver todas las reseñas en Google Maps ↗
-          </a>
-        </div>
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
-          {REAL_REVIEWS.slice(0, 2).map((review) => (
-            <figure class="bg-white rounded-2xl p-6 border border-gray-100 shadow-card flex flex-col justify-between gap-4">
-              <div>
-                <div class="flex items-center justify-between gap-2 mb-3">
-                  <div class="text-amber-400" aria-label="5 de 5 estrellas">★★★★★</div>
-                  <span class="text-[11px] font-semibold uppercase tracking-wider text-gray-400">Google · {review.date}</span>
-                </div>
-                <blockquote class="text-sm text-gray-600 font-light leading-relaxed">“{review.text}”</blockquote>
-              </div>
-              <figcaption class="text-sm font-bold text-deep pt-3 border-t border-gray-100">{review.author}</figcaption>
-            </figure>
-          ))}
-        </div>
-      </div>
-    </section>
-
-    <!-- FAQ en Español -->
-    <section class="py-24 px-6 md:px-[5rem] xl:px-[8rem] bg-white">
-      <div class="max-w-4xl mx-auto">
-        <div class="text-center mb-12">
-          <span class="section-label">Preguntas Frecuentes</span>
-          <h2 class="mt-4 text-3xl md:text-4xl font-black text-deep">
-            Dudas <span class="gradient-text">comunes</span>
-          </h2>
-        </div>
-
-        <div class="flex flex-col gap-3">
-          {faqsEs.map((item) => (
-            <details class="group bg-[#f7f8fb] border border-gray-100 rounded-2xl overflow-hidden">
-              <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer list-none font-semibold text-deep text-base select-none">
-                {item.q}
-                <span class="flex-shrink-0 w-6 h-6 rounded-full flex items-center justify-center bg-primary/10 text-primary group-open:rotate-45 transition-transform duration-300">+</span>
-              </summary>
-              <p class="px-6 pb-5 text-gray-500 font-light leading-relaxed text-sm md:text-base">{item.a}</p>
-            </details>
-          ))}
-        </div>
-      </div>
-    </section>
-
-    <!-- Contacto en Español -->
-    <section class="py-24 px-6 md:px-[5rem] xl:px-[8rem] bg-[#f7f8fb]" id="contacto">
-      <div class="max-w-5xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
-        <div class="lg:col-span-5 flex flex-col gap-6">
-          <div>
-            <span class="section-label">Cotización Gratis</span>
-            <h2 class="mt-4 text-3xl md:text-4xl font-black text-deep leading-tight">
-              Hablemos de tu <span class="gradient-text">piscina hoy</span>
-            </h2>
-            <p class="mt-3 text-gray-500 font-light leading-relaxed">
-              Escríbenos por WhatsApp, llámanos o llena el formulario. Respondemos el mismo día en español o inglés.
-            </p>
-          </div>
-
-          <div class="flex flex-col gap-3">
-            <a
-              href={SITE.phoneHref}
-              data-track-event="call_click"
-              data-track-location="es_contact"
-              class="px-6 py-4 rounded-2xl font-semibold text-white text-center transition-all duration-300 hover:-translate-y-0.5 hover:shadow-glow"
-              style="background:linear-gradient(135deg,#1765CE,#0ea5e9)"
-            >
-              Llamar {SITE.phoneDisplay}
-            </a>
-            <a
-              href={SITE.whatsappHref}
-              target="_blank"
-              rel="noopener noreferrer"
-              data-track-event="whatsapp_click"
-              data-track-location="es_contact"
-              class="px-6 py-4 rounded-2xl font-semibold text-white text-center transition-all duration-300 hover:-translate-y-0.5"
-              style="background:#25D366"
-            >
-              Enviar WhatsApp
-            </a>
-            <a
-              href={SITE.googleMapsUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              data-track-event="google_maps_click"
-              data-track-location="es_contact"
-              class="px-6 py-3.5 rounded-2xl font-semibold text-primary text-center bg-white border border-primary/25 hover:bg-primary/5 transition-colors text-sm"
-            >
-              Ver en Google Maps ↗
-            </a>
-          </div>
-
-          <p class="text-xs text-gray-400 leading-relaxed">
-            Horario: Lunes a Viernes 7:00 AM – 6:00 PM · Sábado 9:00 AM – 5:00 PM ·{" "}
-            <a href={`mailto:${SITE.email}`} class="text-primary hover:underline">{SITE.email}</a>
-          </p>
-        </div>
-
-        <div class="lg:col-span-7">
-          <form
-            id="contactFormEs"
-            name="contact-es"
-            method="POST"
-            data-netlify="true"
-            netlify-honeypot="bot-field"
-            class="bg-white rounded-3xl border border-gray-100 shadow-card p-8 flex flex-col gap-4"
-          >
-            <input type="hidden" name="form-name" value="contact-es" />
-            <p class="hidden"><input name="bot-field" /></p>
-
-            <div>
-              <h3 class="text-xl font-bold text-deep">Solicita tu cotización gratis</h3>
-              <p class="text-gray-400 text-xs mt-1">Sin contratos obligatorios · Respuesta el mismo día.</p>
-            </div>
-
-            <input
-              type="text"
-              name="name"
-              placeholder="Nombre completo *"
-              required
-              class="w-full bg-[#f7f8fb] border border-gray-200 focus:bg-white rounded-xl px-4 py-3 text-sm text-deep placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary"
-            />
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              <input
-                type="email"
-                name="email"
-                placeholder="Correo electrónico *"
-                required
-                class="w-full bg-[#f7f8fb] border border-gray-200 focus:bg-white rounded-xl px-4 py-3 text-sm text-deep placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary"
-              />
-              <input
-                type="tel"
-                name="phone"
-                placeholder="Teléfono / WhatsApp"
-                class="w-full bg-[#f7f8fb] border border-gray-200 focus:bg-white rounded-xl px-4 py-3 text-sm text-deep placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary"
-              />
-            </div>
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              <select
-                name="service"
-                aria-label="Servicio que necesitas"
-                class="w-full bg-[#f7f8fb] border border-gray-200 focus:bg-white rounded-xl px-4 py-3 text-sm text-deep focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary"
-              >
-                <option value="">Servicio (Opcional)</option>
-                <option value="Mantenimiento Semanal">Mantenimiento Semanal</option>
-                <option value="Limpieza de Filtros">Limpieza de Filtros (DE / Cartucho)</option>
-                <option value="Recuperación Piscina Verde">Recuperación Piscina Verde / Acid Wash</option>
-                <option value="Reparación de Equipos">Reparación de Bomba / Calentador / Equipo</option>
-                <option value="Otro">Otro</option>
-              </select>
-              <input
-                type="text"
-                name="location"
-                placeholder="Ciudad o ZIP (ej. Richmond 77406)"
-                class="w-full bg-[#f7f8fb] border border-gray-200 focus:bg-white rounded-xl px-4 py-3 text-sm text-deep placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary"
-              />
-            </div>
-            <textarea
-              name="message"
-              rows="3"
-              placeholder="Cuéntanos sobre tu piscina o qué necesitas *"
-              required
-              class="w-full bg-[#f7f8fb] border border-gray-200 focus:bg-white rounded-xl px-4 py-3 text-sm text-deep placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary resize-none"
-            ></textarea>
-
-            <button
-              id="submitBtnEs"
-              type="submit"
-              class="w-full py-3.5 rounded-xl font-semibold text-white text-base transition-all duration-300 hover:-translate-y-0.5 hover:shadow-glow"
-              style="background:linear-gradient(135deg,#1765CE,#0ea5e9)"
-            >
-              Enviar Mensaje
-            </button>
-          </form>
-
-          <div id="formSuccessEs" class="hidden bg-white rounded-3xl border border-gray-100 shadow-card p-10 text-center space-y-4">
-            <h3 class="text-2xl font-bold text-deep">¡Mensaje enviado!</h3>
-            <p class="text-gray-500 font-light text-sm">
-              Gracias por contactarnos. Te responderemos muy pronto desde <span class="text-primary font-medium">{SITE.email}</span> o por teléfono.
-            </p>
-          </div>
-
-          <script>
-            import { trackEvent } from "../../lib/analytics";
-
-            const formEs = document.getElementById("contactFormEs") as HTMLFormElement | null;
-            const successEs = document.getElementById("formSuccessEs");
-            const btnEs = document.getElementById("submitBtnEs") as HTMLButtonElement | null;
-
-            formEs?.addEventListener("submit", async (e) => {
-              e.preventDefault();
-              if (!btnEs) return;
-              btnEs.disabled = true;
-              btnEs.textContent = "Enviando…";
-              try {
-                const data = new FormData(formEs);
-                const res = await fetch("/es/", {
-                  method: "POST",
-                  headers: { "Content-Type": "application/x-www-form-urlencoded" },
-                  body: new URLSearchParams(data as any).toString(),
-                });
-                if (!res.ok) throw new Error("Form submission failed");
-                trackEvent("contact_form_submit", { location: "es_contact_form" });
-                formEs.classList.add("hidden");
-                successEs?.classList.remove("hidden");
-              } catch {
-                btnEs.disabled = false;
-                btnEs.textContent = "Enviar Mensaje";
-                alert("Hubo un error al enviar. Por favor llámanos o envíanos WhatsApp al (321) 404-9902.");
-              }
-            });
-          </script>
-        </div>
-      </div>
-    </section>
+    <Contact lang="es" />
   </main>
 </Layout>
-
-<style>
-  .bg-white\/8 { background: rgba(255,255,255,0.08); }
-</style>

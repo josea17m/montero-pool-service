@@ -1,0 +1,147 @@
+---
+import { REAL_REVIEWS, SITE } from "../data/site";
+import GoogleG from "../components/GoogleG.astro";
+import StripNav from "../components/StripNav.astro";
+import Icon from "../components/Icon.astro";
+
+interface Props {
+  lang?: "en" | "es";
+}
+
+const { lang = "en" } = Astro.props;
+const isEs = lang === "es";
+
+// Same flat initials-on-color avatars Google uses when a reviewer has no photo
+const AVATARS = ["#7B1FA2", "#00796B", "#C2185B", "#1967D2", "#5D4037", "#BF360C"];
+---
+
+<section class="band bg-aqua" id="reviews">
+  <div class="wrap">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8 md:mb-10">
+      <h2 class="title-lg">{isEs ? "Lo que cuentan los vecinos" : "What the neighbors say"}</h2>
+      <div class="flex items-center gap-3 text-[#202124]">
+        <GoogleG class="w-10 h-10" />
+        <div class="leading-tight">
+          <p class="flex items-center gap-2">
+            <span class="text-[1.6rem] font-semibold tabular-nums">5.0</span>
+            <span class="flex text-[#FBBC04]">{Array.from({ length: 5 }, () => <Icon name="star" class="w-5 h-5" />)}</span>
+          </p>
+          <a href={SITE.googleMapsUrl} target="_blank" rel="noopener noreferrer" data-track-event="google_maps_click" data-track-location={isEs ? "es_reviews" : "reviews_section"} class="text-[#0B57D0] font-semibold hover:underline underline-offset-4">
+            {isEs ? "Ver todas en Google" : "See all on Google"}
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <ul id="review-strip" class="cards">
+      {REAL_REVIEWS.map((review, i) => (
+        <li class="card">
+          <div class="flex items-center gap-3">
+            <span class="avatar" style={`background:${AVATARS[i % AVATARS.length]}`} aria-hidden="true">{review.author[0]}</span>
+            <div class="leading-snug min-w-0">
+              <p class="font-semibold text-[#202124] truncate">{review.author}</p>
+              <p class="text-[0.875rem] text-[#5F6368]">{review.date}</p>
+            </div>
+            <GoogleG class="w-5 h-5 ml-auto shrink-0" />
+          </div>
+          <p class="flex text-[#FBBC04] mt-3" role="img" aria-label={isEs ? `${review.rating} de 5 estrellas` : `${review.rating} out of 5 stars`}>
+            {Array.from({ length: review.rating }, () => <Icon name="star" class="w-5 h-5" />)}
+          </p>
+          <p class="text mt-2" lang={review.lang ?? "en"}>{review.text}</p>
+          <button type="button" class="more" hidden data-more={isEs ? "Leer más" : "Read more"} data-less={isEs ? "Leer menos" : "Read less"} aria-expanded="false">
+            {isEs ? "Leer más" : "Read more"}
+          </button>
+        </li>
+      ))}
+    </ul>
+    <StripNav target="review-strip" count={REAL_REVIEWS.length} lang={lang} />
+  </div>
+</section>
+
+<style>
+  .cards {
+    display: flex;
+    gap: 0.75rem;
+    margin-inline: calc(clamp(1.25rem, 4vw, 3rem) * -1);
+    padding-inline: clamp(1.25rem, 4vw, 3rem);
+    padding-bottom: 0.5rem;
+    scroll-padding-inline: clamp(1.25rem, 4vw, 3rem);
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+  }
+  .card {
+    flex: 0 0 84%;
+    scroll-snap-align: start;
+    padding: 1.25rem;
+    border: 1px solid #dadce0;
+    border-radius: 8px;
+    background: #fff;
+  }
+  .avatar {
+    display: grid;
+    place-items: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    flex-shrink: 0;
+    border-radius: 50%;
+    color: #fff;
+    font-size: 1.2rem;
+    font-weight: 500;
+  }
+  .text {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 4;
+    line-clamp: 4;
+    overflow: hidden;
+    color: #3c4043;
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+  .text.open {
+    display: block;
+  }
+  .more {
+    margin-top: 0.25rem;
+    padding-block: 0.35rem;
+    color: #0b57d0;
+    font-weight: 600;
+  }
+  .more:hover {
+    text-decoration: underline;
+  }
+
+  @media (min-width: 640px) {
+    .card {
+      flex-basis: 46%;
+    }
+  }
+  @media (min-width: 1024px) {
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+      margin: 0;
+      padding: 0;
+      overflow: visible;
+    }
+  }
+</style>
+
+<script>
+  document.querySelectorAll<HTMLButtonElement>("#reviews .more").forEach((btn) => {
+    const text = btn.previousElementSibling as HTMLElement;
+    const sync = () => {
+      if (!text.classList.contains("open")) btn.hidden = text.scrollHeight <= text.clientHeight + 1;
+    };
+    sync();
+    document.fonts?.ready.then(sync);
+    window.addEventListener("resize", sync);
+    btn.addEventListener("click", () => {
+      const open = text.classList.toggle("open");
+      btn.setAttribute("aria-expanded", String(open));
+      btn.textContent = (open ? btn.dataset.less : btn.dataset.more) ?? "";
+    });
+  });
+</script>

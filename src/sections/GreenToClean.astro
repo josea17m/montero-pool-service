@@ -1,0 +1,50 @@
+---
+import BeforeAfter from "../components/BeforeAfter.astro";
+import { SITE } from "../data/site";
+
+interface Props {
+  lang?: "en" | "es";
+}
+
+const { lang = "en" } = Astro.props;
+const isEs = lang === "es";
+---
+
+<section class="band bg-pool-deep text-white on-dark">
+  <div class="wrap grid lg:grid-cols-[1fr_1.35fr] gap-12 lg:gap-16 items-center">
+    <div>
+      <h2 class="title-lg !text-white">
+        {isEs ? "¿Se puso verde? Le pasa a los mejores vecinos" : "Pool went green? It happens to good neighbors"}
+      </h2>
+      <p class="lead mt-5 max-w-[24em]">
+        {isEs ? "La mayoría vuelve a estar clara en 3 a 7 días. Desliza para ver." : "Most come back clear in 3 to 7 days. Slide to see."}
+      </p>
+      <div class="mt-8 flex flex-col sm:flex-row flex-wrap items-start sm:items-center gap-x-7 gap-y-5">
+        <a href={SITE.whatsappHref} target="_blank" rel="noopener noreferrer" data-track-event="whatsapp_click" data-track-location={isEs ? "es_green" : "green_to_clean"} class="btn btn-sun">
+          {isEs ? "Mándanos una foto" : "Send us a photo of yours"}
+        </a>
+        <a href="/services/pool-restore/" data-track-event="service_click" data-track-location="services_grid" data-track-service="pool-restore" class="link">
+          {isEs ? "Cómo la recuperamos" : "How we bring it back"}
+        </a>
+      </div>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+      <BeforeAfter
+        lang={lang}
+        before="/photos/screened-pool-before.webp"
+        after="/photos/screened-pool-after.webp"
+        beforeAlt={isEs ? "Piscina con spa cubierta de algas verdes antes del servicio" : "Screened-in pool and spa full of dark green algae before service"}
+        afterAlt={isEs ? "La misma piscina con agua azul y clara" : "The same screened-in pool with clear blue water"}
+      />
+      <div class="hidden sm:block">
+        <BeforeAfter
+          lang={lang}
+          before="/photos/fenced-pool-before.webp"
+          after="/photos/fenced-pool-after.webp"
+          beforeAlt={isEs ? "Piscina de agua verde brillante junto a una cerca de madera" : "Bright green pool beside a wooden backyard fence"}
+          afterAlt={isEs ? "La misma piscina, limpia y azul" : "The same fenced backyard pool, clean and blue"}
+        />
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,43 @@
+---
+import { SITE } from "../data/site";
+import Icon from "./Icon.astro";
+
+interface Props {
+  lang?: "en" | "es";
+}
+
+const { lang = "en" } = Astro.props;
+const isEs = lang === "es";
+---
+
+<!-- Phones only: call, text or WhatsApp is always one tap away -->
+<div class="md:hidden h-[4.25rem] bg-ink" aria-hidden="true"></div>
+<nav
+  aria-label={isEs ? "Contacto rápido" : "Quick contact"}
+  class="md:hidden fixed inset-x-0 bottom-0 z-40 grid grid-cols-3 bg-white text-ink font-bold divide-x divide-aqua-line border-t border-aqua-line"
+  style="padding-bottom:env(safe-area-inset-bottom)"
+>
+  <a href={SITE.phoneHref} data-track-event="call_click" data-track-location="mobile_bar" class="bar-link">
+    <Icon name="phone" />{isEs ? "Llamar" : "Call"}
+  </a>
+  <a href={SITE.smsHref} data-track-event="imessage_click" data-track-location="mobile_bar" class="bar-link">
+    <Icon name="text" />{isEs ? "Texto" : "Text"}
+  </a>
+  <a href={SITE.whatsappHref} target="_blank" rel="noopener noreferrer" data-track-event="whatsapp_click" data-track-location="mobile_bar" class="bar-link">
+    <Icon name="whatsapp" />WhatsApp
+  </a>
+</nav>
+
+<style>
+  .bar-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    height: 4.25rem;
+  }
+  .bar-link:focus-visible {
+    outline-offset: -4px;
+    outline-color: theme("colors.ink");
+  }
+</style>

@@ -1,5 +1,10 @@
 ---
 import Layout from "../../layouts/Layout.astro";
+import PageHero from "../../components/PageHero.astro";
+import CtaBand from "../../components/CtaBand.astro";
+import Faq from "../../components/Faq.astro";
+import AreaLinks from "../../components/AreaLinks.astro";
+import Icon from "../../components/Icon.astro";
 import { SITE, AREAS, SERVICES, type AreaItem } from "../../data/site";
 
 export function getStaticPaths() {
@@ -14,7 +19,19 @@ interface Props {
 }
 
 const { area } = Astro.props;
-const otherAreas = AREAS.filter((a) => a.slug !== area.slug);
+
+// A different backyard on each city page.
+const HERO_PHOTOS = [
+  { src: "/photos/backyard-cedar-fence.webp", width: 900, height: 1600, position: "50% 25%" },
+  { src: "/pool5.webp", width: 540, height: 960, position: "50% 60%" },
+  { src: "/pool8.webp", width: 540, height: 960, position: "50% 45%" },
+  { src: "/pool6.webp", width: 540, height: 960, position: "50% 45%" },
+  { src: "/pool3.webp", width: 540, height: 960, position: "50% 45%" },
+  { src: "/photos/backyard-shade-trees.webp", width: 900, height: 1600, position: "50% 50%" },
+  { src: "/pool9.webp", width: 540, height: 960, position: "50% 35%" },
+  { src: "/pool4.webp", width: 540, height: 960, position: "50% 35%" },
+];
+const photo = HERO_PHOTOS[AREAS.findIndex((a) => a.slug === area.slug) % HERO_PHOTOS.length];
 
 const breadcrumbs = [
   { name: "Home", url: "/" },
@@ -57,237 +74,76 @@ const faqSchema = {
   description={area.metaDescription}
   breadcrumbs={breadcrumbs}
   extraSchemas={[areaServiceSchema, faqSchema]}
-  preloadHeroImage="/presentation-image.webp"
+  preloadHeroImage={photo.src}
 >
-  <main class="w-full">
-    <!-- Hero -->
-    <section class="relative w-full min-h-[58dvh] flex items-center justify-center overflow-hidden bg-deep">
-      <div class="absolute top-0 right-0 w-[500px] h-[500px] rounded-full bg-primary/20 blur-[100px] pointer-events-none"></div>
-      <div class="absolute bottom-0 left-0 w-[350px] h-[350px] rounded-full bg-accent/15 blur-[80px] pointer-events-none"></div>
-      <div class="absolute inset-0">
-        <img
-          src="/presentation-image.webp"
-          width="810"
-          height="1080"
-          fetchpriority="high"
-          decoding="async"
-          alt={`Weekly pool cleaning and equipment repair in ${area.city}, ${area.state}`}
-          class="w-full h-full object-cover opacity-20"
-        />
-        <div class="absolute inset-0 bg-gradient-to-b from-deep/50 via-deep/65 to-deep"></div>
+  <main>
+    <PageHero
+      title={`Pool service & repair in ${area.city}, ${area.state}`}
+      lead={area.heroSubtitle}
+      image={{ ...photo, alt: "Backyard pool maintained by M&T Pool Service in the Greater Houston area" }}
+      crumbs={[{ name: "Home", href: "/" }, { name: "Neighborhoods", href: "/#service-areas" }, { name: `${area.city}, ${area.state}` }]}
+    >
+      <div class="mt-8 flex flex-col sm:flex-row flex-wrap gap-3">
+        <a href="/#contact-us" data-track-event="quote_click" data-track-location={`area_${area.slug}`} class="btn btn-ink">Get a free quote</a>
+        <a href={SITE.phoneHref} data-track-event="call_click" data-track-location={`area_${area.slug}`} class="btn btn-line"><Icon name="phone" />{SITE.phoneDisplay}</a>
       </div>
+    </PageHero>
 
-      <div class="relative z-10 text-center px-6 pt-[110px] pb-20 max-w-4xl mx-auto">
-        <div class="inline-flex items-center gap-2 mb-6 px-4 py-2 rounded-full border border-white/15 bg-white/8 text-white/75 text-xs font-medium tracking-wide uppercase">
-          <a href="/" class="hover:text-white transition-colors">Home</a>
-          <span class="opacity-40">/</span>
-          <a href="/#service-areas" class="hover:text-white transition-colors">Service Areas</a>
-          <span class="opacity-40">/</span>
-          <span class="text-accent">{area.city}, {area.state}</span>
-        </div>
-
-        <h1 class="text-white font-black leading-tight tracking-tight mb-5" style="font-size:clamp(2.2rem,5.5vw,4.25rem)">
-          Pool Service &amp; Repair in <span class="gradient-text">{area.city}, {area.state}</span>
-        </h1>
-        <p class="text-white/70 text-lg font-light max-w-2xl mx-auto leading-relaxed mb-8">
-          {area.heroSubtitle}
-        </p>
-
-        <div class="flex flex-col sm:flex-row gap-4 justify-center">
-          <a
-            href="/#contact-us"
-            data-track-event="quote_click"
-            data-track-location={`area_${area.slug}`}
-            class="px-8 py-4 rounded-full font-semibold text-white transition-all duration-300 hover:-translate-y-0.5 hover:shadow-glow"
-            style="background:linear-gradient(135deg,#1765CE,#0ea5e9)"
-          >
-            Get a Free Quote in {area.city}
-          </a>
-          <a
-            href={SITE.phoneHref}
-            data-track-event="call_click"
-            data-track-location={`area_${area.slug}`}
-            class="px-8 py-4 rounded-full font-semibold text-white border border-white/20 bg-white/8 hover:bg-white/15 transition-all duration-300"
-          >
-            Call {SITE.phoneDisplay}
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- Local Intro & Communities -->
-    <section class="py-20 px-6 md:px-[5rem] xl:px-[8rem] bg-white">
-      <div class="max-w-5xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
-        <div class="lg:col-span-7 space-y-5">
-          <span class="section-label">{area.county}</span>
-          <h2 class="text-3xl md:text-4xl font-black text-deep leading-tight">
-            Trusted Residential Pool Care Across <span class="gradient-text">{area.city}</span>
-          </h2>
-          <p class="text-gray-600 font-light leading-relaxed text-base">
-            {area.localIntro}
-          </p>
-          <p class="text-gray-600 font-light leading-relaxed text-base">
-            {area.climateNote}
-          </p>
-          <div class="pt-2 flex flex-wrap gap-3">
-            <a
-              href={SITE.whatsappHref}
-              target="_blank"
-              rel="noopener noreferrer"
-              data-track-event="whatsapp_click"
-              data-track-location={`area_${area.slug}`}
-              class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-semibold text-white"
-              style="background:#25D366"
-            >
-              WhatsApp Us
-            </a>
-            <a
-              href={SITE.googleMapsUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              data-track-event="google_maps_click"
-              data-track-location={`area_${area.slug}`}
-              class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-semibold text-primary border border-primary/25 hover:bg-primary/5 transition-colors"
-            >
-              View Google Maps Profile ↗
-            </a>
+    <section class="band bg-white">
+      <div class="wrap grid lg:grid-cols-[1.4fr_1fr] gap-12 lg:gap-20">
+        <div>
+          <h2 class="title-lg">Your family-owned pool company in {area.city}</h2>
+          <div class="mt-6 space-y-4 max-w-[62ch]">
+            <p>{area.localIntro}</p>
+            <p>{area.climateNote}</p>
           </div>
+          <p class="mt-7 flex flex-wrap gap-x-7 gap-y-3">
+            <a href={SITE.whatsappHref} target="_blank" rel="noopener noreferrer" data-track-event="whatsapp_click" data-track-location={`area_${area.slug}`} class="link">Message us on WhatsApp</a>
+            <a href={SITE.googleMapsUrl} target="_blank" rel="noopener noreferrer" data-track-event="google_maps_click" data-track-location={`area_${area.slug}`} class="link">See us on Google Maps</a>
+          </p>
         </div>
 
-        <aside class="lg:col-span-5 bg-[#f7f8fb] border border-gray-100 rounded-3xl p-7 shadow-card">
-          <h3 class="text-lg font-bold text-deep mb-4">
-            {area.city} Neighborhoods &amp; ZIP Codes
-          </h3>
-          <div class="flex flex-wrap gap-2 mb-6">
-            {area.neighborhoods.map((hood) => (
-              <span class="px-3 py-1.5 rounded-full bg-white border border-gray-200 text-xs font-medium text-deep">
-                {hood}
-              </span>
-            ))}
-          </div>
-          <p class="text-xs font-semibold uppercase tracking-wider text-gray-400 mb-2">
-            Primary ZIP Codes Served
-          </p>
-          <p class="text-sm font-mono font-semibold text-primary mb-5">
-            {area.zips.join(" · ")}
-          </p>
-          <p class="text-xs text-gray-500 leading-relaxed">
-            Bilingual technicians available (English &amp; Español). Mon–Fri 7am–6pm, Sat 9am–5pm.
-          </p>
+        <aside class="bg-sun rounded-xl p-7 md:p-9 text-ink self-start">
+          <h2 class="title-md">Neighborhoods we visit in {area.city}</h2>
+          <ul class="mt-4">
+            {area.neighborhoods.map((hood) => <li class="py-2 border-b border-ink/25 font-semibold">{hood}</li>)}
+          </ul>
+          <p class="mt-5">{area.county}. ZIP codes {area.zips.join(", ")}.</p>
         </aside>
       </div>
     </section>
 
-    <!-- Services Available in City -->
-    <section class="py-20 px-6 md:px-[5rem] xl:px-[8rem] bg-[#f7f8fb]">
-      <div class="max-w-6xl mx-auto">
-        <div class="text-center mb-14">
-          <span class="section-label">Services in {area.city}, {area.state}</span>
-          <h2 class="mt-4 text-3xl md:text-4xl font-black text-deep">
-            Complete Pool Care for <span class="gradient-text">{area.city} Homeowners</span>
-          </h2>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+    <section class="band bg-aqua">
+      <div class="wrap grid lg:grid-cols-[1fr_1.7fr] gap-10 lg:gap-16">
+        <h2 class="title-lg">What we do for {area.city} pools</h2>
+        <ul class="border-t-2 border-ink">
           {SERVICES.map((service) => (
-            <a
-              href={service.href}
-              data-track-event="service_click"
-              data-track-location={`area_${area.slug}`}
-              data-track-service={service.slug}
-              class="gradient-border group flex flex-col justify-between bg-white rounded-2xl p-7 shadow-card hover:shadow-card-hover hover:-translate-y-1 transition-all duration-300"
-            >
-              <div>
-                <h3 class="text-xl font-bold text-deep mb-2 group-hover:text-primary transition-colors">
-                  {service.name} in {area.city}
-                </h3>
-                <p class="text-gray-500 text-sm font-light leading-relaxed">
-                  {service.description}
-                </p>
-              </div>
-              <span class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-primary">
-                Learn more →
-              </span>
-            </a>
+            <li class="py-5 border-b border-aqua-line">
+              <h3 class="title-md">
+                <a href={service.href} data-track-event="service_click" data-track-location={`area_${area.slug}`} data-track-service={service.slug} class="underline decoration-sun-deep decoration-[3px] underline-offset-[0.25em] hover:text-pool">{service.name}</a>
+              </h3>
+              <p class="mt-2">{service.description}</p>
+            </li>
           ))}
-        </div>
+        </ul>
       </div>
     </section>
 
-    <!-- Local FAQ -->
-    <section class="py-20 px-6 md:px-[5rem] xl:px-[8rem] bg-white">
-      <div class="max-w-4xl mx-auto">
-        <div class="text-center mb-12">
-          <span class="section-label">{area.city} Pool FAQ</span>
-          <h2 class="mt-4 text-3xl md:text-4xl font-black text-deep">
-            Frequently Asked <span class="gradient-text">Questions</span>
-          </h2>
+    <section class="band bg-white">
+      <div class="wrap grid lg:grid-cols-[1fr_1.7fr] gap-10 lg:gap-16">
+        <div>
+          <h2 class="title-lg">{area.city} pool questions</h2>
+          <h3 class="mt-10 mb-3 font-bold text-[1.125rem]">Nearby</h3>
+          <AreaLinks exclude={area.slug} />
         </div>
-
-        <div class="flex flex-col gap-3">
-          {area.faqs.map((item) => (
-            <details class="group bg-[#f7f8fb] border border-gray-100 rounded-2xl overflow-hidden">
-              <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer list-none font-semibold text-deep text-base select-none">
-                {item.q}
-                <span class="flex-shrink-0 w-6 h-6 rounded-full flex items-center justify-center bg-primary/10 text-primary group-open:rotate-45 transition-transform duration-300">+</span>
-              </summary>
-              <p class="px-6 pb-5 text-gray-500 font-light leading-relaxed text-sm md:text-base">{item.a}</p>
-            </details>
-          ))}
-        </div>
-
-        <!-- Nearby areas -->
-        <div class="mt-14 pt-8 border-t border-gray-100 text-center">
-          <p class="text-xs font-semibold uppercase tracking-wider text-gray-400 mb-4">
-            Nearby Service Areas
-          </p>
-          <div class="flex flex-wrap justify-center gap-2.5">
-            {otherAreas.map((other) => (
-              <a
-                href={other.href}
-                class="px-4 py-2 rounded-full text-xs font-semibold bg-[#f7f8fb] border border-gray-200 text-deep hover:border-primary hover:text-primary transition-colors"
-              >
-                Pool Service in {other.city}, {other.state} →
-              </a>
-            ))}
-          </div>
-        </div>
+        <Faq items={area.faqs} />
       </div>
     </section>
 
-    <!-- Bottom CTA -->
-    <section class="py-20 px-6 bg-deep text-center">
-      <div class="max-w-2xl mx-auto">
-        <h2 class="text-3xl md:text-4xl font-black text-white mb-4">
-          Need pool service in <span class="gradient-text">{area.city}, {area.state}?</span>
-        </h2>
-        <p class="text-white/60 font-light mb-8">
-          Call, text, or request a free quote online — same-day response from M&amp;T Pool Service.
-        </p>
-        <div class="flex flex-col sm:flex-row gap-4 justify-center">
-          <a
-            href="/#contact-us"
-            data-track-event="quote_click"
-            data-track-location={`area_cta_${area.slug}`}
-            class="px-8 py-4 rounded-full font-semibold text-white transition-all duration-300 hover:-translate-y-0.5 hover:shadow-glow"
-            style="background:linear-gradient(135deg,#1765CE,#0ea5e9)"
-          >
-            Request Free Quote
-          </a>
-          <a
-            href={SITE.phoneHref}
-            data-track-event="call_click"
-            data-track-location={`area_cta_${area.slug}`}
-            class="px-8 py-4 rounded-full font-semibold text-white border border-white/20 bg-white/8 hover:bg-white/15 transition-all duration-300"
-          >
-            Call {SITE.phoneDisplay}
-          </a>
-        </div>
-      </div>
-    </section>
+    <CtaBand
+      title={`Need a hand with your pool in ${area.city}?`}
+      text="Call, text or ask for a quote online. We answer the same day."
+      location={`area_cta_${area.slug}`}
+    />
   </main>
 </Layout>
-
-<style>
-  .bg-white\/8 { background: rgba(255,255,255,0.08); }
-</style>

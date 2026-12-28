@@ -7,166 +7,109 @@ interface Props {
 
 const { lang = "en" } = Astro.props;
 const isEs = lang === "es";
+
+const serviceNamesEs: Record<string, string> = {
+  "pool-maintenance": "Mantenimiento semanal",
+  "filter-cleaning": "Limpieza de filtros",
+  "pool-restore": "Recuperación de piscinas",
+  "pool-repair": "Reparación de equipos",
+};
+
+const profiles = [
+  { name: "Google Maps", href: SITE.googleMapsUrl, event: "google_maps_click" },
+  { name: "Nextdoor", href: SITE.nextdoorUrl, event: "nextdoor_click" },
+  { name: "Facebook", href: SITE.facebookUrl, event: "facebook_click" },
+  { name: "Instagram", href: SITE.instagramUrl, event: "instagram_click" },
+  { name: "Yelp", href: SITE.yelpUrl, event: "yelp_click" },
+  { name: "Thumbtack", href: SITE.thumbtackUrl, event: "thumbtack_click" },
+];
 ---
 
-<footer class="bg-deep text-white pt-20 pb-10 px-6 md:px-[5rem] xl:px-[8rem]">
-
-  <!-- Top gradient line -->
-  <div class="w-full h-px mb-16" style="background:linear-gradient(90deg,transparent,rgba(23,101,206,0.6),rgba(14,165,233,0.6),transparent)"></div>
-
-  <div class="max-w-6xl mx-auto">
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 mb-16">
-
-      <!-- Brand -->
-      <div class="flex flex-col gap-5">
-        <a href={isEs ? "/es/" : "/"} class="flex items-center gap-3">
-          <img src="/logo.png?v=2" width="40" height="40" class="h-10 w-10 object-contain" alt="M&T Pool Service Logo" />
-          <span class="font-brand text-xl font-semibold text-white">{SITE.name}</span>
-        </a>
-        <p class="text-sm text-white/50 leading-relaxed max-w-xs font-light">
+<footer class="bg-ink text-white on-dark">
+  <div class="wrap pt-16 pb-10">
+    <div class="grid gap-x-10 gap-y-12 sm:grid-cols-2 lg:grid-cols-[1.7fr_1fr_1fr_1fr]">
+      <div class="max-w-sm">
+        <p class="font-display font-extrabold text-[1.75rem] leading-tight">{SITE.name}</p>
+        <p class="mt-3 text-[#D3DEEE]">
           {isEs
-            ? "Mantenimiento semanal, limpieza de filtros, recuperación de piscinas verdes y reparación de equipos en Richmond, Katy, Sugar Land, Fulshear y Houston, TX."
-            : "Expert weekly pool maintenance, filter cleaning, green-to-clean restoration, and equipment repair in Richmond, Katy, Sugar Land, Fulshear, and Greater Houston, TX."}
+            ? "Empresa familiar de servicio de piscinas en Richmond, Katy, Sugar Land, Fulshear y Houston, TX."
+            : "Family-owned pool service in Richmond, Katy, Sugar Land, Fulshear and Houston, TX."}
         </p>
-        <div class="flex flex-wrap items-center gap-2.5">
-          <a href={SITE.whatsappHref} target="_blank" rel="noopener noreferrer"
-            data-track-event="whatsapp_click" data-track-location="footer"
-            class="w-9 h-9 rounded-full flex items-center justify-center bg-white/8 hover:bg-white/16 transition-colors border border-white/10" aria-label="WhatsApp">
-            <img src="/whatsapp.webp" width="16" height="16" class="w-4 h-4" alt="WhatsApp" />
-          </a>
-          <a href={SITE.instagramUrl} target="_blank" rel="noopener noreferrer"
-            data-track-event="instagram_click" data-track-location="footer"
-            class="w-9 h-9 rounded-full flex items-center justify-center bg-white/8 hover:bg-white/16 transition-colors border border-white/10 text-white/80 hover:text-white" aria-label="Instagram">
-            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
-            </svg>
-          </a>
-          <a href={SITE.facebookUrl} target="_blank" rel="noopener noreferrer"
-            data-track-event="facebook_click" data-track-location="footer"
-            class="w-9 h-9 rounded-full flex items-center justify-center bg-white/8 hover:bg-white/16 transition-colors border border-white/10 text-white/80 hover:text-white" aria-label="Facebook">
-            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M22.675 0h-21.35C.597 0 0 .597 0 1.326v21.348C0 23.403.597 24 1.326 24h11.495v-9.294H9.691v-3.622h3.13V8.413c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12V24h6.116C23.403 24 24 23.403 24 22.674V1.326C24 .597 23.403 0 22.675 0z"/>
-            </svg>
-          </a>
-          <a href={SITE.googleMapsUrl} target="_blank" rel="noopener noreferrer"
-            data-track-event="google_maps_click" data-track-location="footer"
-            class="px-3.5 h-9 rounded-full inline-flex items-center gap-1.5 text-xs font-medium text-white/75 hover:text-white bg-white/8 hover:bg-white/16 transition-colors border border-white/10">
-            Google Maps ↗
-          </a>
-          <a href={SITE.nextdoorUrl} target="_blank" rel="noopener noreferrer"
-            data-track-event="nextdoor_click" data-track-location="footer"
-            class="px-3.5 h-9 rounded-full inline-flex items-center gap-1.5 text-xs font-medium text-white/75 hover:text-white bg-white/8 hover:bg-white/16 transition-colors border border-white/10">
-            Nextdoor ↗
-          </a>
-          <a href={SITE.yelpUrl} target="_blank" rel="noopener noreferrer"
-            data-track-event="yelp_click" data-track-location="footer"
-            class="px-3.5 h-9 rounded-full inline-flex items-center gap-1.5 text-xs font-medium text-white/75 hover:text-white bg-white/8 hover:bg-white/16 transition-colors border border-white/10">
-            Yelp ↗
-          </a>
-          <a href={SITE.thumbtackUrl} target="_blank" rel="noopener noreferrer"
-            data-track-event="thumbtack_click" data-track-location="footer"
-            class="px-3.5 h-9 rounded-full inline-flex items-center gap-1.5 text-xs font-medium text-white/75 hover:text-white bg-white/8 hover:bg-white/16 transition-colors border border-white/10">
-            Thumbtack ↗
-          </a>
-        </div>
+        <p class="mt-6">
+          <a href={SITE.phoneHref} data-track-event="call_click" data-track-location="footer" class="font-display font-extrabold text-[1.75rem] text-sun hover:text-white whitespace-nowrap">{SITE.phoneDisplay}</a><br />
+          <a href={`mailto:${SITE.email}`} data-track-event="email_click" data-track-location="footer" class="foot-link">{SITE.email}</a>
+        </p>
+        <p class="mt-4 text-[#D3DEEE]">
+          {isEs ? "Lunes a viernes 7 am a 6 pm" : "Monday to Friday 7 am to 6 pm"}<br />
+          {isEs ? "Sábado 9 am a 5 pm" : "Saturday 9 am to 5 pm"}
+        </p>
       </div>
 
-      <!-- Services -->
       <div>
-        <h3 class="text-xs font-semibold tracking-widest uppercase text-white/40 mb-5">
-          {isEs ? "Servicios" : "Services"}
-        </h3>
-        <ul class="flex flex-col gap-3">
+        <h2 class="foot-title">{isEs ? "Servicios" : "Services"}</h2>
+        <ul class="foot-list">
           {SERVICES.map((service) => (
             <li>
-              <a
-                href={service.href}
-                data-track-event="service_click"
-                data-track-location="footer"
-                data-track-service={service.slug}
-                class="text-sm text-white/60 hover:text-white transition-colors font-light"
-              >
-                {service.shortName}
+              <a href={service.href} data-track-event="service_click" data-track-location="footer" data-track-service={service.slug} class="foot-link">
+                {isEs ? serviceNamesEs[service.slug] : service.shortName}
               </a>
             </li>
           ))}
-          <li>
-            <a href="/gallery/" data-track-event="gallery_click" data-track-location="footer" class="text-sm text-white/60 hover:text-white transition-colors font-light">
-              {isEs ? "Galería Antes y Después" : "Before & After Gallery"}
-            </a>
-          </li>
-          <li>
-            <a href="/pricing/" data-track-event="pricing_click" data-track-location="footer" class="text-sm text-white/60 hover:text-white transition-colors font-light">
-              {isEs ? "Planes de Servicio" : "Service Plans"}
-            </a>
-          </li>
-          <li>
-            <a href="/guides/" data-track-event="guides_click" data-track-location="footer" class="text-sm text-white/60 hover:text-white transition-colors font-light">
-              {isEs ? "Guías de Piscinas en Texas" : "Houston Pool Care Guides"}
-            </a>
-          </li>
+          <li><a href="/pricing/" data-track-event="pricing_click" data-track-location="footer" class="foot-link">{isEs ? "Planes de servicio" : "Service plans"}</a></li>
+          <li><a href="/gallery/" data-track-event="gallery_click" data-track-location="footer" class="foot-link">{isEs ? "Fotos: antes y después" : "Before and after photos"}</a></li>
+          <li><a href="/guides/" data-track-event="guides_click" data-track-location="footer" class="foot-link">{isEs ? "Consejos para tu piscina" : "Houston pool tips"}</a></li>
         </ul>
       </div>
 
-      <!-- Service Areas -->
       <div>
-        <h3 class="text-xs font-semibold tracking-widest uppercase text-white/40 mb-5">
-          {isEs ? "Áreas de Servicio" : "Service Areas"}
-        </h3>
-        <ul class="flex flex-col gap-3">
+        <h2 class="foot-title">{isEs ? "Dónde trabajamos" : "Where we work"}</h2>
+        <ul class="foot-list">
           {AREAS.map((area) => (
-            <li>
-              <a
-                href={area.href}
-                data-track-event="area_click"
-                data-track-location="footer"
-                class="text-sm text-white/60 hover:text-white transition-colors font-light"
-              >
-                {area.city}, {area.state}
-              </a>
-            </li>
+            <li><a href={area.href} data-track-event="area_click" data-track-location="footer" class="foot-link">{area.city}, {area.state}</a></li>
           ))}
         </ul>
       </div>
 
-      <!-- Contact -->
       <div>
-        <h3 class="text-xs font-semibold tracking-widest uppercase text-white/40 mb-5">
-          {isEs ? "Contacto" : "Contact"}
-        </h3>
-        <ul class="flex flex-col gap-3">
-          <li><a href={SITE.phoneHref} data-track-event="call_click" data-track-location="footer" class="text-sm text-white/70 hover:text-white transition-colors font-medium">{SITE.phoneInternational}</a></li>
-          <li><a href={`mailto:${SITE.email}`} data-track-event="email_click" data-track-location="footer" class="text-sm text-white/60 hover:text-white transition-colors font-light">{SITE.email}</a></li>
-          <li><span class="text-sm text-white/45 font-light">Mon–Fri 7am–6pm · Sat 9am–5pm</span></li>
-          <li><span class="text-sm text-white/45 font-light">Houston, Richmond, Katy &amp; Sugar Land, TX</span></li>
-          <li>
-            <a href={isEs ? "/" : "/es/"} hreflang={isEs ? "en-US" : "es-US"} class="text-sm text-accent hover:text-white transition-colors font-medium">
-              {isEs ? "English Version →" : "Servicio en Español →"}
-            </a>
-          </li>
+        <h2 class="foot-title">{isEs ? "Encuéntranos" : "Find us"}</h2>
+        <ul class="foot-list">
+          {profiles.map((p) => (
+            <li><a href={p.href} target="_blank" rel="noopener noreferrer" data-track-event={p.event} data-track-location="footer" class="foot-link">{p.name}</a></li>
+          ))}
+          <li><a href={SITE.whatsappHref} target="_blank" rel="noopener noreferrer" data-track-event="whatsapp_click" data-track-location="footer" class="foot-link">WhatsApp</a></li>
         </ul>
       </div>
-
     </div>
 
-    <!-- Bottom -->
-    <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-white/35">
+    <div class="mt-14 pt-6 border-t border-white/25 flex flex-wrap justify-between gap-x-8 gap-y-3 text-[0.95rem] text-[#D3DEEE]">
       <p>© {new Date().getFullYear()} {SITE.name}. {isEs ? "Todos los derechos reservados." : "All rights reserved."}</p>
-      <div class="flex flex-wrap gap-6">
-        <a href="/privacy-policy/" class="hover:text-white/70 transition-colors">
-          {isEs ? "Política de Privacidad" : "Privacy Policy"}
-        </a>
-        <a href={SITE.googleMapsUrl} target="_blank" rel="noopener noreferrer" class="hover:text-white/70 transition-colors">
-          Google Maps
-        </a>
-        <span>Greater Houston &amp; Fort Bend, TX</span>
-      </div>
+      <p class="flex gap-6">
+        <a href="/privacy-policy/" class="foot-link">{isEs ? "Privacidad" : "Privacy policy"}</a>
+        <a href={isEs ? "/" : "/es/"} hreflang={isEs ? "en-US" : "es-US"} lang={isEs ? "en" : "es"} class="foot-link">{isEs ? "English" : "Español"}</a>
+      </p>
     </div>
   </div>
 </footer>
 
 <style>
-  .font-brand { font-family: 'Fredoka', sans-serif; }
-  .bg-white\/8  { background: rgba(255,255,255,0.08); }
-  .bg-white\/16 { background: rgba(255,255,255,0.16); }
+  .foot-title {
+    color: #fff;
+    font-weight: 700;
+    font-size: 1.125rem;
+  }
+  .foot-list {
+    margin-top: 0.9rem;
+    display: grid;
+    gap: 0.5rem;
+  }
+  .foot-link {
+    color: #d3deee;
+    text-underline-offset: 0.25em;
+  }
+  .foot-link:hover {
+    color: #fff;
+    text-decoration: underline;
+    text-decoration-color: theme("colors.sun.DEFAULT");
+    text-decoration-thickness: 2px;
+  }
 </style>

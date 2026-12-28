@@ -1,6 +1,8 @@
 ---
 import Layout from "../../layouts/Layout.astro";
-import { SITE, AREAS } from "../../data/site";
+import PageHero from "../../components/PageHero.astro";
+import CtaBand from "../../components/CtaBand.astro";
+import { SITE } from "../../data/site";
 import { GUIDES } from "../../data/guides";
 
 const breadcrumbs = [
@@ -25,99 +27,38 @@ const collectionSchema = {
   breadcrumbs={breadcrumbs}
   extraSchemas={[collectionSchema]}
 >
-  <main class="px-6 md:px-[5rem] pt-[115px] pb-24 xl:px-[8rem] bg-[#f7f8fb]">
-    <div class="max-w-6xl mx-auto">
-      <div class="inline-flex items-center gap-2 mb-6 text-xs font-medium uppercase tracking-wide text-gray-500">
-        <a href="/" class="hover:text-primary transition-colors">Home</a>
-        <span>/</span>
-        <span class="text-primary">Pool Care Guides</span>
-      </div>
+  <main>
+    <PageHero
+      title="Pool tips for Houston & Fort Bend"
+      lead="Plain advice from the people who clean pools around here, for Texas heat, storms, pollen and the odd hard freeze."
+      crumbs={[{ name: "Home", href: "/" }, { name: "Pool tips" }]}
+    />
 
-      <div class="mb-14 max-w-3xl">
-        <span class="section-label">Local Texas Resources</span>
-        <h1 class="mt-4 text-4xl md:text-5xl font-black tracking-tight text-deep leading-tight">
-          Houston &amp; Fort Bend <span class="gradient-text">Pool Care Guides</span>
-        </h1>
-        <p class="mt-4 text-gray-500 font-light text-lg leading-relaxed">
-          Straightforward local advice from our technicians serving Richmond, Katy, Sugar Land, Fulshear, and West Houston — built for Texas heat, storms, pollen, and winter freezes.
-        </p>
-      </div>
-
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-7 mb-16">
+    <section class="band bg-white">
+      <ul class="wrap">
         {GUIDES.map((guide) => (
-          <a
-            href={guide.href}
-            class="gradient-border group flex flex-col bg-white rounded-3xl overflow-hidden shadow-card hover:shadow-card-hover hover:-translate-y-1 transition-all duration-300"
-          >
-            <div class="h-52 overflow-hidden relative">
+          <li class="border-t border-aqua-line first:border-t-0">
+            <a href={guide.href} class="group grid sm:grid-cols-[11rem_1fr] lg:grid-cols-[15rem_1fr] gap-x-8 gap-y-4 py-8">
               <img
                 src={guide.heroImage}
                 width={guide.heroImageWidth}
                 height={guide.heroImageHeight}
                 loading="lazy"
                 decoding="async"
-                alt={guide.heroAlt}
-                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
+                alt=""
+                class="w-full aspect-[16/10] sm:aspect-[4/3] object-cover rounded-lg"
               />
-              <span class="absolute top-4 left-4 px-3 py-1 rounded-full text-xs font-semibold bg-deep/85 text-white backdrop-blur-sm">
-                {guide.category} · {guide.readTime}
-              </span>
-            </div>
-            <div class="p-7 flex flex-col flex-1 justify-between">
-              <div>
-                <h2 class="text-xl font-bold text-deep group-hover:text-primary transition-colors leading-snug mb-3">
-                  {guide.title}
-                </h2>
-                <p class="text-gray-500 text-sm font-light leading-relaxed">
-                  {guide.summary}
-                </p>
+              <div class="self-center">
+                <h2 class="title-md !text-[clamp(1.4rem,2.3vw,1.9rem)] group-hover:text-pool group-hover:underline decoration-sun decoration-[3px] underline-offset-[0.2em]">{guide.title}</h2>
+                <p class="mt-3 max-w-[65ch]">{guide.summary}</p>
+                <p class="mt-3 text-[0.95rem] text-ink font-semibold">{guide.category}, {guide.readTime}</p>
               </div>
-              <span class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-primary">
-                Read full guide →
-              </span>
-            </div>
-          </a>
-        ))}
-      </div>
-
-      <!-- Service areas quick strip -->
-      <div class="bg-deep rounded-3xl p-8 md:p-12 text-center text-white">
-        <h2 class="text-2xl md:text-3xl font-black mb-3">
-          Need hands-on help with your <span class="gradient-text">Houston-area pool?</span>
-        </h2>
-        <p class="text-white/60 font-light max-w-xl mx-auto mb-6 text-sm md:text-base">
-          No-contract weekly maintenance, deep filter cleanings, green-to-clean recoveries, and fast equipment repairs across Fort Bend County and West Houston.
-        </p>
-        <div class="flex flex-col sm:flex-row gap-4 justify-center mb-8">
-          <a
-            href="/#contact-us"
-            data-track-event="quote_click"
-            data-track-location="guides_index"
-            class="px-8 py-4 rounded-full font-semibold text-white transition-all duration-300 hover:-translate-y-0.5 hover:shadow-glow"
-            style="background:linear-gradient(135deg,#1765CE,#0ea5e9)"
-          >
-            Get a Free Quote
-          </a>
-          <a
-            href={SITE.phoneHref}
-            data-track-event="call_click"
-            data-track-location="guides_index"
-            class="px-8 py-4 rounded-full font-semibold text-white border border-white/20 bg-white/10 hover:bg-white/20 transition-all duration-300"
-          >
-            Call {SITE.phoneDisplay}
-          </a>
-        </div>
-        <div class="flex flex-wrap justify-center gap-2">
-          {AREAS.map((area) => (
-            <a
-              href={area.href}
-              class="px-3 py-1.5 rounded-full text-xs font-medium bg-white/10 text-white/75 hover:bg-white/20 hover:text-white transition-colors"
-            >
-              {area.city}, {area.state}
             </a>
-          ))}
-        </div>
-      </div>
-    </div>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <CtaBand title="Rather have someone handle it?" text="We do weekly care, filter cleanings, green pools and repairs. No contract." location="guides_index" />
   </main>
 </Layout>

@@ -1,0 +1,56 @@
+---
+import Icon from "../components/Icon.astro";
+import VisitReport from "../components/VisitReport.astro";
+
+interface Props {
+  lang?: "en" | "es";
+}
+
+const { lang = "en" } = Astro.props;
+const isEs = lang === "es";
+
+const t = isEs
+  ? {
+      title: "Cada semana, tu piscina lista para usar",
+      checks: [
+        "Agua probada y balanceada",
+        "Hojas y canastas",
+        "Cepillado y aspirado",
+        "Revisión del equipo",
+      ],
+      more: "Qué incluye la visita semanal",
+      plans: "Comparar planes",
+    }
+  : {
+      title: "Every week, a pool you can just jump in",
+      checks: [
+        "Water tested and balanced",
+        "Leaves and baskets cleared",
+        "Brushed and vacuumed",
+        "Equipment checked",
+      ],
+      more: "What a weekly visit covers",
+      plans: "Compare plans",
+    };
+---
+
+<section class="band bg-white" id={isEs ? "servicios" : "services"}>
+  <div class="wrap grid lg:grid-cols-[1fr_1.25fr] gap-12 lg:gap-16 items-center">
+    <div>
+      <h2 class="title-lg">{t.title}</h2>
+      <ul class="mt-7 space-y-3 text-ink font-semibold text-[1.125rem]">
+        {t.checks.map((check) => (
+          <li class="flex gap-3">
+            <Icon name="check" class="w-6 h-6 mt-0.5 shrink-0 text-pool" />
+            {check}
+          </li>
+        ))}
+      </ul>
+      <p class="mt-8 flex flex-wrap gap-x-7 gap-y-3">
+        <a href="/services/pool-maintenance/" data-track-event="service_click" data-track-location="services_grid" data-track-service="pool-maintenance" class="link">{t.more}</a>
+        <a href="/pricing/" data-track-event="pricing_click" data-track-location="services_grid" class="link">{t.plans}</a>
+      </p>
+    </div>
+    <VisitReport lang={lang} />
+  </div>
+</section>

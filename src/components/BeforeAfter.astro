@@ -1,0 +1,121 @@
+---
+import Icon from "./Icon.astro";
+
+interface Props {
+  before: string;
+  after: string;
+  beforeAlt: string;
+  afterAlt: string;
+  lang?: "en" | "es";
+}
+
+const { before, after, beforeAlt, afterAlt, lang = "en" } = Astro.props;
+const isEs = lang === "es";
+---
+
+<div class="compare relative overflow-hidden rounded-xl select-none bg-pool-deep" data-compare style="--split:50%">
+  <img src={after} alt={afterAlt} width="606" height="914" loading="lazy" decoding="async" draggable="false" class="block w-full aspect-[606/914] object-cover" />
+  <img src={before} alt={beforeAlt} width="606" height="914" loading="lazy" decoding="async" draggable="false" class="before absolute inset-0 w-full h-full object-cover" />
+
+  <span class="tag left-3">{isEs ? "Antes" : "Before"}</span>
+  <span class="tag right-3">{isEs ? "Después" : "After"}</span>
+
+  <div class="handle" aria-hidden="true"></div>
+  <span class="knob" aria-hidden="true"><Icon name="drag" class="w-6 h-6" /></span>
+  <input
+    type="range"
+    min="0"
+    max="100"
+    value="50"
+    aria-label={isEs ? "Desliza para comparar antes y después" : "Slide to compare before and after"}
+  />
+</div>
+
+<style>
+  .before {
+    clip-path: inset(0 calc(100% - var(--split)) 0 0);
+  }
+  .tag {
+    position: absolute;
+    top: 0.75rem;
+    padding: 0.2rem 0.65rem;
+    border-radius: 6px;
+    background: #fff;
+    color: theme("colors.ink");
+    font-weight: 700;
+    font-size: 0.95rem;
+  }
+  .handle {
+    position: absolute;
+    inset-block: 0;
+    left: var(--split);
+    width: 3px;
+    margin-left: -1.5px;
+    background: #fff;
+    pointer-events: none;
+  }
+  /* Stays fully inside the frame when the line reaches either edge. */
+  .knob {
+    position: absolute;
+    top: 55%;
+    left: clamp(2rem, var(--split), calc(100% - 2rem));
+    pointer-events: none;
+    display: grid;
+    place-items: center;
+    width: 3rem;
+    height: 3rem;
+    border-radius: 50%;
+    background: theme("colors.sun.DEFAULT");
+    color: theme("colors.ink");
+    translate: -50% -50%;
+  }
+  input {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    opacity: 0;
+    cursor: ew-resize;
+    touch-action: pan-y;
+  }
+  .compare:has(input:focus-visible) {
+    outline: 3px solid theme("colors.sun.DEFAULT");
+    outline-offset: 3px;
+  }
+</style>
+
+<script>
+  const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  document.querySelectorAll<HTMLElement>("[data-compare]").forEach((el) => {
+    const input = el.querySelector("input")!;
+    let touched = false;
+    const set = (v: number) => el.style.setProperty("--split", `${v}%`);
+
+    input.addEventListener("input", () => {
+      touched = true;
+      set(Number(input.value));
+    });
+    if (reduced || !("IntersectionObserver" in window)) return;
+
+    // The first time it is seen, wipe from green to clean and settle in the middle.
+    const io = new IntersectionObserver(
+      ([entry]) => {
+        if (!entry.isIntersecting) return;
+        io.disconnect();
+        const start = performance.now();
+        const step = (now: number) => {
+          if (touched) return;
+          const t = Math.min((now - start) / 1500, 1);
+          set(50 + 42 * Math.sin(t * Math.PI * 1.5) * (1 - t));
+          if (t < 1) requestAnimationFrame(step);
+          else set(50);
+        };
+        requestAnimationFrame(step);
+      },
+      { threshold: 0.6 },
+    );
+    io.observe(el);
+  });
+</script>
