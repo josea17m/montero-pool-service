@@ -43,7 +43,7 @@ const articleSchema = {
     name: SITE.name,
     logo: {
       "@type": "ImageObject",
-      url: new URL("/logo.png", SITE.url).toString(),
+      url: new URL("/logo-full.png", SITE.url).toString(),
     },
   },
   mainEntityOfPage: new URL(guide.href, SITE.url).toString(),
