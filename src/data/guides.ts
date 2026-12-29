@@ -79,7 +79,11 @@ export const GUIDES: GuideItem[] = [
         bullets: [
           "Test your automatic freeze-protection sensor (Pentair, Hayward, or Jandy) — confirm the pump automatically switches on below 35–38°F and cycles between pool, spa, and water features.",
           "Top off the pool water level to the middle of the skimmer tile so pumps never suck air and lose prime overnight.",
-          "Clean skimmer and pump baskets and verify filter pressure is normal so water flows strongly through every line.",
+          [
+            "Clean skimmer and pump baskets and verify filter pressure is normal so water flows strongly through every line — if pressure is already elevated, schedule a ",
+            { label: "pool filter cleaning", href: "/services/filter-cleaning/" },
+            " before freezing weather arrives.",
+          ],
           "Remove automatic pool cleaners (Polaris, robotic cleaners) if temperatures will stay below freezing for 12+ hours, or verify the booster line circulates during freeze mode.",
           "Do NOT wrap a running pump motor tightly in plastic or wet blankets — motors need airflow to avoid overheating, and wet fabric freezes solid.",
         ],
@@ -101,7 +105,15 @@ export const GUIDES: GuideItem[] = [
         heading: "Post-Freeze Inspection: Catching Hairline Leaks Early",
         paragraphs: [
           "Once temperatures rise solidly above 40°F, reinstall every drain plug, prime the pump basket with a bucket of water, turn breakers back on, and watch the equipment pad closely for 10 minutes. Look for spraying water at union nuts, weeping heater headers, air bubbles in the pump lid, or rapid pool water level drop over the next 24 hours.",
-          "If you spot a cracked PVC manifold, leaking shaft seal, or heater error code after a Houston freeze, shut the pump off and text a quick photo of your equipment pad to (321) 404-9902 for fast local repair.",
+          [
+            "If you spot a cracked PVC manifold, leaking shaft seal, or heater error code after a ",
+            { label: "Houston, TX", href: "/areas/houston-tx/" },
+            " freeze, shut the pump off and text a quick photo of your equipment pad to (321) 404-9902 for fast ",
+            { label: "pool equipment repair", href: "/services/pool-repair/" },
+            ". If your pump motor is noisy or failing, our ",
+            { label: "pool pump repair vs. variable-speed upgrade guide", href: "/guides/pool-pump-repair-vs-replace-variable-speed-texas/" },
+            " explains what to look for.",
+          ],
         ],
       },
     ],
@@ -150,13 +162,23 @@ export const GUIDES: GuideItem[] = [
         heading: "Chemical Green-to-Clean vs. Drain & Acid Wash",
         paragraphs: [
           "Many homeowners assume a dark green pool automatically has to be drained. In Greater Houston, draining an inground gunite/plaster pool carries real hydrostatic pressure risk when the local water table is high after heavy storms — an empty shell can literally float or crack.",
-          "Whenever the plaster is structurally sound and leaves can be scooped out, a structured chemical green-to-clean recovery is safer and faster:",
+          [
+            "Whenever the plaster is structurally sound and leaves can be scooped out, a structured chemical ",
+            { label: "green-to-clean pool recovery", href: "/services/pool-restore/" },
+            " is safer and faster:",
+          ],
         ],
         bullets: [
           "Step 1 — Heavy Debris Removal: Scoop all leaves and organic sludge off the floor first; chlorine gets wasted fighting leaves instead of algae.",
           "Step 2 — pH Adjustment & Hyper-Chlorination: Lower pH to ~7.2 so chlorine works at peak effectiveness, then dose targeted liquid shock based on stabilizer (CYA) level.",
           "Step 3 — Continuous Filtration & Brushing: Run the pump 24/7 and brush walls, steps, and benches aggressively to break open algae biofilms.",
-          "Step 4 — Deep Filter Cleanings: As dead algae turns the water cloudy grey-blue, your DE or cartridge filter loads up rapidly and must be cleaned so circulation stays strong.",
+          [
+            "Step 4 — Deep Filter Cleanings: As dead algae turns the water cloudy grey-blue, your DE or cartridge filter loads up rapidly and needs a ",
+            { label: "professional filter cleaning", href: "/services/filter-cleaning/" },
+            " so circulation stays strong (see our ",
+            { label: "DE vs. cartridge filter cleaning guide", href: "/guides/de-vs-cartridge-filter-cleaning-houston/" },
+            ").",
+          ],
           "Step 5 — Vacuum to Waste & Final Rebalancing: Vacuum settled dead algae and fine-tune chlorine, pH, alkalinity, stabilizer, and calcium.",
         ],
       },
@@ -169,7 +191,11 @@ export const GUIDES: GuideItem[] = [
       {
         heading: "How Long Does Recovery Take?",
         paragraphs: [
-          "Most light-to-moderate green pools clear within 3 to 5 days; heavy swamp-green pools with thick floor debris typically take 5 to 7 days with multiple visits and filter cleanings. Want a fast quote? Text or WhatsApp a photo of your pool to (321) 404-9902 and we will tell you upfront whether chemical recovery or an acid wash makes more sense.",
+          [
+            "Most light-to-moderate green pools clear within 3 to 5 days; heavy swamp-green pools with thick floor debris typically take 5 to 7 days with multiple visits and filter cleanings. Once the water is clear, ",
+            { label: "weekly pool maintenance", href: "/services/pool-maintenance/" },
+            " keeps algae from returning. Want a fast quote? Text or WhatsApp a photo of your pool to (321) 404-9902 and we will tell you upfront whether chemical recovery or an acid wash makes more sense.",
+          ],
         ],
       },
     ],
@@ -210,8 +236,20 @@ export const GUIDES: GuideItem[] = [
       {
         heading: "How Pool Service Pricing Works in Greater Houston & Fort Bend",
         paragraphs: [
-          "Across Richmond, Katy, Sugar Land, Fulshear, and West Houston, M&T Pool Service offers three flexible weekly tiers with no annual lock-in contracts and a weekly digital report with pool photos: Chemical-Only / Partial service (ideal for robotic cleaners), Full Weekly Maintenance, and our VIP All-Inclusive Plan with 2 deep filter cleanings per year included.",
-          "One-time services include DE or cartridge filter cleanings (recommended every 3–6 months), One-Time / Vacation Pool Cleanings for clear pools, Pre-Purchase Pool Inspections (with written photo report), green-to-clean recoveries, and equipment repairs. Because every backyard pool is different, our technician evaluates your pool or equipment pad first and provides a clear, upfront custom quote before any work begins.",
+          [
+            "Across ",
+            { label: "Richmond, TX", href: "/areas/richmond-tx/" },
+            ", Katy, Sugar Land, Fulshear, and Houston, M&T Pool Service offers three flexible ",
+            { label: "weekly pool maintenance", href: "/services/pool-maintenance/" },
+            " tiers with no annual lock-in contracts and a weekly digital report with pool photos — compare all ",
+            { label: "pool service plans", href: "/pricing/" },
+            " including Chemical-Only / Partial service (ideal for robotic cleaners), Full Weekly Maintenance, and our VIP All-Inclusive Plan with 2 deep filter cleanings per year included.",
+          ],
+          [
+            "One-time services include ",
+            { label: "DE or cartridge filter cleanings", href: "/services/filter-cleaning/" },
+            " (recommended every 3–6 months), One-Time / Vacation Pool Cleanings for clear pools, Pre-Purchase Pool Inspections (with written photo report), green-to-clean recoveries, and equipment repairs. Because every backyard pool is different, our technician evaluates your pool or equipment pad first and provides a clear, upfront custom quote before any work begins.",
+          ],
         ],
       },
       {
@@ -222,7 +260,11 @@ export const GUIDES: GuideItem[] = [
         bullets: [
           "Pool Size & Gallonage: A 10,000-gallon cocktail pool uses far less chlorine, acid, and brushing time than a 28,000-gallon lagoon pool with a raised spa and waterfall.",
           "Tree Cover & Landscaping: Mature live oaks and crepe myrtles (common in Pecan Grove, First Colony, and Sugar Creek) drop heavy leaves and pollen that require extra netting and vacuuming.",
-          "Chlorine vs. Saltwater Systems: Saltwater pools produce their own chlorine via a salt cell, though they still require regular pH/acid control, stabilizer, salt checks, and periodic cell inspection.",
+          [
+            "Chlorine vs. Saltwater Systems: Saltwater pools produce their own chlorine via a salt cell, though they still require regular pH/acid control, stabilizer, salt checks, and periodic cell inspection (see our ",
+            { label: "saltwater vs. chlorine pools comparison", href: "/guides/saltwater-vs-chlorine-pool-houston-tx/" },
+            ").",
+          ],
           "Attached Spas & Water Features: Raised spillways, sheer descents, and bubblers aerate water constantly, pushing pH upward faster in Houston heat.",
           "Included Routine Chemicals vs. Add-Ons: Always verify whether routine balancing chemicals (chlorine, muriatic acid, baking soda) are included or billed separately — specialty treatments like phosphate removers, stabilizer, or salt bags are typically quoted transparently when needed.",
         ],
@@ -284,7 +326,11 @@ export const GUIDES: GuideItem[] = [
         bullets: [
           "Spring Cleaning (April–May): Right after Texas live-oak pollen and spring storms coat pleats and DE grids.",
           "Fall Cleaning (September–October): After peak summer swim load, sunscreen oils, and algae spores accumulate.",
-          "Extra Cleanings Needed: Immediately after any green-to-clean algae recovery, backyard construction/landscaping dust, or heavy storm flooding.",
+          [
+            "Extra Cleanings Needed: Immediately after any ",
+            { label: "green-to-clean algae recovery", href: "/guides/green-to-clean-after-texas-storms/" },
+            ", backyard construction/landscaping dust, or heavy storm flooding.",
+          ],
         ],
       },
       {
@@ -297,13 +343,23 @@ export const GUIDES: GuideItem[] = [
           "Water stays dull or slightly cloudy even when chlorine and pH test in range.",
           "Weak water flow coming out of return jets or sluggish spillway waterfall.",
           "Automatic pressure-side or suction-side pool cleaner barely moves across the floor.",
-          "White DE powder blowing back into the pool through return jets (usually a torn DE grid or cracked manifold that needs immediate inspection).",
+          [
+            "White DE powder blowing back into the pool through return jets (usually a torn DE grid or cracked manifold that needs immediate ",
+            { label: "pool equipment repair", href: "/services/pool-repair/" },
+            ").",
+          ],
         ],
       },
       {
         heading: "What a Proper Professional Filter Cleaning Includes",
         paragraphs: [
-          "Simply hosing off the outside of a cartridge or backwashing a DE tank leaves oils, sunscreen, and compacted debris trapped deep inside. Our 5-step process includes safe depressurization, full manifold/cartridge removal, inspection for torn pleats or cracked grids, deep pressure washing and degreasing, belly-band O-ring cleaning and lubrication, fresh DE recharge (for DE systems), and clean PSI verification.",
+          [
+            "Simply hosing off the outside of a cartridge or backwashing a DE tank leaves oils, sunscreen, and compacted debris trapped deep inside. Our 5-step ",
+            { label: "pool filter cleaning", href: "/services/filter-cleaning/" },
+            " process includes safe depressurization, full manifold/cartridge removal, inspection for torn pleats or cracked grids, deep pressure washing and degreasing, belly-band O-ring cleaning and lubrication, fresh DE recharge (for DE systems), and clean PSI verification — paired smoothly with ",
+            { label: "weekly pool maintenance", href: "/services/pool-maintenance/" },
+            ".",
+          ],
         ],
       },
     ],
@@ -357,13 +413,25 @@ export const GUIDES: GuideItem[] = [
           "Constant pH Creep: Saltwater generators naturally push water pH upward every week, requiring consistent muriatic acid dosing so calcium scale does not build up on tile lines and inside the salt cell.",
           "Soft Natural Stone Coping: Porous Oklahoma flagstone and soft limestone coping can flake or pit over years of splash-out salt crystals if not properly sealed and rinsed after heavy swim days.",
           "Heavy Rain Dilution: A 4-inch Houston storm can wash out salt and cyanuric acid (stabilizer) rapidly, forcing the cell to run at 100% output and shortening cell lifespan unless levels are rebalanced promptly.",
-          "Winter Cold Water Cutoff: Most salt cells automatically stop generating chlorine when Houston pool water drops below ~52–55°F, meaning liquid chlorine must still be added manually during winter cold snaps.",
+          [
+            "Winter Cold Water Cutoff: Most salt cells automatically stop generating chlorine when Houston pool water drops below ~52–55°F, meaning liquid chlorine must still be added manually during winter cold snaps (see our ",
+            { label: "Houston pool freeze protection guide", href: "/guides/houston-pool-freeze-protection/" },
+            ").",
+          ],
         ],
       },
       {
         heading: "Real Maintenance Cost Comparison in Fort Bend & West Houston",
         paragraphs: [
-          "M&T Pool Service maintains both chlorine and saltwater pools on month-to-month weekly plans with a detailed photo report after every visit (no long-term contracts). Over 5 years, saltwater owners buy less bulk chlorine week to week, but should plan for periodic salt cell inspections/cleanings and eventual salt cell replacement every 3 to 5 years depending on brand and gallonage.",
+          [
+            "M&T Pool Service maintains both chlorine and saltwater pools on month-to-month ",
+            { label: "weekly pool maintenance", href: "/services/pool-maintenance/" },
+            " plans with a detailed photo report after every visit (compare our ",
+            { label: "pool service plans", href: "/pricing/" },
+            "). Over 5 years, saltwater owners buy less bulk chlorine week to week, but should plan for periodic salt cell inspections/cleanings and eventual salt cell replacement every 3 to 5 years depending on brand and gallonage — and our ",
+            { label: "pool equipment repair", href: "/services/pool-repair/" },
+            " team handles cell and control-board diagnostics when needed.",
+          ],
           "Traditional chlorine pools have lower upfront equipment cost and zero salt corrosion risk on soft stone decking, making them a great fit for older established yards in Pecan Grove, First Colony, and Mission Bend.",
         ],
       },
@@ -405,7 +473,13 @@ export const GUIDES: GuideItem[] = [
       {
         heading: "4 Common Pool Pump Problems We Can Often Repair Same Week",
         paragraphs: [
-          "Not every noisy or leaking pump needs a full replacement. Many equipment pad failures across Richmond, Katy, Sugar Land, and West Houston are quick, affordable repairs when caught early:",
+          [
+            "Not every noisy or leaking pump needs a full replacement. Many equipment pad failures across Richmond, Katy, Sugar Land, and ",
+            { label: "Houston, TX", href: "/areas/houston-tx/" },
+            " are straightforward ",
+            { label: "pool equipment repair", href: "/services/pool-repair/" },
+            " jobs when caught early:",
+          ],
         ],
         bullets: [
           "Water Dripping Between Motor & Pump Housing: Usually a worn mechanical shaft seal. Catching it early prevents water from entering the motor bearings and rusting out the shaft.",
@@ -418,7 +492,13 @@ export const GUIDES: GuideItem[] = [
         heading: "When Upgrading to a Variable-Speed Pump Pays for Itself in Texas",
         paragraphs: [
           "Since federal DOE efficiency regulations took effect, most older high-horsepower single-speed replacement motors are phased out anyway — and running an old 2 HP single-speed pump 8–10 hours a day in Greater Houston draws heavy electricity every month.",
-          "Modern variable-speed pumps (such as Pentair IntelliFlo3, Hayward TriStar VS, or Jandy ePump) run whisper-quiet at lower RPMs for longer filtration cycles, cutting pool pump electricity usage by 50% to 75% on Texas electric bills while improving water clarity and reducing filter strain.",
+          [
+            "Modern variable-speed pumps (such as Pentair IntelliFlo3, Hayward TriStar VS, or Jandy ePump) run whisper-quiet at lower RPMs for longer filtration cycles, cutting pool pump electricity usage by 50% to 75% on Texas electric bills while improving water clarity and reducing filter strain alongside regular ",
+            { label: "DE and cartridge filter cleaning", href: "/services/filter-cleaning/" },
+            ". If a failed pump already turned your water green, we can pair the fix with ",
+            { label: "green-to-clean pool restoration", href: "/services/pool-restore/" },
+            ".",
+          ],
         ],
       },
       {

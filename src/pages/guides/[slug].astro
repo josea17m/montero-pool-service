@@ -29,7 +29,11 @@ interface Props {
 
 const { guide } = Astro.props;
 const relatedService = SERVICES.find((s) => s.slug === guide.relatedServiceSlug) ?? SERVICES[0];
-const otherGuides = GUIDES.filter((g) => g.slug !== guide.slug);
+const otherGuides = GUIDES.filter((g) => g.slug !== guide.slug).sort((a, b) => {
+  const aSame = a.category === guide.category ? 0 : 1;
+  const bSame = b.category === guide.category ? 0 : 1;
+  return aSame - bSame;
+});
 
 const breadcrumbs = [
   { name: "Home", url: "/" },
