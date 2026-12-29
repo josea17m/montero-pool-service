@@ -1,6 +1,6 @@
 import type { APIRoute } from "astro";
 import { SITE, SERVICES, AREAS } from "../data/site";
-import { GUIDES } from "../data/guides";
+import { PUBLISHED_GUIDES } from "../data/guides";
 
 /**
  * Actual last-modified dates per static page (YYYY-MM-DD).
@@ -17,7 +17,7 @@ const PAGE_LASTMOD = {
 } as const;
 
 export const GET: APIRoute = () => {
-  const latestGuideDate = GUIDES.reduce(
+  const latestGuideDate = PUBLISHED_GUIDES.reduce(
     (latest, g) => (g.updatedDate > latest ? g.updatedDate : latest),
     PAGE_LASTMOD.guidesIndex,
   );
@@ -69,7 +69,7 @@ export const GET: APIRoute = () => {
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>`,
-    ...GUIDES.map(
+    ...PUBLISHED_GUIDES.map(
       (g) => `  <url>
     <loc>${SITE.url}${g.href}</loc>
     <lastmod>${g.updatedDate}</lastmod>

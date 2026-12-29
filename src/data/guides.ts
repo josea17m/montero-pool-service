@@ -63,6 +63,7 @@ export interface GuideItem {
   publishedDate: string;
   updatedDate: string;
   reviewedBy?: string;
+  draft?: boolean;
   heroImage: string;
   heroImageWidth: number;
   heroImageHeight: number;
@@ -556,4 +557,164 @@ export const GUIDES: GuideItem[] = [
     ],
     relatedServiceSlug: "pool-repair",
   },
+  // DRAFT ONLY: Visible in local `npm run dev` with Draft banner + noindex.
+  // Excluded from production builds, listings, services, homepage, and sitemap
+  // until Jose reviews and removes `draft: true`.
+  {
+    slug: "why-pool-ph-keeps-rising",
+    href: "/guides/why-pool-ph-keeps-rising/",
+    title: "Why Does My Pool pH Keep Rising?",
+    metaTitle: "Why Does My Pool pH Keep Rising? | M&T Pool Service",
+    metaDescription:
+      "Learn common reasons pool pH keeps rising, what to check in your water tests, and when to call a pool technician in Houston or Richmond.",
+    category: "Water Chemistry & Clarity",
+    readTime: "5 min read",
+    publishedDate: "2026-12-28",
+    updatedDate: "2026-12-28",
+    draft: true,
+    heroImage: "/guides/why-pool-ph-keeps-rising/cover.webp",
+    heroImageWidth: 1152,
+    heroImageHeight: 864,
+    heroAlt: "Illustration of a pool pH color comparator scale rising from 7.2 toward 8.0 above stylized blue water waves",
+    summary:
+      "A practical troubleshooting guide to why swimming pool pH keeps drifting upward, what to check in your test results, and when to bring in a pool technician.",
+    quickAnswer:
+      "Pool pH most often keeps rising because water aeration releases dissolved carbon dioxide (CO2), a saltwater chlorine generator adds alkaline byproducts during electrolysis, Total Alkalinity (TA) is running high, or new plaster and alkaline fill water are pushing water chemistry upward. The exact driver varies from pool to pool, so testing pH and Total Alkalinity together is the best first step before making any adjustment.",
+    sections: [
+      {
+        heading: "What Causes Pool pH to Keep Rising?",
+        paragraphs: [
+          "In residential backyard pools across Greater Houston and Fort Bend County, rising pH is usually caused by normal physical and chemical processes rather than a single sudden failure. Knowing which factor fits your pool helps you stop chasing the same reading every week.",
+        ],
+        subsections: [
+          {
+            heading: "Aeration and surface agitation",
+            paragraphs: [
+              "Dissolved carbon dioxide (CO2) acts as a mild acid in pool water. Whenever water splashes or mixes vigorously with air—through raised spa spillways, rock waterfalls, deck jets, return jets pointed upward, or heavy weekend swimming—CO2 escapes into the atmosphere and pH climbs.",
+              "Distinguishing clue: pH rises fastest after running water features or spa jets for several hours, while Total Alkalinity stays roughly the same.",
+            ],
+          },
+          {
+            heading: "Saltwater chlorine generators",
+            paragraphs: [
+              [
+                "Saltwater systems such as Pentair IntelliChlor or Hayward AquaRite convert dissolved salt into chlorine through electrolysis. That reaction naturally generates alkaline byproducts that nudge pH upward week after week (see our ",
+                { label: "saltwater vs. chlorine pools comparison", href: "/guides/saltwater-vs-chlorine-pool-houston-tx/" },
+                ").",
+              ],
+              "Distinguishing clue: Steady weekly pH drift even when water features are off, sometimes accompanied by white calcium deposits on the waterline tile or inside the salt cell.",
+            ],
+          },
+          {
+            heading: "High Total Alkalinity (TA)",
+            paragraphs: [
+              "Total Alkalinity measures your water's ability to buffer pH changes. Equipment manuals from Pentair and Hayward generally list a typical target range of 80 to 120 ppm. When TA sits well above that range, the water resists staying at a lower pH and pulls pH back upward quickly after adjustments.",
+              "Distinguishing clue: pH rebounds within a day or two of lowering it while your test shows Total Alkalinity above 120 ppm.",
+            ],
+          },
+          {
+            heading: "Curing plaster, alkaline fill water, and sanitizer choice",
+            paragraphs: [
+              "Freshly plastered or resurfaced gunite pools leach calcium hydroxide into the water while curing, causing sharp pH and alkalinity increases during startup and the first several months. Topping off heavy summer evaporation with alkaline tap water or sanitizing with high-pH liquid chlorine (sodium hypochlorite) can also nudge pH upward over time.",
+              "Distinguishing clue: A recently resurfaced pool, frequent summer water top-offs, or heavy liquid-chlorine use during hot stretches.",
+            ],
+          },
+        ],
+        images: [
+          {
+            src: "/guides/why-pool-ph-keeps-rising/causes-ph-rise.webp",
+            alt: "Illustration showing four common drivers of rising pool pH: aeration and splashing, salt chlorinator, high total alkalinity, and fresh plaster or fill water",
+            caption: "Illustration: Four common mechanisms that push residential swimming pool pH upward.",
+            width: 1200,
+            height: 675,
+          },
+        ],
+      },
+      {
+        heading: "Why High pH Matters for Chlorine and Pool Surfaces",
+        paragraphs: [
+          "The CDC recommends keeping swimming pool pH between 7.0 and 7.8 (and major equipment manuals from Pentair and Hayward recommend 7.2 to 7.8, with 7.4 to 7.6 ideal). When pH climbs above 8.0, free chlorine becomes noticeably less effective at killing germs and preventing algae—even when your test shows chlorine is present.",
+          "High pH paired with elevated calcium hardness or Total Alkalinity also pushes water into a scale-forming state, leading to hazy water, chalky white crust along waterline tile, and calcium buildup inside gas heaters and salt cells. On the other hand, letting pH fall below 7.0 makes water corrosive to plaster and metal equipment and increases eye and skin irritation.",
+        ],
+        images: [
+          {
+            src: "/guides/why-pool-ph-keeps-rising/ph-scale.webp",
+            alt: "Illustration of the swimming pool pH scale from 6.8 to 8.2 highlighting the 7.2 to 7.8 target range, corrosive low pH below 7.0, and high pH above 8.0",
+            caption: "Illustration: Residential swimming pool pH target range and what happens when readings drift too low or too high.",
+            width: 1200,
+            height: 675,
+          },
+        ],
+      },
+      {
+        heading: "What You Can Safely Check First",
+        paragraphs: [
+          "Before adding any acid or alkalinity product, gather clean test readings and review your equipment setup. Avoid guessing chemical doses, because exact amounts depend on your pool's true gallonage, current Total Alkalinity, and product concentration.",
+        ],
+        bullets: [
+          "Test pH and Total Alkalinity together in bright natural daylight using an unexpired drop-based test kit (such as a Taylor kit) or fresh test strips. Note that very high chlorine levels (above 10 ppm) can distort phenol red pH indicators—follow your test kit's instructions for high-chlorine interference before acting on a reading.",
+          "Check your water features and return jets: note whether a raised spa spillway, waterfall, or upward-angled return jet runs for most of the day.",
+          "Confirm your equipment manufacturer's chemical guidelines: for example, Pentair IntelliChlor and Hayward AquaRite manuals caution against using dry acid (sodium bisulfate) to lower pH in saltwater pools because sulfate buildup can damage salt cells and plaster surfaces.",
+          "Follow CDC pool chemical safety rules every time: never mix muriatic acid with chlorine or any other chemical (mixing can release toxic chlorine gas or trigger a violent reaction), read the product label completely, wear eye protection and chemical-resistant gloves, and store chemicals dry and out of reach of children.",
+        ],
+      },
+      {
+        heading: "Habits That Help Keep Pool pH More Stable",
+        paragraphs: [
+          "Once water chemistry is balanced, a few simple operational habits reduce how quickly pH drifts upward between checks:",
+        ],
+        bullets: [
+          "Aim return eyeball jets slightly downward so water circulates thoroughly without breaking the surface unnecessarily.",
+          "Schedule waterfalls, deck jets, and spa spillways to run for shorter daily windows rather than continuously when nobody is using the backyard.",
+          "Keep a brief weekly log of pH, free chlorine, and Total Alkalinity—especially after heavy Houston rainstorms or busy pool weekends—so patterns stand out early.",
+          [
+            "Stay on top of circulation and filtration maintenance; restricted flow makes water balance harder to hold, as outlined in our ",
+            { label: "DE vs. cartridge filter cleaning guide", href: "/guides/de-vs-cartridge-filter-cleaning-houston/" },
+            ".",
+          ],
+        ],
+      },
+      {
+        heading: "When to Call a Pool Technician",
+        paragraphs: [
+          "Consider having a pool professional evaluate your water if pH climbs back above 8.0 every few days despite dialing back aeration, if Total Alkalinity stays stubbornly out of range, if chalky calcium scale is appearing on tile or salt cell plates, if water stays hazy even with chlorine present, or simply if you prefer not to handle muriatic acid yourself.",
+          [
+            "A technician will test the complete water balance panel (pH, free chlorine, Total Alkalinity, calcium hardness, cyanuric acid, and salt level if applicable), check circulation and ",
+            { label: "pool filter cleaning", href: "/services/filter-cleaning/" },
+            " status, and inspect any salt cell or heater for scale. Sharing your last two or three test readings, sanitizer type, recent plaster work, and whether your pool is in ",
+            { label: "Houston, TX", href: "/areas/houston-tx/" },
+            " or ",
+            { label: "Richmond, TX", href: "/areas/richmond-tx/" },
+            " helps speed up the visit.",
+          ],
+          [
+            "If your pool keeps having rising pH issues, M&T Pool Service can help identify the cause and keep your water balanced through our ",
+            { label: "weekly pool maintenance", href: "/services/pool-maintenance/" },
+            " routes. Call or text (321) 404-9902 to request a personalized quote.",
+          ],
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Can high chlorine make my pH test look higher than it really is?",
+        a: "Yes. Very high free chlorine levels (generally above 10 ppm) can interfere with standard phenol red pH indicator reagents, shifting the color toward purple and making pH appear higher than it actually is. Check your test kit's instructions—many Taylor kits address high-chlorine interference—or wait until chlorine returns to normal range before adjusting pH.",
+      },
+      {
+        q: "Should I use dry acid (sodium bisulfate) to lower pH in a saltwater pool?",
+        a: "Check your salt chlorine generator's owner's manual first. Both Pentair IntelliChlor and Hayward AquaRite manuals caution against relying on dry acid in saltwater pools because sulfate byproducts can accumulate and damage the salt cell or plaster over time.",
+      },
+      {
+        q: "Does heavy Houston rain raise or lower pool pH?",
+        a: "Rainwater itself is mildly acidic, but heavy rainfall also aerates the water surface and washes organic debris and patio runoff into the pool, which can push pH either way depending on your starting alkalinity. Always test pH, Total Alkalinity, and chlorine after a storm before adding chemicals.",
+      },
+    ],
+    relatedServiceSlug: "pool-maintenance",
+  },
 ];
+
+export const PUBLISHED_GUIDES: GuideItem[] = GUIDES.filter((g) => !g.draft);
+
+export function getVisibleGuides(includeDrafts = import.meta.env.DEV): GuideItem[] {
+  return includeDrafts ? GUIDES : PUBLISHED_GUIDES;
+}

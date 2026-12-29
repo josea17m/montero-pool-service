@@ -5,7 +5,7 @@ import CtaBand from "./CtaBand.astro";
 import Faq from "./Faq.astro";
 import AreaLinks from "./AreaLinks.astro";
 import { SERVICES } from "../data/site";
-import { GUIDES } from "../data/guides";
+import { PUBLISHED_GUIDES } from "../data/guides";
 
 interface Props {
   slug: string;
@@ -32,7 +32,7 @@ const props = Astro.props;
 const { ordered = true } = props;
 const List = ordered ? "ol" : "ul";
 const related = SERVICES.filter((s) => s.slug !== props.slug);
-const relatedGuides = GUIDES.filter((g) => g.relatedServiceSlug === props.slug);
+const relatedGuides = PUBLISHED_GUIDES.filter((g) => g.relatedServiceSlug === props.slug);
 ---
 
 <Layout

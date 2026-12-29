@@ -11,7 +11,7 @@ import Areas from "../sections/Areas.astro";
 import Contact from "../sections/Contact.astro";
 import Faq from "../components/Faq.astro";
 import { SITE } from "../data/site";
-import { GUIDES } from "../data/guides";
+import { PUBLISHED_GUIDES } from "../data/guides";
 
 const faqs = [
   {
@@ -84,7 +84,7 @@ const alternates = [
           <a href="/guides/" class="link">All the guides</a>
         </div>
         <ul class="grid md:grid-cols-3 gap-x-6 gap-y-8">
-          {GUIDES.slice(0, 3).map((guide) => (
+          {PUBLISHED_GUIDES.slice(0, 3).map((guide) => (
             <li>
               <a href={guide.href} class="group flex md:block gap-4 items-center">
                 <img src={guide.heroImage} alt="" width={guide.heroImageWidth} height={guide.heroImageHeight} loading="lazy" decoding="async" class="w-28 md:w-full aspect-square md:aspect-[3/2] rounded-lg object-cover shrink-0" />

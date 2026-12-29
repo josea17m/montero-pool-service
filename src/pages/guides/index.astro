@@ -3,7 +3,7 @@ import Layout from "../../layouts/Layout.astro";
 import PageHero from "../../components/PageHero.astro";
 import CtaBand from "../../components/CtaBand.astro";
 import { SITE } from "../../data/site";
-import { GUIDES, GUIDE_CATEGORIES } from "../../data/guides";
+import { PUBLISHED_GUIDES, GUIDE_CATEGORIES } from "../../data/guides";
 
 const breadcrumbs = [
   { name: "Home", url: "/" },
@@ -12,7 +12,7 @@ const breadcrumbs = [
 
 const groupedGuides = GUIDE_CATEGORIES.map((category) => ({
   ...category,
-  guides: GUIDES.filter((guide) => guide.category === category.name),
+  guides: PUBLISHED_GUIDES.filter((guide) => guide.category === category.name),
 })).filter((group) => group.guides.length > 0);
 
 const collectionSchema = {
