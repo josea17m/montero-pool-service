@@ -76,9 +76,6 @@ export interface GuideItem {
 }
 
 export const GUIDES: GuideItem[] = [
-  // REVIEW NEEDED (Jose): Please review the updated freeze-protection physics,
-  // power-outage safety wording (breakers, pressurized filter, drain plugs),
-  // and heater FAQ before publishing to master.
   {
     slug: "houston-pool-freeze-protection",
     href: "/guides/houston-pool-freeze-protection/",

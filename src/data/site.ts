@@ -323,7 +323,7 @@ export const AREAS: AreaItem[] = [
     state: "TX",
     county: "Harris & Fort Bend Counties",
     updatedDate: "2026-12-28",
-    zips: ["77025", "77083", "77082", "77077", "77072", "77099", "77042", "77024"],
+    zips: ["77025", "77096", "77083", "77082", "77077", "77072", "77099", "77042", "77024"],
     neighborhoods: [
       "Braeswood Place",
       "Willow Meadows",
