@@ -21,7 +21,6 @@ const t = isEs
       days: [["Lunes a viernes", "7 am a 6 pm"], ["Sábado", "9 am a 5 pm"], ["Domingo", "Cerrado"]],
       maps: "Ver en Google Maps",
       formName: "contact-es",
-      action: "/es/",
       event: "es_contact_form",
       name: "Nombre",
       email: "Correo electrónico",
@@ -54,7 +53,6 @@ const t = isEs
       days: [["Monday to Friday", "7 am to 6 pm"], ["Saturday", "9 am to 5 pm"], ["Sunday", "Closed"]],
       maps: "Find us on Google Maps",
       formName: "contact",
-      action: "/",
       event: "contact_form",
       name: "Name",
       email: "Email",
@@ -110,9 +108,7 @@ const t = isEs
         id="contactForm"
         name={t.formName}
         method="POST"
-        data-netlify="true"
-        netlify-honeypot="bot-field"
-        data-action={t.action}
+        action="/api/contact/"
         data-event-location={t.event}
         data-sending={t.sending}
         class="grid sm:grid-cols-2 gap-5"
@@ -178,7 +174,7 @@ const t = isEs
     error.hidden = true;
 
     try {
-      const res = await fetch(form.dataset.action ?? "/", {
+      const res = await fetch("/api/contact/", {
         method: "POST",
         headers: { "Content-Type": "application/x-www-form-urlencoded" },
         body: new URLSearchParams(new FormData(form) as any).toString(),

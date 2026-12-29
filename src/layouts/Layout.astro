@@ -65,7 +65,7 @@ const gscVerification = (
   ""
 ).trim();
 const isPreviewBuild = Boolean(
-  process.env.CONTEXT && process.env.CONTEXT !== "production",
+  process.env.VERCEL_ENV && process.env.VERCEL_ENV !== "production",
 );
 
 const localBusinessSchema = {
