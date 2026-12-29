@@ -247,23 +247,23 @@ export const GUIDES: GuideItem[] = [
   {
     slug: "pool-service-cost-richmond-katy-tx",
     href: "/guides/pool-service-cost-richmond-katy-tx/",
-    title: "How Much Does Weekly Pool Service Cost in Richmond, Katy & Sugar Land, TX?",
-    metaTitle: "Pool Service Cost in Richmond, Katy & Sugar Land, TX | M&T Pool Service",
+    title: "What Affects a Weekly Pool Service Quote in Richmond, Katy & Sugar Land, TX?",
+    metaTitle: "What Affects a Pool Service Quote in Richmond & Katy, TX | M&T Pool Service",
     metaDescription:
-      "Transparent breakdown of weekly pool cleaning, filter cleaning, and equipment repair costs in Richmond, Katy, Sugar Land, Fulshear, and West Houston, TX.",
+      "Learn the five factors that shape a weekly pool service quote in Richmond, Katy, Sugar Land, Fulshear, and Houston, TX — and what every weekly visit should include.",
     category: "Maintenance & Troubleshooting",
     readTime: "4 min read",
     publishedDate: "2026-12-26",
-    updatedDate: "2026-12-26",
+    updatedDate: "2026-12-28",
     heroImage: "/pool.webp",
     heroImageWidth: 540,
     heroImageHeight: 960,
     heroAlt: "Sparkling backyard swimming pool in Richmond and Katy, TX with weekly service",
     summary:
-      "Homeowners in Aliana, Cinco Ranch, Pecan Grove, Riverstone, and Cross Creek Ranch often get wildly different quotes for weekly pool maintenance. Here is what drives real pricing in Greater Houston — and what should always be included.",
+      "Homeowners in Aliana, Cinco Ranch, Pecan Grove, Riverstone, and Cross Creek Ranch often receive very different quotes for weekly pool maintenance. Here is what actually changes an estimate in Greater Houston — and what a reliable weekly visit should always include.",
     sections: [
       {
-        heading: "How Pool Service Pricing Works in Greater Houston & Fort Bend",
+        heading: "How Weekly Pool Service Quotes Work in Greater Houston & Fort Bend",
         paragraphs: [
           [
             "Across ",
@@ -282,9 +282,9 @@ export const GUIDES: GuideItem[] = [
         ],
       },
       {
-        heading: "5 Factors That Affect Your Monthly Pool Service Rate",
+        heading: "5 Factors That Change Your Weekly Pool Service Estimate",
         paragraphs: [
-          "Two pools on the same street can have different monthly quotes for completely legitimate reasons:",
+          "Two pools on the same street can have different weekly quotes for completely legitimate reasons:",
         ],
         bullets: [
           "Pool Size & Gallonage: A 10,000-gallon cocktail pool uses far less chlorine, acid, and brushing time than a 28,000-gallon lagoon pool with a raised spa and waterfall.",
