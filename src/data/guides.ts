@@ -1,7 +1,26 @@
+export type TextSegment = string | { label: string; href: string };
+export type RichText = string | TextSegment[];
+
+export interface GuideSectionImage {
+  src: string;
+  alt: string;
+  caption: string;
+  width: number;
+  height: number;
+}
+
+export interface GuideSubsection {
+  heading: string;
+  paragraphs: RichText[];
+  bullets?: RichText[];
+}
+
 export interface GuideSection {
   heading: string;
-  paragraphs: string[];
-  bullets?: string[];
+  paragraphs: RichText[];
+  bullets?: RichText[];
+  subsections?: GuideSubsection[];
+  images?: GuideSectionImage[];
 }
 
 export interface GuideItem {
@@ -14,11 +33,13 @@ export interface GuideItem {
   readTime: string;
   publishedDate: string;
   updatedDate: string;
+  reviewedBy?: string;
   heroImage: string;
   heroImageWidth: number;
   heroImageHeight: number;
   heroAlt: string;
   summary: string;
+  quickAnswer?: RichText;
   sections: GuideSection[];
   faqs: Array<{ q: string; a: string }>;
   relatedServiceSlug: string;

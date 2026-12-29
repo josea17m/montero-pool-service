@@ -1,0 +1,18 @@
+---
+import type { RichText as RichTextValue } from "../data/guides";
+
+interface Props {
+  content: RichTextValue;
+}
+
+const { content } = Astro.props;
+const segments = typeof content === "string" ? [content] : content;
+---
+
+{segments.map((segment) =>
+  typeof segment === "string" ? (
+    segment
+  ) : (
+    <a href={segment.href} class="link">{segment.label}</a>
+  ),
+)}
