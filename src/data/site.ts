@@ -312,8 +312,12 @@ export const AREAS: AreaItem[] = [
     city: "Houston",
     state: "TX",
     county: "Harris & Fort Bend Counties",
-    zips: ["77083", "77082", "77077", "77072", "77099", "77042", "77024"],
+    zips: ["77025", "77083", "77082", "77077", "77072", "77099", "77042", "77024"],
     neighborhoods: [
+      "Braeswood Place",
+      "Meyerland",
+      "Willow Meadows",
+      "Nearby Bellaire",
       "Mission Bend",
       "Alief",
       "Westchase",
@@ -322,19 +326,19 @@ export const AREAS: AreaItem[] = [
       "Memorial",
       "Southwest Houston",
     ],
-    title: "Pool Service & Repair in West Houston & Mission Bend, TX | M&T Pool Service",
+    title: "Pool Service & Repair in Houston, TX (77025 & West Houston) | M&T Pool Service",
     metaDescription:
-      "Weekly pool cleaning, filter cleaning, green-to-clean recovery & equipment repair in West Houston & Mission Bend, TX (77083, 77077, 77082). (321) 404-9902.",
+      "Weekly pool care, filter cleaning & repair in Houston 77025 (Braeswood Place, Meyerland, Willow Meadows), nearby Bellaire & Mission Bend. (321) 404-9902.",
     heroSubtitle:
-      "Fast, reliable weekly pool service, green-to-clean recovery, and equipment repair across West & Southwest Houston.",
+      "Weekly pool maintenance, filter cleaning, green-to-clean recovery, and equipment repair in Houston 77025 (Braeswood Place, Meyerland, Willow Meadows), nearby Bellaire, Mission Bend, and West Houston.",
     localIntro:
-      "Anchored near Mission Bend and West Houston (77083), M&T Pool Service provides responsive weekly maintenance, deep filter cleaning, green pool recoveries, and equipment repairs throughout Mission Bend, Alief, Westchase, Energy Corridor, Briar Forest, Memorial, and surrounding Greater Houston neighborhoods.",
+      "M&T Pool Service runs weekly residential routes across Southwest and West Houston — including Braeswood Place, Meyerland, and Willow Meadows in 77025 and nearby Bellaire, as well as Mission Bend, Alief, Westchase, Energy Corridor, Briar Forest, and Memorial. We provide weekly maintenance, deep filter cleaning, green pool recoveries, and equipment repairs without long-term contracts.",
     climateNote:
       "Houston's long, humid swim season and heavy Gulf storms create ideal conditions for rapid algae growth and chemical swings. Our weekly visits keep sanitizer levels locked in and catch pump, seal, or valve leaks early.",
     faqs: [
       {
         q: "Which parts of Houston do you cover?",
-        a: "We focus on West and Southwest Houston — including Mission Bend, Alief, Westchase, Energy Corridor, Briar Forest, and Memorial — along with neighboring Fort Bend cities like Richmond, Sugar Land, Katy, Fulshear, Missouri City, Stafford, and Rosenberg.",
+        a: "We serve Southwest and West Houston — including Braeswood Place, Meyerland, and Willow Meadows in 77025, nearby Bellaire, and Mission Bend, Alief, Westchase, Energy Corridor, Briar Forest, and Memorial — along with neighboring Fort Bend cities like Richmond, Sugar Land, Katy, Fulshear, Missouri City, Stafford, and Rosenberg.",
       },
       {
         q: "Can you fix a leaking pool pump or broken heater in Houston?",
