@@ -23,13 +23,42 @@ export interface GuideSection {
   images?: GuideSectionImage[];
 }
 
+export type GuideCategory =
+  | "Water Chemistry & Clarity"
+  | "Equipment & Filtration"
+  | "Maintenance & Troubleshooting"
+  | "Houston Weather & Seasonal Care";
+
+export const GUIDE_CATEGORIES: Array<{ name: GuideCategory; description: string }> = [
+  {
+    name: "Water Chemistry & Clarity",
+    description:
+      "Water balance, chlorine and saltwater systems, pH stability, and keeping backyard pools clear and safe.",
+  },
+  {
+    name: "Equipment & Filtration",
+    description:
+      "DE and cartridge filters, pump diagnostics, variable-speed upgrades, and keeping your equipment pad reliable.",
+  },
+  {
+    name: "Maintenance & Troubleshooting",
+    description:
+      "Weekly care checklists, what shapes a residential service estimate, and practical backyard troubleshooting.",
+  },
+  {
+    name: "Houston Weather & Seasonal Care",
+    description:
+      "Protecting pools through Gulf Coast storms, heavy spring oak pollen, intense summer heat, and Texas freezes.",
+  },
+];
+
 export interface GuideItem {
   slug: string;
   href: string;
   title: string;
   metaTitle: string;
   metaDescription: string;
-  category: string;
+  category: GuideCategory;
   readTime: string;
   publishedDate: string;
   updatedDate: string;
@@ -53,7 +82,7 @@ export const GUIDES: GuideItem[] = [
     metaTitle: "Houston Pool Freeze Protection Guide | M&T Pool Service",
     metaDescription:
       "Protect your Richmond, Katy, Sugar Land, or Houston pool from a Texas hard freeze. Step-by-step checklist for freeze guards, pumps, heaters, and power outages.",
-    category: "Seasonal Care",
+    category: "Houston Weather & Seasonal Care",
     readTime: "5 min read",
     publishedDate: "2026-12-26",
     updatedDate: "2026-12-26",
@@ -140,7 +169,7 @@ export const GUIDES: GuideItem[] = [
     metaTitle: "Green-to-Clean Pool Recovery After Houston Storms | M&T Pool Service",
     metaDescription:
       "Did a Gulf Coast rainstorm or pump outage turn your pool green? Learn how green-to-clean recovery works in Houston, Richmond, and Katy — and when acid wash is needed.",
-    category: "Pool Restoration",
+    category: "Houston Weather & Seasonal Care",
     readTime: "5 min read",
     publishedDate: "2026-12-26",
     updatedDate: "2026-12-26",
@@ -222,7 +251,7 @@ export const GUIDES: GuideItem[] = [
     metaTitle: "Pool Service Cost in Richmond, Katy & Sugar Land, TX | M&T Pool Service",
     metaDescription:
       "Transparent breakdown of weekly pool cleaning, filter cleaning, and equipment repair costs in Richmond, Katy, Sugar Land, Fulshear, and West Houston, TX.",
-    category: "Pricing & Planning",
+    category: "Maintenance & Troubleshooting",
     readTime: "4 min read",
     publishedDate: "2026-12-26",
     updatedDate: "2026-12-26",
@@ -300,7 +329,7 @@ export const GUIDES: GuideItem[] = [
     metaTitle: "DE vs. Cartridge Pool Filter Cleaning Guide | Houston, TX | M&T Pool Service",
     metaDescription:
       "Learn how often to clean DE and cartridge pool filters in Houston, Richmond, and Katy, TX — plus warning signs your filter is straining your pool pump.",
-    category: "Filter & Equipment",
+    category: "Equipment & Filtration",
     readTime: "4 min read",
     publishedDate: "2026-12-26",
     updatedDate: "2026-12-26",
@@ -386,7 +415,7 @@ export const GUIDES: GuideItem[] = [
     metaTitle: "Saltwater vs. Chlorine Pools in Houston, TX | M&T Pool Service",
     metaDescription:
       "Comparing saltwater and traditional chlorine pools in Richmond, Katy, Sugar Land & Fulshear, TX: stone corrosion, cell cleaning, weekly chemistry & real upkeep costs.",
-    category: "Pool Ownership",
+    category: "Water Chemistry & Clarity",
     readTime: "5 min read",
     publishedDate: "2026-12-27",
     updatedDate: "2026-12-27",
@@ -459,7 +488,7 @@ export const GUIDES: GuideItem[] = [
     metaTitle: "Pool Pump Repair vs. Variable-Speed Upgrade | Houston, TX | M&T Pool Service",
     metaDescription:
       "Noisy, leaking, or dead pool pump in Richmond, Katy, or Sugar Land, TX? Learn when a simple seal/motor repair makes sense vs. upgrading to a variable-speed pump.",
-    category: "Equipment Repair",
+    category: "Equipment & Filtration",
     readTime: "5 min read",
     publishedDate: "2026-12-27",
     updatedDate: "2026-12-27",
