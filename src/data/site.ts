@@ -89,6 +89,7 @@ export interface ServiceItem {
   shortName: string;
   description: string;
   image: string;
+  updatedDate: string;
 }
 
 export const SERVICES: ServiceItem[] = [
@@ -100,6 +101,7 @@ export const SERVICES: ServiceItem[] = [
     description:
       "Weekly water chemistry testing, skimming, brushing, vacuuming, and equipment checks to keep your pool swim-ready year-round.",
     image: "/pool.webp",
+    updatedDate: "2026-12-28",
   },
   {
     slug: "filter-cleaning",
@@ -109,6 +111,7 @@ export const SERVICES: ServiceItem[] = [
     description:
       "Deep cartridge and DE filter disassembly, pressure washing, degreasing, O-ring lubrication, and flow verification.",
     image: "/filter-beforeafter.webp",
+    updatedDate: "2026-12-28",
   },
   {
     slug: "pool-restore",
@@ -118,6 +121,7 @@ export const SERVICES: ServiceItem[] = [
     description:
       "Green-to-clean algae recovery, acid washing, tile cleaning, plaster repair, and full water rebalancing.",
     image: "/pool-restore.webp",
+    updatedDate: "2026-12-28",
   },
   {
     slug: "pool-repair",
@@ -127,6 +131,7 @@ export const SERVICES: ServiceItem[] = [
     description:
       "Fast diagnostics and repairs for pumps, motors, heaters, PVC plumbing leaks, smart automation, and valves.",
     image: "/pool6.webp",
+    updatedDate: "2026-12-28",
   },
 ];
 
@@ -136,6 +141,7 @@ export interface AreaItem {
   city: string;
   state: string;
   county: string;
+  updatedDate: string;
   zips: string[];
   neighborhoods: string[];
   title: string;
@@ -153,6 +159,7 @@ export const AREAS: AreaItem[] = [
     city: "Richmond",
     state: "TX",
     county: "Fort Bend County",
+    updatedDate: "2026-12-27",
     zips: ["77406", "77407", "77469"],
     neighborhoods: [
       "Pecan Grove",
@@ -193,6 +200,7 @@ export const AREAS: AreaItem[] = [
     city: "Katy",
     state: "TX",
     county: "Harris, Fort Bend & Waller Counties",
+    updatedDate: "2026-12-27",
     zips: ["77494", "77450", "77493", "77449"],
     neighborhoods: [
       "Cinco Ranch",
@@ -233,6 +241,7 @@ export const AREAS: AreaItem[] = [
     city: "Sugar Land",
     state: "TX",
     county: "Fort Bend County",
+    updatedDate: "2026-12-27",
     zips: ["77478", "77479", "77498"],
     neighborhoods: [
       "First Colony",
@@ -273,6 +282,7 @@ export const AREAS: AreaItem[] = [
     city: "Fulshear",
     state: "TX",
     county: "Fort Bend County",
+    updatedDate: "2026-12-27",
     zips: ["77441"],
     neighborhoods: [
       "Cross Creek Ranch",
@@ -312,6 +322,7 @@ export const AREAS: AreaItem[] = [
     city: "Houston",
     state: "TX",
     county: "Harris & Fort Bend Counties",
+    updatedDate: "2026-12-28",
     zips: ["77025", "77083", "77082", "77077", "77072", "77099", "77042", "77024"],
     neighborhoods: [
       "Braeswood Place",
@@ -356,6 +367,7 @@ export const AREAS: AreaItem[] = [
     city: "Missouri City",
     state: "TX",
     county: "Fort Bend & Harris Counties",
+    updatedDate: "2026-12-27",
     zips: ["77459", "77489"],
     neighborhoods: [
       "Sienna",
@@ -395,6 +407,7 @@ export const AREAS: AreaItem[] = [
     city: "Rosenberg",
     state: "TX",
     county: "Fort Bend County",
+    updatedDate: "2026-12-27",
     zips: ["77471", "77469"],
     neighborhoods: [
       "Brazos Town Center",
@@ -434,6 +447,7 @@ export const AREAS: AreaItem[] = [
     city: "Stafford",
     state: "TX",
     county: "Fort Bend & Harris Counties",
+    updatedDate: "2026-12-27",
     zips: ["77477", "77497"],
     neighborhoods: [
       "Stafford Run",
