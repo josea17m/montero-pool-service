@@ -75,69 +75,72 @@ export interface GuideItem {
 }
 
 export const GUIDES: GuideItem[] = [
+  // REVIEW NEEDED (Jose): Please review the updated freeze-protection physics,
+  // power-outage safety wording (breakers, pressurized filter, drain plugs),
+  // and heater FAQ before publishing to master.
   {
     slug: "houston-pool-freeze-protection",
     href: "/guides/houston-pool-freeze-protection/",
     title: "Houston Pool Freeze Protection Guide: How to Prevent Cracked Pipes & Pumps",
     metaTitle: "Houston Pool Freeze Protection Guide | M&T Pool Service",
     metaDescription:
-      "Protect your Richmond, Katy, Sugar Land, or Houston pool from a Texas hard freeze. Step-by-step checklist for freeze guards, pumps, heaters, and power outages.",
+      "Protect your Richmond, Katy, Sugar Land, or Houston pool from a Texas hard freeze. Practical checklist for freeze guards, pumps, heaters, and power outages.",
     category: "Houston Weather & Seasonal Care",
     readTime: "5 min read",
     publishedDate: "2026-12-26",
-    updatedDate: "2026-12-26",
+    updatedDate: "2026-12-28",
     heroImage: "/pool6.webp",
     heroImageWidth: 540,
     heroImageHeight: 960,
     heroAlt: "Residential pool equipment pad and water circulation protected for a Houston winter freeze",
     summary:
-      "Every few winters, a hard Texas freeze catches Greater Houston homeowners off guard and cracks thousands of dollars in PVC manifolds, pump housings, and heater headers. Here is the exact checklist our technicians use across Richmond, Katy, Sugar Land, and Fulshear.",
+      "Every few winters, a hard Texas freeze catches Greater Houston homeowners off guard and cracks exposed PVC manifolds, pump housings, and heater headers. Here is a practical freeze-preparation guide for homeowners across Houston, Richmond, Katy, Sugar Land, and Fulshear.",
     sections: [
       {
-        heading: "Why Moving Water Protects Your Pool During a Texas Freeze",
+        heading: "How Continuous Circulation Helps During a Texas Freeze",
         paragraphs: [
-          "Unlike northern states, Houston-area pools are not winterized or drained for the season. Because the equipment pad sits above ground outdoors, stagnant water inside PVC pipes, filter tanks, pump volutes, and gas heater heat exchangers expands as it freezes — easily splitting PVC and cracking brass or cast-iron housings.",
-          "Moving water freezes at a much lower temperature than standing water. Keeping your circulation pump running continuously whenever air temperatures drop to 35°F or below is your first and most reliable line of defense.",
+          "Unlike northern states, Houston-area pools are not winterized or drained for the season. Because the equipment pad sits above ground outdoors, stagnant water inside PVC pipes, filter tanks, pump volutes, and heater heat exchangers expands as it freezes — easily splitting PVC and cracking metal or polymer housings.",
+          "Water still freezes at 32°F, and moving water does not significantly lower its freezing point. However, continuous circulation delays freezing by constantly pulling warmer water from the main body of the pool through exposed above-ground lines. Running your circulation pump continuously whenever air temperatures drop near freezing is your first line of defense during typical Gulf Coast cold snaps.",
         ],
       },
       {
         heading: "48-Hour Pre-Freeze Checklist for Houston Homeowners",
         paragraphs: [
-          "Do not wait until midnight when temperatures hit 28°F to check your equipment pad. Complete these steps at least 24 to 48 hours before freezing weather arrives in Fort Bend County or West Houston:",
+          "Do not wait until midnight when temperatures drop below freezing to check your equipment pad. Complete these basic checks at least 24 to 48 hours before freezing weather arrives in Fort Bend County or Houston:",
         ],
         bullets: [
-          "Test your automatic freeze-protection sensor (Pentair, Hayward, or Jandy) — confirm the pump automatically switches on below 35–38°F and cycles between pool, spa, and water features.",
-          "Top off the pool water level to the middle of the skimmer tile so pumps never suck air and lose prime overnight.",
+          "Check your automatic freeze-protection sensor (Pentair, Hayward, or Jandy) using your controller's manufacturer manual — confirm the pump switches on below 35–38°F and cycles between pool, spa, and water features.",
+          "Top off the pool water level to the middle of the skimmer tile so pumps do not draw air and lose prime overnight.",
           [
             "Clean skimmer and pump baskets and verify filter pressure is normal so water flows strongly through every line — if pressure is already elevated, schedule a ",
             { label: "pool filter cleaning", href: "/services/filter-cleaning/" },
             " before freezing weather arrives.",
           ],
-          "Remove automatic pool cleaners (Polaris, robotic cleaners) if temperatures will stay below freezing for 12+ hours, or verify the booster line circulates during freeze mode.",
-          "Do NOT wrap a running pump motor tightly in plastic or wet blankets — motors need airflow to avoid overheating, and wet fabric freezes solid.",
+          "Check your automatic cleaner's manual: many homeowners remove robotic cleaners when freezing weather is forecast, and booster-pump lines should either circulate in freeze mode or be prepared per the manufacturer's instructions.",
+          "Do NOT wrap a running pump motor tightly in plastic or wet blankets — motors require airflow to avoid overheating, and wet fabric can freeze solid.",
         ],
       },
       {
-        heading: "What to Do Immediately If Power Goes Out Below Freezing",
+        heading: "What to Do If Power Goes Out Below Freezing",
         paragraphs: [
-          "If a winter storm knocks out electricity in Richmond, Katy, Sugar Land, or Fulshear while temperatures are below 32°F, water stops moving and can freeze inside above-ground pipes in as little as 2 to 4 hours. Acting quickly saves your equipment:",
+          "If a winter storm knocks out electricity in Houston, Richmond, Katy, Sugar Land, or Fulshear while temperatures are below 32°F, water stops circulating and can begin freezing inside above-ground pipes within a few hours.",
+          "Because shutting off electrical breakers, relieving pressure on a filter tank, and opening drain plugs on pumps, filters, and gas heaters carry electrical, pressure, and equipment-damage risks, always follow your specific equipment manufacturer's manuals — or contact a qualified pool technician if you are unsure about any step.",
         ],
         bullets: [
-          "Switch off all pool breakers at the main subpanel so pumps do not restart dry when power returns.",
-          "Open the air relief valve on top of your filter tank and remove the bottom drain plug on the filter.",
-          "Remove the drain plugs (usually two small threaded plugs) on every pump housing — main circulation pump, booster pump, and water-feature pump.",
-          "Remove the drain plug on your pool heater header and salt cell unions if accessible.",
-          "Keep all removed plugs together inside your pump strainer basket so you can find them immediately after the thaw.",
+          "Electrical safety first: Follow your panel and equipment manuals to disconnect pool power safely so pumps cannot restart unexpectedly when utility power returns. Never touch wet or damaged electrical panels — call a licensed electrician.",
+          "Relieve filter tank pressure before touching any drain plug: A pool filter operates under pressure. Follow the filter manufacturer's instructions to verify power is off and pressure is fully relieved via the air relief valve before opening any drain plug or clamp.",
+          "Equipment drain plugs: Each pump, filter tank, heater header, and salt system has specific drain locations listed in its owner's manual. If a plug is stuck, hard to reach, or part of a gas heater assembly, do not force it — call a pool professional rather than risking cracked threads or a gas/water leak.",
+          "Keep removed plugs together: If you follow your manufacturer's drain-down procedure, store all plugs in one dry, labeled container (such as inside the pump strainer basket) so none go missing before restart.",
         ],
       },
       {
         heading: "Post-Freeze Inspection: Catching Hairline Leaks Early",
         paragraphs: [
-          "Once temperatures rise solidly above 40°F, reinstall every drain plug, prime the pump basket with a bucket of water, turn breakers back on, and watch the equipment pad closely for 10 minutes. Look for spraying water at union nuts, weeping heater headers, air bubbles in the pump lid, or rapid pool water level drop over the next 24 hours.",
+          "Once temperatures stay safely above freezing (generally 40°F or higher), follow each equipment manufacturer's restart procedure — or schedule a professional post-freeze check — before restoring power. Watch the equipment pad closely for 10 minutes for spraying water at union nuts, weeping heater headers, air bubbles in the pump lid, or unusual pool water loss over the next 24 hours.",
           [
-            "If you spot a cracked PVC manifold, leaking shaft seal, or heater error code after a ",
+            "If you spot a cracked PVC manifold, leaking shaft seal, electrical issue, or heater error code after a ",
             { label: "Houston, TX", href: "/areas/houston-tx/" },
-            " freeze, shut the pump off and text a quick photo of your equipment pad to (321) 404-9902 for fast ",
+            " freeze, leave the system off and text a quick photo of your equipment pad to (321) 404-9902 for ",
             { label: "pool equipment repair", href: "/services/pool-repair/" },
             ". If your pump motor is noisy or failing, our ",
             { label: "pool pump repair vs. variable-speed upgrade guide", href: "/guides/pool-pump-repair-vs-replace-variable-speed-texas/" },
@@ -149,15 +152,15 @@ export const GUIDES: GuideItem[] = [
     faqs: [
       {
         q: "Should I turn my pool heater on during a Houston freeze?",
-        a: "No — heating a 15,000+ gallon pool in freezing air wastes huge amounts of gas and is unnecessary. Simply keeping water circulating through the heater bypass/header is enough unless you are actively preventing freeze damage during extreme sub-20°F winds.",
+        a: "In most Houston freezes, running your pool heater is not necessary and uses a large amount of gas or electricity. Keeping water circulating continuously through the plumbing and heater is usually enough to delay freezing during typical Texas cold snaps. Check your heater manufacturer's manual before running a gas unit or heat pump in freezing air — many heat pumps are not designed to operate efficiently below certain air temperatures — and ask a pool technician if you are unsure how your system should be set.",
       },
       {
         q: "What temperature should my pool freeze guard be set to in Texas?",
-        a: "We recommend setting automatic freeze protection to 36°F–38°F so circulation starts before exposed equipment pad pipes reach freezing.",
+        a: "Most pool automation manuals recommend setting automatic freeze protection between 36°F and 38°F so circulation begins before exposed above-ground pipes reach freezing.",
       },
       {
         q: "Do you repair freeze-cracked pool pipes and pumps in Richmond, Katy, and Sugar Land?",
-        a: "Yes. M&T Pool Service repairs freeze-damaged PVC plumbing, pump housings, valves, filters, and heaters across Fort Bend County and West Houston.",
+        a: "Yes. M&T Pool Service repairs freeze-damaged PVC plumbing, pump housings, valves, filters, and heaters across Houston and Fort Bend County.",
       },
     ],
     relatedServiceSlug: "pool-repair",
