@@ -157,7 +157,7 @@ export const GUIDES: GuideItem[] = [
       },
       {
         q: "What temperature should my pool freeze guard be set to in Texas?",
-        a: "Most pool automation manuals recommend setting automatic freeze protection between 36°F and 38°F so circulation begins before exposed above-ground pipes reach freezing.",
+        a: "We recommend setting automatic freeze protection between 36°F and 38°F so circulation begins before exposed above-ground pipes reach freezing.",
       },
       {
         q: "Do you repair freeze-cracked pool pipes and pumps in Richmond, Katy, and Sugar Land?",

@@ -17,7 +17,7 @@ const PAGE_LASTMOD = {
 } as const;
 
 export const GET: APIRoute = () => {
-  const latestGuideDate = PUBLISHED_GUIDES.reduce(
+  const latestGuideDate = PUBLISHED_GUIDES.reduce<string>(
     (latest, g) => (g.updatedDate > latest ? g.updatedDate : latest),
     PAGE_LASTMOD.guidesIndex,
   );
