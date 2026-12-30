@@ -43,7 +43,7 @@ export const GUIDE_CATEGORIES: Array<{ name: GuideCategory; description: string 
   {
     name: "Equipment & Filtration",
     description:
-      "DE and cartridge filters, pump diagnostics, variable-speed upgrades, and keeping your equipment pad reliable.",
+      "DE and cartridge filters, pump problems, heaters, and keeping your equipment pad reliable.",
   },
   {
     name: "Maintenance & Troubleshooting",
@@ -144,10 +144,10 @@ export const GUIDES: GuideItem[] = [
           [
             "If you spot a cracked PVC manifold, leaking shaft seal, electrical issue, or heater error code after a ",
             { label: "Houston, TX", href: "/areas/houston-tx/" },
-            " freeze, leave the system off and text a quick photo of your equipment pad to (321) 404-9902 for ",
-            { label: "pool equipment repair", href: "/services/pool-repair/" },
+            " freeze, leave the system off and text a quick photo of your equipment pad to (321) 404-9902 for a ",
+            { label: "pool system check", href: "/services/pool-repair/" },
             ". If your pump motor is noisy or failing, our ",
-            { label: "pool pump repair vs. variable-speed upgrade guide", href: "/guides/pool-pump-repair-vs-replace-variable-speed-texas/" },
+            { label: "pool pump problems guide", href: "/guides/pool-pump-repair-vs-replace-variable-speed-texas/" },
             " explains what to look for.",
           ],
         ],
@@ -163,8 +163,8 @@ export const GUIDES: GuideItem[] = [
         a: "Follow your controller's manual, because the adjustable range varies by model, and make sure circulation starts before the air reaches 32°F. Pentair's IntelliFlo variable-speed pump, for example, can be set from 40°F to 50°F and comes set at 40°F. Its manual also warns that this built-in feature protects the pump, not the rest of the pool.",
       },
       {
-        q: "Do you repair freeze-cracked pool pipes and pumps in Richmond, Katy, and Sugar Land?",
-        a: "Yes. M&T Pool Service repairs freeze-damaged PVC plumbing, pump housings, valves, filters, and heaters across Houston and Fort Bend County.",
+        q: "Do you repair freeze-cracked pool pipes in Richmond, Katy, and Sugar Land?",
+        a: "Yes. M&T Pool Service repairs freeze-damaged PVC plumbing and valves across Houston and Fort Bend County, and checks the pump, filter, and heater to find what else the freeze damaged.",
       },
     ],
     relatedServiceSlug: "pool-repair",
@@ -296,7 +296,7 @@ export const GUIDES: GuideItem[] = [
           [
             "One-time services include ",
             { label: "DE or cartridge filter cleanings", href: "/services/filter-cleaning/" },
-            " (recommended every 3–6 months), One-Time / Vacation Pool Cleanings for clear pools, green-to-clean recoveries, and equipment repairs. Because every backyard pool is different, our technician evaluates your pool or equipment pad first and provides a clear, upfront custom quote before any work begins.",
+            " (recommended every 3–6 months), One-Time / Vacation Pool Cleanings for clear pools, green-to-clean recoveries, and pool system checks. Because every backyard pool is different, our technician evaluates your pool or equipment pad first and provides a clear, upfront custom quote before any work begins.",
           ],
         ],
       },
@@ -398,9 +398,9 @@ export const GUIDES: GuideItem[] = [
           "Weak water flow coming out of return jets or sluggish spillway waterfall.",
           "Automatic pressure-side or suction-side pool cleaner barely moves across the floor.",
           [
-            "White DE powder blowing back into the pool through return jets (usually a torn DE grid or cracked manifold that needs immediate ",
-            { label: "pool equipment repair", href: "/services/pool-repair/" },
-            ").",
+            "White DE powder blowing back into the pool through return jets (usually a torn DE grid or cracked manifold; a ",
+            { label: "pool system check", href: "/services/pool-repair/" },
+            " can find out which).",
           ],
         ],
       },
@@ -535,8 +535,8 @@ export const GUIDES: GuideItem[] = [
             "). Over 5 years, saltwater owners buy less bulk chlorine week to week, but should plan for periodic salt cell inspections/cleanings and eventual salt cell replacement (",
             { label: "Pentair", href: "https://www.pentair.com/content/dam/extranet/nam/pentair-pool/residential/sanitizers/intellichlor/intellichlor-installation-users-guide-ic15-ic20-ic40-ic60.pdf" },
             ", for example, designs its IntelliChlor cell for approximately 10,000 hours of operation) — and our ",
-            { label: "pool equipment repair", href: "/services/pool-repair/" },
-            " team handles cell and control-board diagnostics when needed.",
+            { label: "system check", href: "/services/pool-repair/" },
+            " finds out why a cell or control board is acting up.",
           ],
           "Traditional chlorine pools have lower upfront equipment cost and a lower risk of salt damage to soft stone decking, making them a great fit for older established yards in Pecan Grove, First Colony, and Mission Bend.",
         ],
@@ -552,8 +552,8 @@ export const GUIDES: GuideItem[] = [
         a: "We inspect salt cells every 3 months in Greater Houston and only perform gentle acid cleaning when white calcium scale is visibly forming on the titanium plates, which maximizes cell life.",
       },
       {
-        q: "Can M&T Pool Service repair or replace my Pentair, Hayward, or Jandy salt system?",
-        a: "Yes — we diagnose salt cell error lights, flow switches, control boards, and replacements across Richmond, Katy, Sugar Land, Fulshear, Missouri City, Rosenberg, Stafford, and West Houston.",
+        q: "Can M&T Pool Service check my Pentair, Hayward, or Jandy salt system?",
+        a: "Yes. We check the salt cell, its error lights, the salt level, and the water flow to find what is wrong, across Richmond, Katy, Sugar Land, Fulshear, Missouri City, Rosenberg, Stafford, and West Houston.",
       },
     ],
     sources: [
@@ -567,10 +567,10 @@ export const GUIDES: GuideItem[] = [
   {
     slug: "pool-pump-repair-vs-replace-variable-speed-texas",
     href: "/guides/pool-pump-repair-vs-replace-variable-speed-texas/",
-    title: "Pool Pump Loud, Leaking, or Dead? Repair vs. Variable-Speed Upgrade in Houston, TX",
-    metaTitle: "Pool Pump Repair vs. Variable-Speed Upgrade | Houston, TX | M&T Pool Service",
+    title: "Pool Pump Loud, Leaking, or Dead? What It Means and What to Do in Houston, TX",
+    metaTitle: "Pool Pump Loud, Leaking, or Dead? | Houston, TX | M&T Pool Service",
     metaDescription:
-      "Noisy, leaking, or dead pool pump in Richmond, Katy, or Sugar Land, TX? Learn when a simple seal/motor repair makes sense vs. upgrading to a variable-speed pump.",
+      "Noisy, leaking, or dead pool pump in Richmond, Katy, or Sugar Land, TX? Learn what each sign points to, and when repair or a variable-speed pump makes sense.",
     category: "Equipment & Filtration",
     readTime: "5 min read",
     publishedDate: "2026-12-27",
@@ -580,10 +580,10 @@ export const GUIDES: GuideItem[] = [
     heroImageHeight: 960,
     heroAlt: "Clear backyard swimming pool circulating smoothly with an energy-efficient pump in Houston, TX",
     summary:
-      "When a pool pump starts screeching, dripping water under the motor, or tripping the breaker in 95°F Houston heat, you only have a few days before the water turns green. Here is how to decide honestly between repairing your pump or upgrading to a variable-speed model.",
+      "When a pool pump starts screeching, dripping water under the motor, or tripping the breaker in 95°F Houston heat, you only have a few days before the water turns green. Here is what each sign usually means, and how to think about repairing the pump or changing to a variable-speed model.",
     sections: [
       {
-        heading: "4 Common Pool Pump Problems We Can Often Repair Same Week",
+        heading: "4 Common Pool Pump Problems and What They Point To",
         paragraphs: [
           [
             "Safety first: before you open the pump lid, clear the basket, or touch anything on the motor, switch the pump off at the circuit breaker. A timer or keypad is not enough. The ",
@@ -591,16 +591,16 @@ export const GUIDES: GuideItem[] = [
             " warns that working on a pump with the power connected can cause death or serious injury from electric shock. Leave wiring, capacitors, and motor work to a qualified professional.",
           ],
           [
-            "Not every noisy or leaking pump needs a full replacement. Many equipment pad failures across Richmond, Katy, Sugar Land, and ",
+            "Not every noisy or leaking pump needs a full replacement. Many equipment pad problems across Richmond, Katy, Sugar Land, and ",
             { label: "Houston, TX", href: "/areas/houston-tx/" },
-            " are straightforward ",
-            { label: "pool equipment repair", href: "/services/pool-repair/" },
-            " jobs when caught early:",
+            " turn out to be small when caught early. A ",
+            { label: "pool system check", href: "/services/pool-repair/" },
+            " finds which one you have:",
           ],
         ],
         bullets: [
           "Water Dripping Between Motor & Pump Housing: Usually a worn mechanical shaft seal. Catching it early prevents water from entering the motor bearings and rusting out the shaft.",
-          "Pump Hums for a Few Seconds Then Clicks Off: Frequently a failed start/run capacitor or seized impeller jammed with pine needles/pebbles — often a straightforward repair.",
+          "Pump Hums for a Few Seconds Then Clicks Off: Frequently a failed start/run capacitor or seized impeller jammed with pine needles/pebbles.",
           "Pump Loses Prime or Pulls Air Bubbles: Typically caused by a dry/cracked pump lid O-ring, loose union nut, low pool water level, or suction-side diverter valve seal leak.",
           "Loud Grinding or Screaming Noise: Worn motor bearings (usually caused by an old shaft seal leak). If the wet-end housing is still solid, a motor + seal swap may be cheaper than replacing the whole pump.",
         ],
@@ -614,7 +614,7 @@ export const GUIDES: GuideItem[] = [
             { label: "ENERGY STAR", href: "https://www.energystar.gov/products/pool_pumps" },
             " says certified in-ground pool pumps use 20% less energy than standard pool pumps. Your own savings depend on the pump you have now and on the speeds and hours you run. A new pump also has to be wired in by a licensed electrician or a qualified service professional, with the power off at the breaker. Whichever pump you have, keep up with regular ",
             { label: "DE and cartridge filter cleaning", href: "/services/filter-cleaning/" },
-            ". If a failed pump already turned your water green, we can pair the fix with ",
+            ". If a failed pump already turned your water green, ask us about ",
             { label: "green-to-clean pool restoration", href: "/services/pool-restore/" },
             ".",
           ],
@@ -623,22 +623,22 @@ export const GUIDES: GuideItem[] = [
       {
         heading: "Honest Diagnostics First — Text Us a 10-Second Video",
         paragraphs: [
-          "You do not need to guess whether you need a shaft seal, capacitor, motor, or full variable-speed upgrade. Text or WhatsApp a short photo or 10-second video of your pump running (plus the label on the motor) to (321) 404-9902 and our technicians will give you an upfront repair vs. replacement recommendation across Richmond, Katy, Sugar Land, Fulshear, Missouri City, Rosenberg, Stafford, and West Houston.",
+          "You do not need to guess whether you need a shaft seal, capacitor, motor, or full variable-speed upgrade. Text or WhatsApp a short photo or 10-second video of your pump running (plus the label on the motor) to (321) 404-9902 and our technicians will tell you what it points to. We cover Richmond, Katy, Sugar Land, Fulshear, Missouri City, Rosenberg, Stafford, and West Houston.",
         ],
       },
     ],
     faqs: [
       {
         q: "How long can my pool go without a running pump in Houston summer heat?",
-        a: "In summer Texas temperatures (85–95°F+), stagnant pool water can start turning hazy or green within days. If your pump stops, brush daily and add liquid chlorine while waiting for fast repair.",
+        a: "In summer Texas temperatures (85–95°F+), stagnant pool water can start turning hazy or green within days. If your pump stops, brush daily and add liquid chlorine until it is running again.",
       },
       {
-        q: "Which variable-speed pool pump brands do you install and repair?",
-        a: "We diagnose, repair, and install Pentair, Hayward, and Jandy variable-speed pumps and integrate them with existing automation panels and freeze-protection sensors.",
+        q: "Which variable-speed pool pump brands do you check?",
+        a: "We check Pentair, Hayward, and Jandy variable-speed pumps, along with the automation and freeze-protection settings that control them, and tell you what is wrong.",
       },
       {
-        q: "Do you offer upfront repair estimates before replacing parts?",
-        a: "Yes. We inspect your equipment pad, explain what failed and why, and give you a clear upfront quote before doing any work.",
+        q: "Will you tell me what is wrong before any work starts?",
+        a: "Yes. We check your equipment pad and explain what failed and why. If it is something we do, such as a plumbing leak or a filter cleaning, you get a clear quote before we start.",
       },
     ],
     sources: [

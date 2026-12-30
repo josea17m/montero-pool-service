@@ -41,8 +41,8 @@ const breadcrumbs = [
 const areaServiceSchema = {
   "@context": "https://schema.org",
   "@type": "Service",
-  name: `Pool Service & Repair in ${area.city}, ${area.state}`,
-  serviceType: "Swimming Pool Maintenance, Filter Cleaning & Equipment Repair",
+  name: `Pool Service & Cleaning in ${area.city}, ${area.state}`,
+  serviceType: "Swimming Pool Maintenance, Filter Cleaning & System Checks",
   provider: { "@id": `${SITE.url}/#business` },
   areaServed: {
     "@type": "City",
@@ -78,7 +78,7 @@ const faqSchema = {
 >
   <main>
     <PageHero
-      title={`Pool service & repair in ${area.city}, ${area.state}`}
+      title={`Pool service & cleaning in ${area.city}, ${area.state}`}
       lead={area.heroSubtitle}
       image={{ ...photo, alt: "Backyard pool maintained by M&T Pool Service in the Greater Houston area" }}
       crumbs={[{ name: "Home", href: "/" }, { name: "Neighborhoods", href: "/#service-areas" }, { name: `${area.city}, ${area.state}` }]}

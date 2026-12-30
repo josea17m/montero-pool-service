@@ -4,12 +4,12 @@ import { SITE, AREAS } from "../../data/site";
 
 const steps = [
   {
-    title: "Pool Pumps & Motors",
-    desc: "Loud bearings, priming failures, shaft seal leaks, or dead motors? We repair or upgrade single-speed and energy-saving variable-speed pumps fast.",
+    title: "Pool Pumps",
+    desc: "Is the pump loud, leaking, losing prime, or not starting? We check it and tell you what is causing it.",
   },
   {
-    title: "Pool & Spa Heater Repair",
-    desc: "Spa or pool not heating? We diagnose gas, electric, and heat-pump heaters (igniters, sensors, pressure switches, manifolds) to get you warm again.",
+    title: "Pool & Spa Heaters",
+    desc: "Spa or pool not heating? We check the water flow, the filter, the settings, and the error codes to find out why.",
   },
   {
     title: "Plumbing & Freeze Damage Leaks",
@@ -17,18 +17,18 @@ const steps = [
   },
   {
     title: "Automation & Salt Systems",
-    desc: "Trouble with your control board, app, freeze guard, or salt chlorine generator? We troubleshoot Pentair, Hayward, and Jandy smart systems.",
+    desc: "Trouble with your app, freeze guard, or salt chlorine generator? We check Pentair, Hayward, and Jandy systems and find the problem.",
   },
   {
-    title: "Valve & Actuator Replacements",
-    desc: "We repair or replace stuck, broken, or leaking 3-way diverter valves, check valves, and motorized actuators so spa and pool flow work properly.",
+    title: "Valves",
+    desc: "We repair or replace stuck, broken, or leaking 3-way diverter valves and check valves so spa and pool flow work properly.",
   },
 ];
 
 const faqs = [
   {
-    q: "Which pool equipment brands do you repair?",
-    a: "We diagnose and repair residential pool equipment from all major manufacturers, including Pentair, Hayward, Jandy (Zodiac), and Raypak.",
+    q: "Which pool equipment brands do you check?",
+    a: "We check residential pool equipment from all major manufacturers, including Pentair, Hayward, Jandy (Zodiac), and Raypak.",
   },
   {
     q: "My spa drains into the pool when the pump turns off — can you fix that?",
@@ -36,24 +36,24 @@ const faqs = [
   },
   {
     q: "Can I text a photo of my equipment pad for a faster diagnosis?",
-    a: "Yes! Text or WhatsApp a photo or short video of your pump, filter, or heater issue to (321) 404-9902 so we can identify parts ahead of our visit.",
+    a: "Yes! Text or WhatsApp a photo or short video of your pump, filter, or heater issue to (321) 404-9902 so we come prepared.",
   },
 ];
 
 const breadcrumbs = [
   { name: "Home", url: "/" },
-  { name: "Pool Equipment Repair", url: "/services/pool-repair/" },
+  { name: "Pool System Checks & Leak Repair", url: "/services/pool-repair/" },
 ];
 
 const serviceSchema = {
   "@context": "https://schema.org",
   "@type": "Service",
-  name: "Pool Equipment Repair",
-  serviceType: "Swimming Pool Pump, Heater, Plumbing & Automation Repair",
+  name: "Pool System Checks & Leak Repair",
+  serviceType: "Swimming Pool System Diagnosis & Plumbing Leak Repair",
   provider: { "@id": `${SITE.url}/#business` },
   areaServed: AREAS.map((a) => `${a.city}, ${a.state}`),
   description:
-    "Fast residential pool equipment repair in Richmond, Katy, Sugar Land, Fulshear, and Houston, TX for pumps, motors, heaters, PVC plumbing leaks, valves, and Pentair/Hayward/Jandy automation.",
+    "Residential pool system checks in Richmond, Katy, Sugar Land, Fulshear, and Houston, TX: we find what is wrong with the pump, filter, heater, salt system, or automation, and repair PVC plumbing leaks and valves.",
 };
 
 const faqSchema = {
@@ -69,20 +69,20 @@ const faqSchema = {
 
 <ServicePage
   slug="pool-repair"
-  metaTitle="Pool Pump, Heater & Equipment Repair in Houston & Richmond, TX | M&T Pool Service"
-  metaDescription="Fast pool pump, motor, heater, plumbing leak & Pentair/Hayward/Jandy automation repair in Richmond, Katy, Sugar Land, Fulshear & Houston, TX. (321) 404-9902."
+  metaTitle="Pool System Checks & Leak Repair in Houston & Richmond, TX | M&T Pool Service"
+  metaDescription="Pump, heater or salt system acting up? We check your pool system, find the problem & repair plumbing leaks in Richmond, Katy, Sugar Land, Fulshear & Houston, TX. (321) 404-9902."
   schemas={[serviceSchema, faqSchema]}
   breadcrumbs={breadcrumbs}
-  crumb="Equipment repair"
-  title="Pool equipment repair"
-  lead="Pumps, motors, heaters, leaks, valves and automation. We find the problem, tell you straight what it needs, and give you an estimate up front."
+  crumb="System checks"
+  title="Pool system checks and leak repair"
+  lead="Pump, filter, heater, valves, salt system or a leak: we check it, find the problem and tell you straight what it needs."
   image={{ src: "/pool6.webp", alt: "Backyard pool with a tiled table, spa and umbrella in the Houston area", width: 540, height: 960, position: "50% 45%" }}
-  stepsTitle="What we fix"
-  stepsIntro="When a pump stops in Texas heat, water can turn green in days. We work on Pentair, Hayward, Jandy and other major brands, and we move quickly."
+  stepsTitle="What we check"
+  stepsIntro="When a pump stops in Texas heat, water can turn green in days. We know Pentair, Hayward, Jandy and other major brands, and we move quickly."
   ordered={false}
   steps={steps}
-  areasPrefix="Pool repair in "
-  faqTitle="Repair questions"
+  areasPrefix="Pool system checks in "
+  faqTitle="Questions about system checks"
   faqs={faqs}
-  cta={{ title: "Something broken?", text: "Call us, or text a photo of the equipment today.", quoteLabel: "Get a repair quote" }}
+  cta={{ title: "Something not working?", text: "Call us, or text a photo of the equipment today.", quoteLabel: "Ask for a system check" }}
 />

@@ -56,9 +56,9 @@ export const CARE_QUESTIONS = [
         paragraphs: [
           [
             "Call if the pool fails the test twice, or drops below the skimmer, where the pump can start pulling air. If the pump itself is dripping, see our ",
-            LINK.pumpGuide("pump repair guide"),
+            LINK.pumpGuide("pump problems guide"),
             ". Our ",
-            LINK.repair("pool repair service"),
+            LINK.repair("system check and leak repair service"),
             " covers leaks at the equipment and exposed pipes, and we can tell you if you need a leak detection specialist. Do not drain the pool to look for a leak.",
           ],
         ],

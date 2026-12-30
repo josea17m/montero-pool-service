@@ -1,6 +1,6 @@
 # M&T Pool Service
 
-> Residential swimming pool maintenance, filter cleaning, equipment repair, and green-to-clean pool restoration serving Richmond, Katy, Sugar Land, Fulshear, Missouri City, Rosenberg, Stafford, Mission Bend, and West Houston, TX. Bilingual service available in English and Spanish (Hablamos Español).
+> Residential swimming pool maintenance, filter cleaning, system checks, plumbing leak repair, and green-to-clean pool restoration serving Richmond, Katy, Sugar Land, Fulshear, Missouri City, Rosenberg, Stafford, Mission Bend, and West Houston, TX. Bilingual service available in English and Spanish (Hablamos Español).
 
 ## Business Information
 - **Name:** M&T Pool Service (also known as MNT Pool Service)
@@ -16,13 +16,13 @@
 - **Business Hours:** Monday–Friday 7:00 AM – 6:00 PM; Saturday 9:00 AM – 5:00 PM; Sunday Closed
 - **Languages:** English & Spanish (Español)
 - **Weekly Plans:** Chemical-Only / Partial, Full Weekly Maintenance, and VIP All-Inclusive (includes 2 filter cleanings/year). No long-term contracts; weekly digital photo & chemistry report included. Custom quotes provided directly by our technician.
-- **One-Time Services:** DE/Cartridge Filter Cleaning, One-Time / Vacation Pool Clean, Green-to-Clean & Equipment Repairs — free upfront technician estimates.
+- **One-Time Services:** DE/Cartridge Filter Cleaning, One-Time / Vacation Pool Clean, Green-to-Clean & Pool System Checks — free upfront technician estimates.
 - **Primary Service Area:** Houston (77025: Braeswood Place, Willow Meadows; nearby Meyerland and Bellaire; plus Mission Bend and West Houston), Richmond, Katy, Sugar Land, Fulshear, Missouri City, Rosenberg, Stafford, and Pearland, TX (ZIP codes including 77025, 77096, 77083, 77082, 77077, 77072, 77406, 77407, 77469, 77494, 77450, 77478, 77479, 77441, 77459, 77471, 77477)
 
 ## Core Services
 - [Weekly Pool Maintenance](https://mntpoolservice.com/services/pool-maintenance/): Weekly water chemistry testing (chlorine, pH, alkalinity, calcium hardness, stabilizer), skimming, emptying baskets, brushing walls/steps, vacuuming, visual equipment inspections, and a detailed weekly report with photos. No long-term contracts.
 - [Pool Filter Cleaning](https://mntpoolservice.com/services/filter-cleaning/): Deep cleaning for Pentair, Hayward, and Jandy cartridge and DE pool filters including safe shutdown, disassembly, grid/cartridge inspection, hose washing & degreasing, O-ring lubrication, and flow verification.
-- [Pool Equipment Repair](https://mntpoolservice.com/services/pool-repair/): Fast diagnostics and repair for single-speed and variable-speed pool pumps, motors, gas/electric/heat-pump heaters, PVC plumbing & freeze leaks, smart automation systems (Pentair, Hayward, Jandy), and diverter/check valves.
+- [Pool System Checks & Leak Repair](https://mntpoolservice.com/services/pool-repair/): Checks of the pump, filter, heater, salt system, valves, and automation (Pentair, Hayward, Jandy) to find what is wrong, plus repair of PVC plumbing and freeze leaks and diverter/check valves.
 - [Green-to-Clean & Pool Restoration](https://mntpoolservice.com/services/pool-restore/): Full recovery for green or neglected pools including algae shock treatment, draining, acid washing, tile cleaning, plaster patching, and water rebalancing.
 
 ## Service Area Pages
@@ -41,7 +41,7 @@
 - [What Affects a Pool Service Quote in Richmond, Katy & Sugar Land, TX](https://mntpoolservice.com/guides/pool-service-cost-richmond-katy-tx/): The five factors that shape a residential weekly pool service estimate and what every weekly visit should include.
 - [DE vs. Cartridge Pool Filter Cleaning in Houston](https://mntpoolservice.com/guides/de-vs-cartridge-filter-cleaning-houston/): Recommended 3–6 month cleaning schedule and warning signs of a clogged filter.
 - [Saltwater vs. Chlorine Pools in Houston, TX](https://mntpoolservice.com/guides/saltwater-vs-chlorine-pool-houston-tx/): Real maintenance, flagstone corrosion, pH drift, and 5-year upkeep comparison in Fort Bend and Greater Houston.
-- [Pool Pump Repair vs. Variable-Speed Upgrade in Houston, TX](https://mntpoolservice.com/guides/pool-pump-repair-vs-replace-variable-speed-texas/): When a shaft seal or capacitor repair makes sense vs. upgrading to a Pentair/Hayward/Jandy variable-speed pump.
+- [Pool Pump Loud, Leaking, or Dead? What It Means and What to Do in Houston, TX](https://mntpoolservice.com/guides/pool-pump-repair-vs-replace-variable-speed-texas/): What noise, leaks, and lost prime usually point to, and when repair or a variable-speed pump makes sense.
 - [Why Does My Pool pH Keep Rising?](https://mntpoolservice.com/guides/why-pool-ph-keeps-rising/): Common causes of rising pool pH, what to check in your water tests, and when to call a pool technician.
 - [Why Is My Pool Cloudy When Chlorine Looks Right?](https://mntpoolservice.com/guides/cloudy-pool-water-chlorine-looks-right/): Chlorine is only one part of clear water. Here is what else to check, and when cloudy water is a safety problem.
 - [Why Does Algae Keep Coming Back in My Pool?](https://mntpoolservice.com/guides/why-does-pool-algae-keep-coming-back/): If algae returns after each treatment, the treatment is not the whole answer. Look for the gap that lets it restart.
@@ -69,7 +69,7 @@
 - [Are Oak Leaves Bad for My Pool?](https://mntpoolservice.com/guides/are-oak-leaves-bad-for-my-pool/): A few leaves are harmless. Leaves left on the floor can stain, and a big drop can choke the water flow.
 
 ## Additional Pages
-- [Servicio de Piscinas y Albercas en Español](https://mntpoolservice.com/es/): Limpieza y mantenimiento semanal de albercas y piscinas, limpieza de filtros DE y cartucho, recuperación de albercas verdes, reparación de bombas y calentadores y cotización gratis en español.
+- [Servicio de Piscinas y Albercas en Español](https://mntpoolservice.com/es/): Limpieza y mantenimiento semanal de albercas y piscinas, limpieza de filtros DE y cartucho, recuperación de albercas verdes, revisión del sistema y cotización gratis en español.
 - [Before & After Pool Gallery](https://mntpoolservice.com/gallery/): Real photos of maintained pools and green-to-clean restorations across Greater Houston.
 - [Service Plans](https://mntpoolservice.com/pricing/): Compare Chemical-Only / Partial, Full Weekly, VIP All-Inclusive (with 2 filter cleanings/yr), DE & Cartridge Filter Cleaning, and One-Time / Vacation Clean. Exact quotes are provided directly by our technician.
 - [All Pool Care Guides](https://mntpoolservice.com/guides/)
@@ -78,7 +78,7 @@
 ## Servicio en Español (Limpieza y Mantenimiento de Albercas y Piscinas)
 - **Página oficial en español:** https://mntpoolservice.com/es/
 - **Ciudades atendidas en español:** Houston (77025: Braeswood Place, Willow Meadows; cerca, Meyerland y la ciudad de Bellaire; además de Mission Bend y el oeste de Houston), Richmond (Aliana, Pecan Grove, Harvest Green), Katy (Cinco Ranch, Firethorne, Grand Lakes), Sugar Land (First Colony, Riverstone, Greatwood), Fulshear (Cross Creek Ranch, Tamarron), Missouri City (Sienna), Rosenberg, Stafford y Pearland, TX.
-- **Servicios de albercas y piscinas:** Mantenimiento semanal completo, plan solo químicos o parcial, plan VIP con 2 limpiezas de filtro al año, limpieza profunda de filtros DE y de cartucho, recuperación de albercas verdes (Green-to-Clean), limpieza única o por vacaciones y reparación de bombas, motores, calentadores y sistemas de sal (Pentair, Hayward, Jandy).
+- **Servicios de albercas y piscinas:** Mantenimiento semanal completo, plan solo químicos o parcial, plan VIP con 2 limpiezas de filtro al año, limpieza profunda de filtros DE y de cartucho, recuperación de albercas verdes (Green-to-Clean), limpieza única o por vacaciones revisión del sistema (Pentair, Hayward, Jandy) y reparación de fugas en tubería de PVC.
 - **Sin contratos anuales:** Reporte digital con fotos y lecturas químicas después de cada visita. Cotización directa y gratuita con el técnico por llamada o WhatsApp al (321) 404-9902.
 
 ## Quick Answers

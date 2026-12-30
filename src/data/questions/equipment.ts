@@ -124,9 +124,9 @@ export const EQUIPMENT_QUESTIONS = [
         paragraphs: [
           [
             "Stop the pump and call if it will not hold prime after these checks, if it is hot, or if you hear grinding. Running dry can damage the seal. Our ",
-            LINK.repair("pool repair team"),
+            LINK.repair("system check"),
             " can find air leaks and blockages. If the pump is also loud or leaking, see our ",
-            LINK.pumpGuide("pump repair or replace guide"),
+            LINK.pumpGuide("pump problems guide"),
             ".",
           ],
         ],
@@ -411,10 +411,10 @@ export const EQUIPMENT_QUESTIONS = [
         heading: "When to Call a Professional",
         paragraphs: [
           [
-            "Call when something leaks, trips the breaker, gets louder or stops keeping up. We diagnose the cause first and explain the options through our ",
-            LINK.repair("pool repair service"),
+            "Call when something leaks, trips the breaker, gets louder or stops keeping up. We find the cause and explain your options through our ",
+            LINK.repair("pool system check"),
             ". If it is the pump, our ",
-            LINK.pumpGuide("repair or replace guide"),
+            LINK.pumpGuide("pump problems guide"),
             " goes deeper.",
           ],
         ],
@@ -492,7 +492,7 @@ export const EQUIPMENT_QUESTIONS = [
         paragraphs: [
           [
             "Call if the heater will not start, shuts off by itself, shows an error or takes much longer than it used to. Our ",
-            LINK.repair("repair team"),
+            LINK.repair("team"),
             " can check the flow and controls and tell you what it needs.",
           ],
         ],
