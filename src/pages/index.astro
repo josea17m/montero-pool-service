@@ -10,6 +10,7 @@ import Reviews from "../sections/Reviews.astro";
 import Areas from "../sections/Areas.astro";
 import Contact from "../sections/Contact.astro";
 import Faq from "../components/Faq.astro";
+import Icon from "../components/Icon.astro";
 import { SITE } from "../data/site";
 import { PUBLISHED_GUIDES } from "../data/guides";
 
@@ -88,7 +89,10 @@ const alternates = [
             <li>
               <a href={guide.href} class="group flex md:block gap-4 items-center">
                 <img src={guide.heroImage} alt="" width={guide.heroImageWidth} height={guide.heroImageHeight} loading="lazy" decoding="async" class="w-28 md:w-full aspect-square md:aspect-[3/2] rounded-lg object-cover shrink-0" />
-                <span class="block md:mt-4 font-bold text-ink text-[1.125rem] leading-snug group-hover:text-pool group-hover:underline underline-offset-4">{guide.title}</span>
+                <span class="block md:mt-4">
+                  <span class="block font-bold text-ink text-[1.125rem] leading-snug group-hover:text-pool">{guide.title}</span>
+                  <span class="mt-2 inline-flex items-center gap-1.5 link">Read this guide <Icon name="arrow" class="w-4 h-4" /></span>
+                </span>
               </a>
             </li>
           ))}
