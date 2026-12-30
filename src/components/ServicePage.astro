@@ -32,7 +32,7 @@ const props = Astro.props;
 const { ordered = true } = props;
 const List = ordered ? "ol" : "ul";
 const related = SERVICES.filter((s) => s.slug !== props.slug);
-const relatedGuides = PUBLISHED_GUIDES.filter((g) => g.relatedServiceSlug === props.slug);
+const relatedGuides = PUBLISHED_GUIDES.filter((g) => g.relatedServiceSlug === props.slug).slice(0, 6);
 ---
 
 <Layout

@@ -1,3 +1,8 @@
+import { WATER_QUESTIONS } from "./questions/water";
+import { EQUIPMENT_QUESTIONS } from "./questions/equipment";
+import { CARE_QUESTIONS } from "./questions/care";
+import { HOUSTON_QUESTIONS } from "./questions/houston";
+
 export type TextSegment = string | { label: string; href: string };
 export type RichText = string | TextSegment[];
 
@@ -816,6 +821,10 @@ export const GUIDES: GuideItem[] = [
     ],
     relatedServiceSlug: "pool-maintenance",
   },
+  ...WATER_QUESTIONS,
+  ...EQUIPMENT_QUESTIONS,
+  ...CARE_QUESTIONS,
+  ...HOUSTON_QUESTIONS,
 ];
 
 export const PUBLISHED_GUIDES: GuideItem[] = GUIDES.filter((g) => !g.draft);
