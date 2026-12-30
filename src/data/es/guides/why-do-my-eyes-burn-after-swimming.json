@@ -1,0 +1,81 @@
+{
+  "title": "¿Por qué me arden los ojos después de nadar?",
+  "metaTitle": "¿Por qué me arden los ojos después de nadar? | M&T Pool Service",
+  "metaDescription": "El ardor de ojos después de nadar suele venir de las cloraminas o de un pH fuera de rango, no solo de mucho cloro. Mira qué probar y cómo evitarlo.",
+  "summary": "Los ojos rojos y con ardor suelen señalar cloraminas o un pH desbalanceado. Esto es lo que debes revisar antes de que alguien vuelva a nadar.",
+  "heroAlt": "Piscina azul oscuro de forma libre con una cerca de madera atrás",
+  "quickAnswer": "La razón más común son las cloraminas, irritantes que se forman cuando el cloro se combina con sudor, orina, tierra y productos del cuerpo. Un pH fuera de rango también puede arder. El cloro mismo puede tener algo que ver. Prueba el cloro libre y el pH antes de que alguien vuelva a nadar, y consulta a un médico si el dolor, lo rojo o los cambios en la vista no se quitan.",
+  "sections": [
+    {
+      "heading": "¿Qué son las cloraminas?",
+      "paragraphs": [
+        "El cloro hace su trabajo al reaccionar con lo que encuentra en el agua. Cuando reacciona con sudor, orina, células de la piel, desodorante o maquillaje, forma cloraminas. Irritan los ojos y la piel, y dejan menos cloro disponible para matar gérmenes.",
+        "También causan ese olor fuerte que mucha gente llama olor a cloro. Un olor fuerte alrededor de la piscina suele decir que el agua necesita atención, no que esté más limpia."
+      ]
+    },
+    {
+      "heading": "Otras cosas que pueden arder",
+      "paragraphs": [
+        "Las cloraminas son comunes, pero no son la única posibilidad."
+      ],
+      "bullets": [
+        [
+          "Un pH demasiado bajo o demasiado alto. El CDC recomienda de 7.0 a 7.8 para piscinas, en parte por la comodidad de quien nada. Mira ",
+          {
+            "label": "por qué el pH sigue subiendo",
+            "href": "/es/guides/why-pool-ph-keeps-rising/"
+          },
+          "."
+        ],
+        "Nadar demasiado pronto después de agregar un químico.",
+        "El cloro mismo. En un estudio pequeño con 10 voluntarios, enjuagar los ojos con agua ligeramente clorada afectó las células de la superficie del ojo. Los autores sugirieron usar goggles."
+      ]
+    },
+    {
+      "heading": "Lo que puedes revisar",
+      "paragraphs": [
+        "Si se queja más de un nadador, trátalo como un problema del agua y que nadie nade hasta que la pruebes."
+      ],
+      "bullets": [
+        "Prueba el cloro libre y el pH. Si tu kit también mide el cloro total, la diferencia entre el total y el libre es el cloro combinado, es decir, las cloraminas.",
+        "Piensa en qué se agregó ese día y busca en la etiqueta el tiempo de espera.",
+        "Fíjate si hay un olor fuerte alrededor del agua."
+      ]
+    },
+    {
+      "heading": "Cómo prevenirlo",
+      "paragraphs": [
+        "Menos sudor, tierra y orina en el agua significa menos cloraminas. Estos pasos son del CDC:"
+      ],
+      "bullets": [
+        "Enjuágate un minuto antes de entrar.",
+        "Lleva a los niños al baño cada hora y cambia los pañales lejos de la piscina.",
+        "Que nadie nade si tiene diarrea.",
+        "Usa goggles si tienes los ojos sensibles."
+      ]
+    },
+    {
+      "heading": "Cuándo pedir ayuda",
+      "paragraphs": [
+        [
+          "Por tus ojos, busca a un médico si los síntomas son fuertes o no pasan. Por el agua, llámanos si el olor o la irritación regresan después de ajustarla. Revisamos el cloro, el pH y el resto del balance como parte del ",
+          {
+            "label": "servicio regular de piscinas",
+            "href": "/es/services/pool-maintenance/"
+          },
+          "."
+        ]
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Las piscinas de sal evitan este problema?",
+      "a": "No del todo. Una piscina de sal también produce y usa cloro, así que ahí también se pueden formar cloraminas."
+    },
+    {
+      "q": "¿Un olor fuerte a cloro significa que la piscina está limpia?",
+      "a": "No. El CDC explica que ese olor probablemente son cloraminas, que se forman cuando el cloro se mezcla con sudor, tierra y orina."
+    }
+  ]
+}

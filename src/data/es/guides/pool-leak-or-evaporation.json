@@ -1,0 +1,78 @@
+{
+  "title": "¿Mi piscina tiene una fuga o es evaporación?",
+  "metaTitle": "¿Mi piscina tiene una fuga o es evaporación? | M&T Pool Service",
+  "metaDescription": "¿Tu piscina pierde agua? Usa la prueba de la cubeta de la EPA para comparar evaporación y posible fuga, y mira cuánto es normal en verano en Houston.",
+  "summary": "Una cubeta, un marcador y 24 horas pueden decirte si tu piscina pierde más de lo que explica la evaporación.",
+  "heroAlt": "Piscina clara de patio a pleno sol bajo un cielo azul",
+  "quickAnswer": "Haz la prueba de la cubeta. Pon una cubeta con agua en un escalón de la piscina, marca el nivel del agua dentro de la cubeta y el nivel de la piscina, y compáralos después de 24 horas. Las dos pierden agua por evaporación, así que si la piscina baja claramente más que la cubeta, puede haber una fuga. Hazlo en un día sin lluvia ni viento fuerte, con el equipo apagado.",
+  "sections": [
+    {
+      "heading": "¿Cuánta evaporación es normal aquí?",
+      "paragraphs": [
+        "Los datos de agua del estado dan una buena referencia. En el área de Houston, un lago evapora en promedio unas 5.7 pulgadas en julio y 2.1 pulgadas en enero. Julio sale a unas 0.19 pulgadas por día, o 1.3 pulgadas por semana.",
+        "Una piscina no es un lago. El viento, el agua caliente, las cascadas y los spas elevados aumentan la pérdida, y lo que salpica suma más. Usa el número como referencia y la prueba de la cubeta como respuesta."
+      ]
+    },
+    {
+      "heading": "Cómo hacer la prueba de la cubeta",
+      "paragraphs": [
+        "Estos pasos siguen la guía WaterSense de la EPA."
+      ],
+      "bullets": [
+        "Elige un día sin lluvia ni viento fuerte en el pronóstico. Apaga la bomba, el limpiador y el llenado automático, y que nadie entre durante 24 horas.",
+        "Llena una cubeta de 2.5 a 5 galones hasta más o menos 1 pulgada del borde.",
+        "Ponla en un escalón o una banca, con al menos dos tercios bajo el agua y el agua de adentro un poco más alta que la de la piscina.",
+        "Marca el nivel del agua dentro de la cubeta, y marca el nivel de la piscina en el azulejo o en el skimmer.",
+        "Después de 24 horas, mide cuánto bajó cada una."
+      ]
+    },
+    {
+      "heading": "Cómo leer el resultado",
+      "paragraphs": [
+        "Si las dos bajaron más o menos lo mismo, lo explica la evaporación. Si la piscina bajó claramente más, puede haber una fuga. Si la diferencia es muy pequeña, repite la prueba antes de decidir.",
+        "La prueba tiene un límite. Con la bomba apagada, puede no mostrar una fuga que solo aparece cuando la tubería tiene presión. Si la piscina pasa la prueba pero parece perder agua cuando el sistema trabaja, dilo cuando llames."
+      ]
+    },
+    {
+      "heading": "Otras pistas que apuntan a una fuga",
+      "paragraphs": [
+        "Cualquiera de estas, junto con una prueba fallida, es buena razón para llamar pronto."
+      ],
+      "bullets": [
+        "Tierra empapada o pasto más verde de lo normal cerca de la piscina o del equipo.",
+        "Agua que gotea en la bomba, el filtro o las válvulas.",
+        "Burbujas de aire en las boquillas de retorno.",
+        "Grietas, azulejo suelto o un hueco en el skimmer.",
+        "Un llenado automático que parece no parar nunca. Puede esconder una fuga durante meses."
+      ]
+    },
+    {
+      "heading": "Cuándo llamar a un profesional",
+      "paragraphs": [
+        [
+          "Llama si la piscina falla la prueba dos veces, o si baja del skimmer, donde la bomba puede empezar a jalar aire. Si lo que gotea es la bomba, mira nuestra ",
+          {
+            "label": "guía de problemas de la bomba",
+            "href": "/es/guides/pool-pump-repair-vs-replace-variable-speed-texas/"
+          },
+          ". Nuestro ",
+          {
+            "label": "servicio de revisión y reparación de fugas",
+            "href": "/es/services/pool-repair/"
+          },
+          " cubre fugas en el equipo y en la tubería expuesta, y podemos decirte si necesitas un especialista en detección de fugas. No vacíes la piscina para buscar una fuga."
+        ]
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Por qué mi piscina pierde más agua en verano?",
+      "a": "El calor, el sol y el viento aceleran la evaporación, y la gente salpica más. En el área de Houston, la evaporación promedio de un lago en julio es más del doble que en enero."
+    },
+    {
+      "q": "¿Puedo hacer la prueba con la bomba prendida?",
+      "a": "La versión de la EPA se hace con el equipo apagado. Hay quien la repite con la bomba prendida para comparar, y eso puede sugerir una fuga en la tubería. Un técnico lo puede confirmar."
+    }
+  ]
+}

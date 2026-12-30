@@ -19,11 +19,11 @@ const planesEs = [
   },
   {
     name: "Solo químicos o parcial",
-    desc: "Balance semanal del agua y revisión de equipo. Ideal si tienes robot aspirador.",
+    desc: "Balance semanal del agua, revisión del equipo y reporte con fotos. Ideal si tienes robot aspirador.",
   },
   {
     name: "Plan VIP todo incluido",
-    desc: "Mantenimiento semanal más 2 limpiezas profundas de filtro al año y prioridad cuando algo falla.",
+    desc: "Mantenimiento semanal más 2 limpiezas profundas de filtro al año, prioridad cuando algo falla y revisiones por heladas y tormentas.",
   },
   {
     name: "Limpieza profunda de filtros",
@@ -46,7 +46,7 @@ const faqsEs = [
   },
   {
     q: "¿Pueden recuperar mi alberca o piscina si está completamente verde?",
-    a: "Sí. Nuestro servicio Green-to-Clean recupera albercas verdes con tratamiento de choque contra algas, cepillado profundo, limpieza de filtros y balance químico para dejar el agua cristalina nuevamente en pocos días.",
+    a: "Sí. Recuperamos albercas y piscinas verdes con tratamiento de choque contra algas, cepillado profundo, limpieza de filtros y balance químico para dejar el agua cristalina nuevamente en pocos días.",
   },
   {
     q: "¿Pueden revisar mi bomba, calentador o sistema de sal si algo falla?",
@@ -65,7 +65,7 @@ const serviceSchemaEs = {
   name: "Servicio, Limpieza y Mantenimiento de Piscinas y Albercas en Español",
   serviceType: "Mantenimiento y limpieza de albercas y piscinas residenciales",
   description:
-    "Empresa familiar bilingüe de mantenimiento semanal de albercas y piscinas, limpieza de filtros DE y de cartucho, recuperación de albercas verdes (Green-to-Clean) y revisión del sistema de la piscina en Richmond, Katy, Sugar Land, Fulshear, West Houston, Missouri City, Rosenberg y Stafford, TX. Sin contratos.",
+    "Empresa familiar bilingüe de mantenimiento semanal de albercas y piscinas, limpieza de filtros DE y de cartucho, recuperación de albercas verdes y revisión del sistema en Richmond, Katy, Sugar Land, Fulshear, West Houston, Missouri City, Rosenberg y Stafford, TX. Sin contratos.",
   url: `${SITE.url}/es/`,
   provider: {
     "@id": `${SITE.url}/#business`,
@@ -96,24 +96,16 @@ const faqSchema = {
   })),
 };
 
-const alternates = [
-  { hreflang: "es-US", href: `${SITE.url}/es/` },
-  { hreflang: "en-US", href: `${SITE.url}/` },
-  { hreflang: "x-default", href: `${SITE.url}/` },
-];
-
 const breadcrumbs = [
-  { name: "Home", url: "/" },
-  { name: "Español", url: "/es/" },
+  { name: "Inicio", url: "/es/" },
 ];
 ---
 
 <Layout
   title="Limpieza de Piscinas y Albercas en Houston, Katy y Sugar Land | M&T"
   description="Mantenimiento semanal de albercas y piscinas en Richmond, Katy, Sugar Land, Fulshear y Houston, TX. Filtros, albercas verdes y revisión del sistema, sin contratos. (321) 404-9902."
-  imageAlt="Alberca y piscina residencial cristalina mantenida por M&T Pool Service en Houston, Katy, Sugar Land y Richmond, TX"
+  imageAlt="Piscina residencial cristalina mantenida por M&T Pool Service en Houston, Katy, Sugar Land y Richmond, TX"
   lang="es"
-  alternates={alternates}
   breadcrumbs={breadcrumbs}
   extraSchemas={[serviceSchemaEs, faqSchema]}
   overlayHeader
@@ -131,8 +123,8 @@ const breadcrumbs = [
       <div class="wrap grid lg:grid-cols-[1fr_1.7fr] gap-10 lg:gap-16">
         <div>
           <h2 class="title-lg !text-white">Un plan para cada piscina o alberca</h2>
-          <p class="lead mt-5">Todos se cotizan gratis con nuestro técnico y ninguno te amarra a un contrato.</p>
-          <p class="mt-6"><a href="/pricing/" data-track-event="pricing_click" data-track-location="es_plans" class="link">Ver todos los planes</a></p>
+          <p class="lead mt-5">Nuestro técnico te cotiza gratis cualquiera de ellos, y ninguno te amarra a un contrato.</p>
+          <p class="mt-6"><a href="/es/pricing/" data-track-event="pricing_click" data-track-location="es_plans" class="link">Ver todos los planes</a></p>
         </div>
         <dl class="border-t-2 border-white">
           {planesEs.map((plan) => (

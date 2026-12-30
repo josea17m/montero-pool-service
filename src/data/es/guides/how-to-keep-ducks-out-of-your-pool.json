@@ -1,0 +1,82 @@
+{
+  "title": "¿Cómo evito que entren patos a mi piscina?",
+  "metaTitle": "¿Cómo evito que entren patos a mi piscina? | M&T Pool Service",
+  "metaDescription": "Aleja a los patos de forma segura y legal: no les des comida, pon barreras, limita el acceso desde el pasto y limpia el excremento como recomienda el CDC.",
+  "summary": "Haz la piscina menos atractiva, actúa temprano y nunca lastimes a las aves ni toques un nido.",
+  "heroAlt": "Piscina azul oscuro de forma libre con una cerca de madera atrás",
+  "quickAnswer": "No les des comida, limita el paso fácil del pasto al agua y haz la piscina menos cómoda con una barrera, una cubierta o movimiento. La mayoría de los patos y gansos están protegidos por la ley federal, así que no los atrapes, no los lastimes ni molestes un nido. Si dejan excremento, cierra la piscina y desinfecta el agua antes de que alguien nade.",
+  "sections": [
+    {
+      "heading": "Por qué los patos eligen una piscina",
+      "paragraphs": [
+        "Una piscina tranquila junto al pasto les ofrece agua, comida y una buena vista de cualquier peligro. Si además alguien les deja comida, tienen todas las razones para volver."
+      ]
+    },
+    {
+      "heading": "Qué hacer para alejarlos",
+      "paragraphs": [
+        "El CDC sugiere quitar lo que los atrae y cerrarles el paso."
+      ],
+      "bullets": [
+        "No les des comida a los patos ni a los gansos, y pide a los vecinos que tampoco lo hagan.",
+        "Pon una cerca o un seto entre el pasto y la piscina. A estas aves les gusta entrar y salir caminando.",
+        "Donde puedas, reduce el pasto abierto justo al lado del agua.",
+        "Mantén lejos de la piscina a los patos o gansos domésticos, porque pueden atraer a los silvestres.",
+        "Quita los comederos de aves y poda las ramas sobre el agua para alejar también a otras aves."
+      ]
+    },
+    {
+      "heading": "Trucos que prueba la gente",
+      "paragraphs": [
+        "Los flotadores, los objetos brillantes, el agua en movimiento y los depredadores de juguete pueden servir un tiempo. No hemos encontrado buena evidencia de que alguno siga funcionando, porque las aves se acostumbran a lo que nunca cambia. Si los usas, muévelos seguido. Una cubierta de seguridad bien ajustada es una barrera más fuerte cuando la piscina no se usa."
+      ]
+    },
+    {
+      "heading": "Quédate del lado de la ley",
+      "paragraphs": [
+        "La mayoría de las aves en Estados Unidos están protegidas por la ley federal de aves migratorias (Migratory Bird Treaty Act) y por leyes estatales. No las atrapes ni las lastimes, y no muevas huevos ni un nido. Si ya anidaron, comunícate con Texas Parks and Wildlife o con el U.S. Fish and Wildlife Service y pregunta qué está permitido."
+      ]
+    },
+    {
+      "heading": "Cómo limpiar el excremento de pato",
+      "paragraphs": [
+        "El excremento puede llevar gérmenes como Salmonella y E. coli. Una piscina bien clorada mata la mayoría en minutos. Los pasos del CDC son:"
+      ],
+      "bullets": [
+        "Cierra la piscina y ponte guantes desechables.",
+        "Saca el excremento con una red. No lo aspires.",
+        "Limpia la red, quítate los guantes y lávate las manos con jabón.",
+        "Lleva el cloro libre a 2 ppm y el pH a 7.5 o menos, con el agua a 77°F o más, y mantenlo así 30 minutos.",
+        "Asegúrate de que el sistema de filtración esté funcionando."
+      ]
+    },
+    {
+      "heading": "Cuándo llamar a un profesional",
+      "paragraphs": [
+        [
+          "Llámanos si el excremento es frecuente, si el agua se puso turbia o verde, o si el cloro no se mantiene. Podemos ",
+          {
+            "label": "recuperar una piscina verde",
+            "href": "/es/services/pool-restore/"
+          },
+          " y organizar un ",
+          {
+            "label": "cuidado regular",
+            "href": "/es/services/pool-maintenance/"
+          },
+          ". Para las aves en sí, llama a un profesional de fauna silvestre con licencia."
+        ]
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Es seguro nadar después de que hubo patos en la piscina?",
+      "a": "Espera hasta que hayas sacado el excremento y mantenido durante 30 minutos el cloro y el pH en los niveles que recomienda el CDC."
+    },
+    {
+      "q": "¿El cloro les hace daño a los patos?",
+      "a": "No hemos encontrado información sólida sobre visitas cortas. Lo más seguro es alejarlos temprano y mantener la piscina bien balanceada para la gente."
+    }
+  ]
+}

@@ -1,8 +1,9 @@
 ---
 import StripNav from "../components/StripNav.astro";
+import { localize, type Lang } from "../lib/i18n";
 
 interface Props {
-  lang?: "en" | "es";
+  lang?: Lang;
 }
 
 const { lang = "en" } = Astro.props;
@@ -30,7 +31,7 @@ const photos = [
   <StripNav target="photo-strip" count={photos.length} lang={lang} overlay />
   </div>
   <p class="wrap mt-6">
-    <a href="/gallery/" data-track-event="gallery_click" data-track-location="gallery_section" class="link">
+    <a href={localize("/gallery/", lang)} data-track-event="gallery_click" data-track-location="gallery_section" class="link">
       {isEs ? "Ver todas las fotos" : "See all the photos"}
     </a>
   </p>

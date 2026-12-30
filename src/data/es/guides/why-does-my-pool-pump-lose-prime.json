@@ -1,0 +1,107 @@
+{
+  "title": "¿Por qué la bomba de mi piscina pierde el cebado?",
+  "metaTitle": "¿Por qué la bomba de mi piscina pierde el cebado? | M&T Pool Service",
+  "metaDescription": "¿La bomba pierde el cebado? Las causas comunes son poca agua, una canasta sucia o aire que entra por la tapa. Aprende qué revisar y cuándo apagarla.",
+  "summary": "Una bomba pierde el cebado cuando le entra aire o no le llega el agua. Empieza por las revisiones simples y seguras.",
+  "heroAlt": "Piscina curva y clara de patio junto a un spa elevado",
+  "quickAnswer": "Una bomba pierde el cebado cuando jala aire o no recibe suficiente agua. Lo primero que hay que revisar es si el nivel de la piscina está bajo, si está llena la canasta del skimmer o de la bomba, o si la tapa no sella. Si la bomba estuvo trabajando sin agua, apágala y déjala enfriar por completo antes de que alguien la abra, porque el agua atrapada puede quemar.",
+  "sections": [
+    {
+      "heading": "Antes de tocar la bomba",
+      "paragraphs": [
+        "Pentair advierte que no se abra la trampa de la canasta de una bomba que no cebó o que trabajó sin agua, porque adentro puede acumularse presión y agua hirviendo. Apágala y no la toques hasta que la carcasa esté fría.",
+        "Para cualquier revisión en la que haya que abrir la tapa, corta la bomba en el breaker, suelta la presión del sistema y sigue el manual de tu bomba. Apagarla solo en el teclado no basta, porque un timer puede volver a prenderla."
+      ]
+    },
+    {
+      "heading": "¿Qué significa perder el cebado?",
+      "paragraphs": [
+        "Una bomba de piscina necesita un flujo constante de agua para seguir jalando más. Cuando el aire toma el lugar de esa agua, el flujo baja o se detiene. Puedes ver que baja el agua dentro de la tapa transparente, burbujas en las boquillas de retorno o un error en la pantalla de la bomba."
+      ]
+    },
+    {
+      "heading": "Las causas más comunes",
+      "paragraphs": [
+        "Estas aparecen en la tabla de problemas del propio fabricante."
+      ],
+      "subsections": [
+        {
+          "heading": "Poca agua en la piscina",
+          "paragraphs": [
+            "Si el nivel baja de la boca del skimmer, la bomba jala aire. Pista: oyes que el skimmer sorbe. Es común después de una semana seca y calurosa."
+          ]
+        },
+        {
+          "heading": "Una canasta llena",
+          "paragraphs": [
+            "Las hojas en la canasta del skimmer o de la bomba ahogan el flujo. Pista: empezó después de viento o de una tormenta."
+          ]
+        },
+        {
+          "heading": "Aire que entra por la tapa",
+          "paragraphs": [
+            "El empaque de goma debajo de la tapa puede estar sucio, seco, fuera de lugar o gastado. Pista: ves burbujas debajo de la tapa mientras la bomba trabaja."
+          ]
+        },
+        {
+          "heading": "Una entrada de aire en la tubería de succión o en una válvula",
+          "paragraphs": [
+            "El aire puede entrar antes de la bomba sin que gotee agua. Pista: la tapa y las canastas están bien, pero siguen las burbujas."
+          ]
+        },
+        {
+          "heading": "Un bloqueo",
+          "paragraphs": [
+            "La basura puede atorarse en la línea o en la parte de la bomba que mueve el agua. Pista: las canastas están limpias, pero el flujo sigue débil."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Lo que puedes revisar tú",
+      "paragraphs": [
+        "Para casi todo esto basta con mirar."
+      ],
+      "bullets": [
+        "¿El agua llega más o menos a la mitad de la boca del skimmer?",
+        "¿La canasta del skimmer está libre y la compuerta se mueve bien?",
+        "Con la bomba apagada y ya segura para abrir, ¿la canasta está limpia y el empaque de la tapa está limpio y en su lugar?",
+        "¿Las válvulas están en su posición de siempre?"
+      ]
+    },
+    {
+      "heading": "Cómo prevenirlo",
+      "paragraphs": [
+        "Mantén el agua en su nivel y mira la canasta de la bomba al menos una vez por semana, como recomienda Pentair para sus bombas IntelliFlo. Revísala más seguido cuando los árboles sueltan hojas."
+      ]
+    },
+    {
+      "heading": "Cuándo llamar a un profesional",
+      "paragraphs": [
+        [
+          "Apaga la bomba y llama si no mantiene el cebado después de estas revisiones, si está caliente o si oyes que raspa. Trabajar en seco puede dañar el sello. Nuestra ",
+          {
+            "label": "revisión del sistema",
+            "href": "/es/services/pool-repair/"
+          },
+          " puede encontrar entradas de aire y bloqueos. Si la bomba también hace ruido o gotea, mira nuestra ",
+          {
+            "label": "guía de problemas de la bomba",
+            "href": "/es/guides/pool-pump-repair-vs-replace-variable-speed-texas/"
+          },
+          "."
+        ]
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Es seguro dejar la bomba prendida sin cebado?",
+      "a": "No. Trabajar sin agua puede sobrecalentar la bomba y dañar su sello. Apágala."
+    },
+    {
+      "q": "¿Por qué la bomba pierde el cebado solo en la noche?",
+      "a": "Puede que entre aire poco a poco mientras la bomba está apagada, y el agua se regrese hacia la piscina. Un técnico puede revisar la tapa, las válvulas y la línea de succión."
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "title": "¿El sol destruye el cloro de la piscina?",
+  "metaTitle": "¿El sol destruye el cloro de la piscina? | M&T Pool Service",
+  "metaDescription": "Sí. El sol fuerte puede quitar cerca de un tercio del cloro sin protección en una hora. Mira cómo ayuda el estabilizador y por qué demasiado no conviene.",
+  "summary": "La luz del sol descompone rápido el cloro sin protección. El estabilizador frena la pérdida, pero más no es mejor.",
+  "heroAlt": "Piscina clara de patio a pleno sol bajo un cielo azul",
+  "quickAnswer": "Sí. En una piscina al aire libre sin estabilizador, el sol fuerte puede destruir cerca del 35% del cloro libre en una hora. Con unas 30 ppm de estabilizador (ácido cianúrico), la pérdida baja a cerca del 3%. Subir mucho más agrega poca protección y hace que el cloro tarde más en matar gérmenes, así que el estabilizador se mide, no se adivina.",
+  "sections": [
+    {
+      "heading": "Qué le hace el sol al cloro",
+      "paragraphs": [
+        "La luz ultravioleta rompe el cloro libre, y lo que queda ya no desinfecta el agua. Por eso una piscina puede salir bien en la mañana y baja al final de la tarde, aunque nadie haya nadado.",
+        "Solo afecta al agua al aire libre. El vidrio y la mayoría de los plásticos bloquean esa luz, así que una piscina techada no pierde cloro de esta forma."
+      ]
+    },
+    {
+      "heading": "Cómo cambia los números el estabilizador",
+      "paragraphs": [
+        "NSW Health, una agencia de salud pública de Australia, publica estas estimaciones para una hora de sol fuerte:"
+      ],
+      "bullets": [
+        "Sin estabilizador: se pierde cerca del 35% del cloro.",
+        "10 ppm de estabilizador: se pierde cerca del 12%.",
+        "20 ppm: se pierde cerca del 5%.",
+        "30 ppm: se pierde cerca del 3%.",
+        "40 ppm: se pierde cerca del 2%, y de ahí en adelante ayuda poco."
+      ]
+    },
+    {
+      "heading": "Por qué más estabilizador no es mejor",
+      "paragraphs": [
+        "El estabilizador retiene el cloro. Eso lo protege del sol, pero también lo hace más lento como desinfectante. Por eso el CDC recomienda al menos 2 ppm de cloro libre en piscinas que usan estabilizador, frente a al menos 1 ppm en las que no lo usan.",
+        "Además, el nivel va subiendo poco a poco. El dicloro y el tricloro, los químicos de muchas tabletas y de algunos productos granulados, contienen estabilizador. El cloro se gasta, pero el estabilizador se queda. Lo que lo baja es el agua que salpica hacia afuera, el retrolavado y cambiar agua."
+      ]
+    },
+    {
+      "heading": "Qué puedes hacer",
+      "paragraphs": [
+        "Unos cuantos hábitos hacen más fácil manejar la pérdida por el sol."
+      ],
+      "bullets": [
+        "Prueba a distintas horas. Una lectura en la mañana y otra al final de la tarde muestran cuánto pierde tu piscina en un día.",
+        "Averigua tu nivel de estabilizador antes de agregar más, y revísalo de nuevo durante la temporada si usas tabletas.",
+        "Lee las etiquetas. Las palabras dichlor, trichlor o cyanuric acid significan que el producto agrega estabilizador.",
+        "No le pongas estabilizador a un jacuzzi. El CDC recomienda no hacerlo."
+      ]
+    },
+    {
+      "heading": "Cuándo llamar a un profesional",
+      "paragraphs": [
+        [
+          "Si el cloro desaparece todos los días, o sale normal mientras el agua sigue opaca, vale la pena revisar el estabilizador. Probamos y ajustamos todo el balance en nuestras ",
+          {
+            "label": "visitas de mantenimiento semanal",
+            "href": "/es/services/pool-maintenance/"
+          },
+          ". Las piscinas de sal también pierden cloro por el sol, como explicamos en nuestra ",
+          {
+            "label": "comparación entre sal y cloro",
+            "href": "/es/guides/saltwater-vs-chlorine-pool-houston-tx/"
+          },
+          "."
+        ]
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Debo agregar el cloro al anochecer?",
+      "a": "Agregarlo después del sol más fuerte le da más tiempo para trabajar antes de que la luz ultravioleta empiece a descomponerlo. Sigue siempre la etiqueta del producto para saber cómo y cuándo agregarlo."
+    },
+    {
+      "q": "¿Cómo bajo el estabilizador?",
+      "a": "Lo normal es cambiar parte del agua, porque el estabilizador no se gasta como el cloro. Pregunta primero a un profesional: bajar el nivel del agua tiene riesgos y las ciudades tienen reglas sobre a dónde puede ir el agua."
+    }
+  ]
+}

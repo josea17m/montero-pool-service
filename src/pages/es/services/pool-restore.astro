@@ -1,0 +1,103 @@
+---
+import ServicePage from "../../../components/ServicePage.astro";
+import BeforeAfter from "../../../components/BeforeAfter.astro";
+import { SITE, AREAS } from "../../../data/site";
+
+const steps = [
+  {
+    title: "Evaluación y plan contra las algas",
+    desc: "Revisamos el agua, el plaster y el equipo para decidir qué es más seguro y conviene más: recuperarla con químicos o vaciarla y hacer un lavado ácido.",
+  },
+  {
+    title: "Lavado ácido y manchas",
+    desc: "Cuando hace falta, vaciamos la piscina de forma segura y aplicamos un lavado ácido controlado para quitar manchas de algas, sarro de calcio y decoloración por minerales.",
+  },
+  {
+    title: "Limpieza de azulejo y reparación de plaster",
+    desc: "Quitamos el sarro del azulejo en la línea del agua y arreglamos defectos menores del plaster o la lechada que falta para dejar un acabado limpio.",
+  },
+  {
+    title: "Choque fuerte y limpieza del filtro",
+    desc: "Aplicamos una cloración alta y dirigida, cepillamos bien las paredes, aspiramos la basura y lavamos a fondo el filtro para sacar las algas muertas del sistema.",
+  },
+  {
+    title: "Balance del agua y arranque",
+    desc: "En visitas de seguimiento ajustamos el pH, la alcalinidad, el estabilizador y la dureza de calcio para que tu piscina recuperada siga cristalina.",
+  },
+];
+
+const faqs = [
+  {
+    q: "¿Cuánto tarda recuperar una piscina verde?",
+    a: "La mayoría tarda de 3 a 7 días, según cuántas algas haya, la basura en el fondo y el estado del filtro. Volvemos a cepillar, aspirar y limpiar el filtro hasta que el agua esté clara.",
+  },
+  {
+    q: "¿Hay que vaciar y lavar con ácido todas las piscinas verdes?",
+    a: "No siempre. Muchas se recuperan con químicos sin vaciarlas, y eso es más seguro en Houston, donde el agua del subsuelo está alta. Primero evaluamos tu piscina y solo recomendamos vaciarla y hacer lavado ácido cuando las manchas o la acumulación extrema lo piden.",
+  },
+  {
+    q: "¿Puedo ver resultados reales de antes y después?",
+    a: "Sí. En nuestra página de fotos hay transformaciones reales de piscinas verdes que hicimos para casas de Richmond y Greater Houston.",
+  },
+];
+
+const breadcrumbs = [
+  { name: "Inicio", url: "/es/" },
+  { name: "Recuperación de piscinas verdes y restauración", url: "/es/services/pool-restore/" },
+];
+
+const serviceSchema = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  inLanguage: "es-US",
+  name: "Recuperación de piscinas verdes y restauración",
+  serviceType: "Recuperación de piscinas con algas y lavado ácido",
+  provider: { "@id": `${SITE.url}/#business` },
+  areaServed: AREAS.map((a) => `${a.city}, ${a.state}`),
+  description:
+    "Recuperación de piscinas verdes con algas, lavado ácido, limpieza de azulejo y restauración de plaster en Richmond, Katy, Sugar Land, Fulshear y Houston, TX.",
+};
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((item) => ({
+    "@type": "Question",
+    name: item.q,
+    acceptedAnswer: { "@type": "Answer", text: item.a },
+  })),
+};
+---
+
+<ServicePage
+  lang="es"
+  slug="pool-restore"
+  metaTitle="Recuperación de Piscinas Verdes y Lavado Ácido en Houston y Richmond, TX | M&T Pool Service"
+  metaDescription="Recuperación rápida de piscinas y albercas verdes, lavado ácido y limpieza de azulejo en Richmond, Katy, Sugar Land, Fulshear y Houston, TX. Llama al (321) 404-9902."
+  schemas={[serviceSchema, faqSchema]}
+  breadcrumbs={breadcrumbs}
+  crumb="Recuperación de piscinas verdes"
+  title="Recuperación de piscinas verdes y restauración"
+  lead="Verde como pantano, manchada o abandonada demasiado tiempo: devolvemos el agua clara y balanceada a piscinas y albercas de Richmond, Katy, Sugar Land, Fulshear y Houston."
+  image={{ src: "/photos/waterline-tile.webp", alt: "Agua clara de piscina junto a una pared de azulejo mosaico azul", width: 1000, height: 1000 }}
+  stepsTitle="Cómo la recuperamos"
+  stepsIntro="Pudo ser una tormenta, una bomba que dejó de funcionar o una casa vacía. Primero vemos el agua, el plaster y el equipo, y luego elegimos el camino más suave que funcione."
+  steps={steps}
+  areasPrefix="Piscinas verdes en "
+  faqTitle="Preguntas sobre piscinas verdes"
+  faqs={faqs}
+  cta={{ title: "¿Tu piscina está verde o descuidada?", text: "Mándanos una foto o vamos a verla. La evaluación es gratis.", quoteLabel: "Evaluación gratis" }}
+>
+  <section class="band bg-pool-deep text-white on-dark">
+    <div class="wrap grid lg:grid-cols-[1fr_1.35fr] gap-12 lg:gap-16 items-center">
+      <div>
+        <h2 class="title-lg !text-white">Dos piscinas que recuperamos</h2>
+        <p class="lead mt-5 max-w-[30em]">Desliza cada foto para comparar. Hay más trabajos nuestros en la <a href="/es/gallery/" data-track-event="gallery_click" data-track-location="service_restore" class="link">galería de fotos</a>.</p>
+      </div>
+      <div class="grid sm:grid-cols-2 gap-5">
+        <BeforeAfter lang="es" before="/photos/screened-pool-before.webp" after="/photos/screened-pool-after.webp" beforeAlt="Piscina y spa con malla, llenos de algas verde oscuro" afterAlt="La misma piscina con agua azul y clara" />
+        <BeforeAfter lang="es" before="/photos/fenced-pool-before.webp" after="/photos/fenced-pool-after.webp" beforeAlt="Piscina verde brillante junto a una cerca de madera" afterAlt="La misma piscina, limpia y azul" />
+      </div>
+    </div>
+  </section>
+</ServicePage>

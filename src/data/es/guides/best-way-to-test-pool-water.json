@@ -1,0 +1,75 @@
+{
+  "title": "¿Cuál es la mejor forma de probar el agua de la piscina?",
+  "metaTitle": "¿Cuál es la mejor forma de probar el agua de la piscina? | M&T Pool Service",
+  "metaDescription": "El CDC dice que un kit DPD es más preciso que las tiras. Aprende qué probar, cada cuánto, los errores comunes y por qué un cero puede ser falso.",
+  "summary": "Un kit DPD da la lectura más confiable en casa. También importa cómo tomas y guardas la prueba.",
+  "heroAlt": "Entrada baja de una piscina clara de patio con mucho sol",
+  "quickAnswer": "Para probar en casa, el CDC recomienda un kit DPD para cloro y pH porque es más preciso que las tiras. Las tiras siguen siendo útiles para una revisión rápida. Prueba al menos dos veces al día, más seguido cuando nada mucha gente, y sigue las instrucciones de tu kit.",
+  "sections": [
+    {
+      "heading": "Kit DPD o tiras de prueba",
+      "paragraphs": [
+        "Un kit DPD usa gotas, polvo o tabletas que pintan de rosa una muestra de agua. Tú comparas el color, o un lector digital lo hace por ti. Las tiras cambian de color al mojarlas y son más rápidas, pero menos precisas.",
+        "Cualquier prueba que sí vas a hacer es mejor que una que se queda en el cajón. Una mezcla sensata es una tira para ver rápido y un kit DPD antes de ajustar algo."
+      ]
+    },
+    {
+      "heading": "Qué probar y qué rangos conocer",
+      "paragraphs": [
+        "Primero van el cloro libre y el pH, porque protegen a los nadadores día a día. El CDC recomienda:"
+      ],
+      "bullets": [
+        "Cloro libre: al menos 1 ppm en piscinas, o al menos 2 ppm si usas estabilizador o productos que lo contienen.",
+        "Jacuzzis: al menos 3 ppm de cloro libre.",
+        "pH: entre 7.0 y 7.8.",
+        "La alcalinidad total, la dureza de calcio y el estabilizador cambian más despacio. Revísalos durante la temporada y siempre que algo se vea raro."
+      ]
+    },
+    {
+      "heading": "Errores comunes al probar",
+      "paragraphs": [
+        "Muchos resultados confusos vienen de la muestra o de los reactivos, no de la piscina."
+      ],
+      "bullets": [
+        "Tomar la muestra junto a una boquilla de retorno o justo después de agregar un producto. Toma el agua de un punto que represente a toda la piscina, como indique tu kit.",
+        "Usar reactivos viejos. Un departamento de salud de condado sugiere cambiarlos al empezar cada año.",
+        "Dejar el kit en un garaje caliente o al sol. Guárdalo como diga el empaque.",
+        "Leer el color tarde o con poca luz."
+      ]
+    },
+    {
+      "heading": "Cuando un cero está equivocado",
+      "paragraphs": [
+        "Más de 10 ppm de cloro pueden decolorar la prueba, y entonces sale baja o hasta en cero. Una pista es un destello de color que desaparece. No agregues más cloro hasta revisar otra vez. Las instrucciones de tu kit pueden explicar cómo diluir la muestra."
+      ]
+    },
+    {
+      "heading": "Cuándo llamar a un profesional",
+      "paragraphs": [
+        [
+          "Si dos pruebas no coinciden, o los números se ven bien y el agua no, ayuda tener una segunda lectura. Probamos el agua en cada ",
+          {
+            "label": "visita de mantenimiento",
+            "href": "/es/services/pool-maintenance/"
+          },
+          ", y nuestra guía sobre ",
+          {
+            "label": "el pH que sigue subiendo",
+            "href": "/es/guides/why-pool-ph-keeps-rising/"
+          },
+          " puede ayudarte si ese es el número que no deja de moverse."
+        ]
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿El servicio semanal reemplaza mis propias pruebas?",
+      "a": "No. Una visita semanal balancea el agua y detecta problemas, pero el cloro y el pH siguen cambiando entre visitas. El CDC deja las pruebas regulares a cargo del dueño de la piscina."
+    },
+    {
+      "q": "¿Qué marca de kit es la mejor?",
+      "a": "No hemos encontrado evidencia independiente de que una marca sea la mejor. Busca una prueba DPD para cloro, revisa la fecha de vencimiento y sigue las instrucciones."
+    }
+  ]
+}

@@ -1,16 +1,18 @@
 ---
 import { AREAS } from "../data/site";
+import { localize, type Lang } from "../lib/i18n";
 
 interface Props {
   prefix?: string;
   exclude?: string;
+  lang?: Lang;
 }
 
-const { prefix = "", exclude } = Astro.props;
+const { prefix = "", exclude, lang = "en" } = Astro.props;
 ---
 
 <ul class="flex flex-wrap gap-x-6 gap-y-2">
   {AREAS.filter((area) => area.slug !== exclude).map((area) => (
-    <li><a href={area.href} class="link">{prefix}{area.city}, {area.state}</a></li>
+    <li><a href={localize(area.href, lang)} class="link">{prefix}{area.city}, {area.state}</a></li>
   ))}
 </ul>

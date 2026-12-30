@@ -1,19 +1,16 @@
 ---
-import { SITE, AREAS, SERVICES } from "../data/site";
+import { SITE, AREAS } from "../data/site";
+import { getServices } from "../data/localized";
+import { localize, type Lang } from "../lib/i18n";
 
 interface Props {
-  lang?: "en" | "es";
+  lang?: Lang;
+  /** This page in the other language */
+  switchHref: string;
 }
 
-const { lang = "en" } = Astro.props;
+const { lang = "en", switchHref } = Astro.props;
 const isEs = lang === "es";
-
-const serviceNamesEs: Record<string, string> = {
-  "pool-maintenance": "Mantenimiento semanal",
-  "filter-cleaning": "Limpieza de filtros",
-  "pool-restore": "Recuperación de albercas verdes",
-  "pool-repair": "Revisión del sistema",
-};
 
 const profiles = [
   { name: "Google Maps", href: SITE.googleMapsUrl, event: "google_maps_click" },
@@ -48,16 +45,16 @@ const profiles = [
       <div>
         <h2 class="foot-title">{isEs ? "Servicios" : "Services"}</h2>
         <ul class="foot-list">
-          {SERVICES.map((service) => (
+          {getServices(lang).map((service) => (
             <li>
               <a href={service.href} data-track-event="service_click" data-track-location="footer" data-track-service={service.slug} class="foot-link">
-                {isEs ? serviceNamesEs[service.slug] : service.shortName}
+                {service.shortName}
               </a>
             </li>
           ))}
-          <li><a href="/pricing/" data-track-event="pricing_click" data-track-location="footer" class="foot-link">{isEs ? "Planes de servicio" : "Service plans"}</a></li>
-          <li><a href="/gallery/" data-track-event="gallery_click" data-track-location="footer" class="foot-link">{isEs ? "Fotos: antes y después" : "Before and after photos"}</a></li>
-          <li><a href="/guides/" data-track-event="guides_click" data-track-location="footer" class="foot-link">{isEs ? "Consejos para tu piscina" : "Houston pool tips"}</a></li>
+          <li><a href={localize("/pricing/", lang)} data-track-event="pricing_click" data-track-location="footer" class="foot-link">{isEs ? "Planes de servicio" : "Service plans"}</a></li>
+          <li><a href={localize("/gallery/", lang)} data-track-event="gallery_click" data-track-location="footer" class="foot-link">{isEs ? "Fotos: antes y después" : "Before and after photos"}</a></li>
+          <li><a href={localize("/guides/", lang)} data-track-event="guides_click" data-track-location="footer" class="foot-link">{isEs ? "Consejos para tu piscina" : "Houston pool tips"}</a></li>
         </ul>
       </div>
 
@@ -65,7 +62,7 @@ const profiles = [
         <h2 class="foot-title">{isEs ? "Dónde trabajamos" : "Where we work"}</h2>
         <ul class="foot-list">
           {AREAS.map((area) => (
-            <li><a href={area.href} data-track-event="area_click" data-track-location="footer" class="foot-link">{area.city}, {area.state}</a></li>
+            <li><a href={localize(area.href, lang)} data-track-event="area_click" data-track-location="footer" class="foot-link">{area.city}, {area.state}</a></li>
           ))}
         </ul>
       </div>
@@ -84,8 +81,8 @@ const profiles = [
     <div class="mt-14 pt-6 border-t border-white/25 flex flex-wrap justify-between gap-x-8 gap-y-3 text-[0.95rem] text-[#D3DEEE]">
       <p>© {new Date().getFullYear()} {SITE.name}. {isEs ? "Todos los derechos reservados." : "All rights reserved."}</p>
       <p class="flex gap-6">
-        <a href="/privacy-policy/" class="foot-link">{isEs ? "Privacidad" : "Privacy policy"}</a>
-        <a href={isEs ? "/" : "/es/"} hreflang={isEs ? "en-US" : "es-US"} lang={isEs ? "en" : "es"} class="foot-link">{isEs ? "English" : "Español"}</a>
+        <a href={localize("/privacy-policy/", lang)} class="foot-link">{isEs ? "Privacidad" : "Privacy policy"}</a>
+        <a href={switchHref} hreflang={isEs ? "en-US" : "es-US"} lang={isEs ? "en" : "es"} class="foot-link">{isEs ? "English" : "Español"}</a>
       </p>
     </div>
   </div>

@@ -1,0 +1,190 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import PageHero from "../PageHero.astro";
+import CtaBand from "../CtaBand.astro";
+import Faq from "../Faq.astro";
+import AreaLinks from "../AreaLinks.astro";
+import Icon from "../Icon.astro";
+import { SITE, AREAS, type AreaItem } from "../../data/site";
+import { getServices } from "../../data/localized";
+import { localize, type Lang } from "../../lib/i18n";
+
+interface Props {
+  area: AreaItem;
+  lang?: Lang;
+}
+
+const { area, lang = "en" } = Astro.props;
+const place = `${area.city}, ${area.state}`;
+
+const t =
+  lang === "es"
+    ? {
+        home: "Inicio",
+        areas: "Zonas",
+        schemaName: `Servicio y limpieza de piscinas en ${place}`,
+        schemaType: "Mantenimiento de piscinas, limpieza de filtros y revisión del sistema",
+        title: `Servicio y limpieza de piscinas en ${place}`,
+        photoAlt: "Piscina de patio que cuida M&T Pool Service en Greater Houston",
+        quote: "Cotización gratis",
+        about: `Tu empresa familiar de piscinas en ${area.city}`,
+        whatsapp: "Escríbenos por WhatsApp",
+        maps: "Ver en Google Maps",
+        hoods: `Vecindarios que visitamos en ${area.city}`,
+        zips: "Códigos postales",
+        services: `Lo que hacemos por las piscinas de ${area.city}`,
+        questions: `Preguntas sobre piscinas en ${area.city}`,
+        nearby: "Cerca de ti",
+        ctaTitle: `¿Necesitas ayuda con tu piscina en ${area.city}?`,
+        ctaText: "Llama, manda un mensaje o pide tu cotización en línea. Contestamos el mismo día.",
+      }
+    : {
+        home: "Home",
+        areas: "Neighborhoods",
+        schemaName: `Pool Service & Cleaning in ${place}`,
+        schemaType: "Swimming Pool Maintenance, Filter Cleaning & System Checks",
+        title: `Pool service & cleaning in ${place}`,
+        photoAlt: "Backyard pool maintained by M&T Pool Service in the Greater Houston area",
+        quote: "Get a free quote",
+        about: `Your family-owned pool company in ${area.city}`,
+        whatsapp: "Message us on WhatsApp",
+        maps: "See us on Google Maps",
+        hoods: `Neighborhoods we visit in ${area.city}`,
+        zips: "ZIP codes",
+        services: `What we do for ${area.city} pools`,
+        questions: `${area.city} pool questions`,
+        nearby: "Nearby",
+        ctaTitle: `Need a hand with your pool in ${area.city}?`,
+        ctaText: "Call, text or ask for a quote online. We answer the same day.",
+      };
+
+// A different backyard on each city page.
+const HERO_PHOTOS = [
+  { src: "/photos/backyard-cedar-fence.webp", width: 900, height: 1600, position: "50% 25%" },
+  { src: "/pool5.webp", width: 540, height: 960, position: "50% 60%" },
+  { src: "/pool8.webp", width: 540, height: 960, position: "50% 45%" },
+  { src: "/pool6.webp", width: 540, height: 960, position: "50% 45%" },
+  { src: "/pool3.webp", width: 540, height: 960, position: "50% 45%" },
+  { src: "/photos/backyard-shade-trees.webp", width: 900, height: 1600, position: "50% 50%" },
+  { src: "/pool9.webp", width: 540, height: 960, position: "50% 35%" },
+  { src: "/pool4.webp", width: 540, height: 960, position: "50% 35%" },
+];
+const photo = HERO_PHOTOS[AREAS.findIndex((a) => a.slug === area.slug) % HERO_PHOTOS.length];
+
+const breadcrumbs = [
+  { name: t.home, url: localize("/", lang) },
+  { name: place, url: area.href },
+];
+
+const areaServiceSchema = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  name: t.schemaName,
+  serviceType: t.schemaType,
+  provider: { "@id": `${SITE.url}/#business` },
+  areaServed: {
+    "@type": "City",
+    name: place,
+    containedInPlace: {
+      "@type": "State",
+      name: "Texas",
+    },
+  },
+  description: area.metaDescription,
+};
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: area.faqs.map((item) => ({
+    "@type": "Question",
+    name: item.q,
+    acceptedAnswer: {
+      "@type": "Answer",
+      text: item.a,
+    },
+  })),
+};
+---
+
+<Layout
+  lang={lang}
+  title={area.title}
+  description={area.metaDescription}
+  breadcrumbs={breadcrumbs}
+  extraSchemas={[areaServiceSchema, faqSchema]}
+  preloadHeroImage={photo.src}
+>
+  <main>
+    <PageHero
+      lang={lang}
+      title={t.title}
+      lead={area.heroSubtitle}
+      image={{ ...photo, alt: t.photoAlt }}
+      crumbs={[{ name: t.home, href: localize("/", lang) }, { name: t.areas, href: localize("/#service-areas", lang) }, { name: place }]}
+    >
+      <div class="mt-8 flex flex-col sm:flex-row flex-wrap gap-3">
+        <a href={localize("/#contact-us", lang)} data-track-event="quote_click" data-track-location={`area_${area.slug}`} class="btn btn-ink">{t.quote}</a>
+        <a href={SITE.phoneHref} data-track-event="call_click" data-track-location={`area_${area.slug}`} class="btn btn-line"><Icon name="phone" />{SITE.phoneDisplay}</a>
+      </div>
+    </PageHero>
+
+    <section class="band bg-white">
+      <div class="wrap grid lg:grid-cols-[1.4fr_1fr] gap-12 lg:gap-20">
+        <div>
+          <h2 class="title-lg">{t.about}</h2>
+          <div class="mt-6 space-y-4 max-w-[62ch]">
+            <p>{area.localIntro}</p>
+            <p>{area.climateNote}</p>
+          </div>
+          <p class="mt-7 flex flex-wrap gap-x-7 gap-y-3">
+            <a href={SITE.whatsappHref} target="_blank" rel="noopener noreferrer" data-track-event="whatsapp_click" data-track-location={`area_${area.slug}`} class="link">{t.whatsapp}</a>
+            <a href={SITE.googleMapsUrl} target="_blank" rel="noopener noreferrer" data-track-event="google_maps_click" data-track-location={`area_${area.slug}`} class="link">{t.maps}</a>
+          </p>
+        </div>
+
+        <aside class="bg-sun rounded-xl p-7 md:p-9 text-ink self-start">
+          <h2 class="title-md">{t.hoods}</h2>
+          <ul class="mt-4">
+            {area.neighborhoods.map((hood) => <li class="py-2 border-b border-ink/25 font-semibold">{hood}</li>)}
+          </ul>
+          <p class="mt-5">{area.county}. {t.zips} {area.zips.join(", ")}.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="band bg-aqua">
+      <div class="wrap grid lg:grid-cols-[1fr_1.7fr] gap-10 lg:gap-16">
+        <h2 class="title-lg">{t.services}</h2>
+        <ul class="border-t-2 border-ink">
+          {getServices(lang).map((service) => (
+            <li class="py-5 border-b border-aqua-line">
+              <h3 class="title-md">
+                <a href={service.href} data-track-event="service_click" data-track-location={`area_${area.slug}`} data-track-service={service.slug} class="underline decoration-sun-deep decoration-[3px] underline-offset-[0.25em] hover:text-pool">{service.name}</a>
+              </h3>
+              <p class="mt-2">{service.description}</p>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+
+    <section class="band bg-white">
+      <div class="wrap grid lg:grid-cols-[1fr_1.7fr] gap-10 lg:gap-16">
+        <div>
+          <h2 class="title-lg">{t.questions}</h2>
+          <h3 class="mt-10 mb-3 font-bold text-[1.125rem]">{t.nearby}</h3>
+          <AreaLinks exclude={area.slug} lang={lang} />
+        </div>
+        <Faq items={area.faqs} />
+      </div>
+    </section>
+
+    <CtaBand
+      lang={lang}
+      title={t.ctaTitle}
+      text={t.ctaText}
+      location={`area_cta_${area.slug}`}
+    />
+  </main>
+</Layout>

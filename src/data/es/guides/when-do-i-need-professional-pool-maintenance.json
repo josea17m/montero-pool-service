@@ -1,0 +1,88 @@
+{
+  "title": "¿Cuándo necesito mantenimiento profesional para mi piscina?",
+  "metaTitle": "¿Cuándo necesito mantenimiento profesional para mi piscina? | M&T Pool Service",
+  "metaDescription": "No todos los dueños de piscina necesitan un servicio. Mira las señales de que ya es hora, qué puedes hacer tú y qué exige Houston a las piscinas de casa.",
+  "summary": "Necesitas ayuda cuando la piscina pide más tiempo, pruebas o conocimiento del equipo de lo que le puedes dar.",
+  "heroAlt": "Piscina clara y spa detrás de una casa moderna de dos pisos",
+  "quickAnswer": "Piensa en un mantenimiento profesional cuando no puedes probar y limpiar con regularidad, cuando el mismo problema regresa o cuando hay presión, gas o electricidad de por medio. Muchos dueños cuidan ellos mismos una piscina sana. Si el agua está verde o no ves el fondo, pide ayuda ya y que nadie entre.",
+  "sections": [
+    {
+      "heading": "Lo que toda piscina necesita, lo haga quien lo haga",
+      "paragraphs": [
+        "Antes de decidir, mira el trabajo en sí. Alguien tiene que:"
+      ],
+      "bullets": [
+        "Probar el cloro y el pH con regularidad, y ajustarlos.",
+        "Vaciar las canastas, sacar hojas, cepillar y aspirar.",
+        "Vigilar la presión del filtro y limpiarlo cuando haga falta.",
+        "Escuchar y mirar el equipo para notar problemas a tiempo.",
+        "Mantener el agua en su nivel y la bomba con un horario razonable."
+      ]
+    },
+    {
+      "heading": "Señales de que ya es hora de pedir ayuda",
+      "paragraphs": [
+        "Una de estas puede ser solo un mes ocupado. Varias juntas suelen decir que la piscina necesita más de lo que recibe."
+      ],
+      "bullets": [
+        "Adivinas las dosis de químicos o agregas productos sin probar.",
+        "Las algas o el agua turbia regresan después de cada tratamiento.",
+        "Viajas mucho o pasan semanas entre limpiezas.",
+        "El filtro, la bomba o el calentador se comporta distinto y no sabes por qué.",
+        "La piscina se volvió una tarea que nadie en casa quiere."
+      ]
+    },
+    {
+      "heading": "Lo que exige Houston a las piscinas residenciales",
+      "paragraphs": [
+        "Dentro de los límites de la ciudad de Houston, las piscinas de casa tienen un estándar mínimo. El código dice que el agua debe estar sin algas y tan clara que se vea un disco negro de ocho pulgadas en el piso, en el punto más hondo. Tampoco debe criar insectos ni oler mal. Otras ciudades tienen sus propias reglas, así que revisa las tuyas."
+      ]
+    },
+    {
+      "heading": "Lo que puedes seguir haciendo tú",
+      "paragraphs": [
+        "Pedir ayuda no es todo o nada. Muchos dueños vacían canastas y sacan hojas durante la semana, y dejan a un técnico la química, la limpieza del filtro y la revisión del equipo. Aun con servicio, el cloro y el pH cambian entre visitas, así que ten un kit de prueba en casa."
+      ]
+    },
+    {
+      "heading": "Trabajos que conviene dejar a un profesional",
+      "paragraphs": [
+        "Hay trabajos con riesgo real, tengas la experiencia que tengas."
+      ],
+      "bullets": [
+        "Abrir un filtro, a menos que sepas soltar la presión y seguir el manual.",
+        "Todo lo eléctrico, incluidas las luces de la piscina.",
+        "Reparar un calentador de gas.",
+        "Vaciar una piscina o limpiarla con ácido."
+      ]
+    },
+    {
+      "heading": "Cómo empezar",
+      "paragraphs": [
+        [
+          "Mándanos unas fotos de la piscina y del equipo, y cuéntanos qué haces ya tú. Te sugerimos un nivel de cuidado que te quede bien. Puedes comparar las opciones en nuestra ",
+          {
+            "label": "página de planes de servicio",
+            "href": "/es/pricing/"
+          },
+          " o leer qué incluye una ",
+          {
+            "label": "visita de mantenimiento",
+            "href": "/es/services/pool-maintenance/"
+          },
+          "."
+        ]
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Vale la pena el servicio profesional para una piscina pequeña?",
+      "a": "Depende de tu tiempo y de la piscina. Una piscina pequeña también necesita pruebas, y su química puede cambiar más rápido porque tiene menos agua."
+    },
+    {
+      "q": "¿Puedo empezar con una sola visita?",
+      "a": "Sí. Ofrecemos limpiezas únicas para piscinas claras y con mantenimiento. Una piscina verde o descuidada necesita primero otra evaluación."
+    }
+  ]
+}

@@ -11,6 +11,10 @@ interface Props {
 const { lang = "en" } = Astro.props;
 const isEs = lang === "es";
 
+const MONTHS_ES: Record<string, string> = { Apr: "abril de", Oct: "octubre de", Sep: "septiembre de" };
+const reviewDate = (date: string) =>
+  isEs ? date.replace(/^[A-Z][a-z]{2}/, (month) => MONTHS_ES[month] ?? month) : date;
+
 // Same flat initials-on-color avatars Google uses when a reviewer has no photo
 const AVATARS = ["#7B1FA2", "#00796B", "#C2185B", "#1967D2", "#5D4037", "#BF360C"];
 ---
@@ -40,7 +44,7 @@ const AVATARS = ["#7B1FA2", "#00796B", "#C2185B", "#1967D2", "#5D4037", "#BF360C
             <span class="avatar" style={`background:${AVATARS[i % AVATARS.length]}`} aria-hidden="true">{review.author[0]}</span>
             <div class="leading-snug min-w-0">
               <p class="font-semibold text-[#202124] truncate">{review.author}</p>
-              <p class="text-[0.875rem] text-[#5F6368]">{review.date}</p>
+              <p class="text-[0.875rem] text-[#5F6368]">{reviewDate(review.date)}</p>
             </div>
             <GoogleG class="w-5 h-5 ml-auto shrink-0" />
           </div>

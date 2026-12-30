@@ -1,0 +1,125 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import PageHero from "../PageHero.astro";
+import CtaBand from "../CtaBand.astro";
+import BeforeAfter from "../BeforeAfter.astro";
+
+import { localize, type Lang } from "../../lib/i18n";
+
+interface Props {
+  lang?: Lang;
+}
+
+const { lang = "en" } = Astro.props;
+
+const t =
+  lang === "es"
+    ? {
+        home: "Inicio",
+        gallery: "Fotos",
+        metaTitle: "Fotos de Piscinas: Mantenimiento y Antes y Después | Houston y Richmond, TX | M&T",
+        metaDescription:
+          "Fotos reales de antes y después: limpieza semanal, filtros y recuperación de piscinas y albercas verdes en Richmond, Katy, Sugar Land y Houston, TX.",
+        title: "Los patios que cuidamos",
+        lead: "Piscinas reales que cuidamos en Richmond, Katy, Sugar Land, Fulshear y Houston, fotografiadas con el teléfono mientras trabajamos.",
+        crumb: "Fotos",
+        greenTitle: "De verde a clara, la misma piscina",
+        greenText: "Algas, agua de tormenta o meses sin servicio. Desliza cada foto para ver el antes y el después.",
+        greenLink: "Cómo recuperamos una piscina verde",
+        screenedBefore: "Piscina y spa con malla, llenos de algas verde oscuro antes de la recuperación",
+        screenedAfter: "La misma piscina con agua azul y clara después de la recuperación",
+        fencedBefore: "Piscina verde brillante junto a una cerca de madera antes del tratamiento",
+        fencedAfter: "La misma piscina, limpia y azul después del tratamiento",
+        ctaTitle: "¿Quieres que la tuya se vea así?",
+        ctaText: "Cuidado semanal o un rescate de una sola vez: con gusto vamos a verla.",
+      }
+    : {
+        home: "Home",
+        gallery: "Gallery",
+        metaTitle: "Pool Service & Restoration Gallery | Houston & Richmond, TX | M&T Pool Service",
+        metaDescription:
+          "Real before-and-after photos of weekly pool cleaning, filter service, and green-to-clean restorations in Richmond, Katy, Sugar Land & Houston, TX.",
+        title: "Backyards we look after",
+        lead: "Real pools we care for around Richmond, Katy, Sugar Land, Fulshear and Houston, photographed on the job with a phone.",
+        crumb: "Photos",
+        greenTitle: "Green to clean, same pool",
+        greenText: "Algae, storm runoff or months without service. Slide across each photo to see the before and the after.",
+        greenLink: "How we bring a green pool back",
+        screenedBefore: "Screened-in pool and spa full of dark green algae before restoration",
+        screenedAfter: "The same screened-in pool with clear blue water after restoration",
+        fencedBefore: "Bright green pool beside a wooden fence before treatment",
+        fencedAfter: "The same fenced pool, clean and blue after treatment",
+        ctaTitle: "Want yours to look like this?",
+        ctaText: "Weekly care or a one-time rescue, we're happy to come take a look.",
+      };
+
+const poolPhotos = [
+  { src: "/photos/backyard-cedar-fence.webp", en: "Freeform pool with a flagstone deck, cedar fence and Texas star", es: "Piscina de forma libre con piso de piedra, cerca de cedro y estrella de Texas", width: 900, height: 1600 },
+  { src: "/pool3.webp", en: "Freeform pool with a stone waterfall beside a brick house", es: "Piscina de forma libre con cascada de piedra junto a una casa de ladrillo", width: 540, height: 960 },
+  { src: "/pool9.webp", en: "Screened-in pool and spa with clear blue water", es: "Piscina y spa con malla y agua azul clara", width: 540, height: 960 },
+  { src: "/photos/backyard-shade-trees.webp", en: "Rectangular pool under tall shade trees", es: "Piscina rectangular bajo árboles altos", width: 900, height: 1600 },
+  { src: "/pool5.webp", en: "Curved pool under a blue Texas sky", es: "Piscina curva bajo el cielo azul de Texas", width: 540, height: 960 },
+  { src: "/pool6.webp", en: "Pool with a tiled table, umbrella and pasture fence", es: "Piscina con mesa de azulejo, sombrilla y cerca de campo", width: 540, height: 960 },
+  { src: "/pool8.webp", en: "Beach-entry pool with palm trees", es: "Piscina con entrada tipo playa y palmeras", width: 540, height: 960 },
+  { src: "/pool4.webp", en: "Clear pool with a raised tiled spa", es: "Piscina clara con spa elevado de azulejo", width: 540, height: 960 },
+  { src: "/pool11.webp", en: "Clear water over pebble plaster at the edge of a pool", es: "Agua clara sobre un acabado de piedrita en la orilla de una piscina", width: 540, height: 960 },
+  { src: "/pool10.webp", en: "Sunlit pool water with floats and a trampoline behind", es: "Agua con sol, flotadores y un trampolín al fondo", width: 540, height: 960 },
+  { src: "/presentation-image.webp", en: "Modern white house with a large pool and spa", es: "Casa blanca moderna con piscina grande y spa", width: 810, height: 1080 },
+  { src: "/photos/waterline-tile.webp", en: "Clear pool water beside a blue mosaic waterline tile wall", es: "Agua clara junto a una pared de azulejo mosaico azul", width: 1000, height: 1000 },
+];
+
+const breadcrumbs = [
+  { name: t.home, url: localize("/", lang) },
+  { name: t.gallery, url: localize("/gallery/", lang) },
+];
+---
+
+<Layout
+  lang={lang}
+  title={t.metaTitle}
+  description={t.metaDescription}
+  breadcrumbs={breadcrumbs}
+>
+  <main>
+    <PageHero
+      lang={lang}
+      title={t.title}
+      lead={t.lead}
+      crumbs={[{ name: t.home, href: localize("/", lang) }, { name: t.crumb }]}
+    />
+
+    <section class="py-10 md:py-16 bg-white">
+      <ul class="wrap grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2 md:gap-3">
+        {poolPhotos.map((photo, i) => (
+          <li>
+            <img
+              src={photo.src}
+              alt={photo[lang]}
+              width={photo.width}
+              height={photo.height}
+              loading={i < 4 ? "eager" : "lazy"}
+              decoding="async"
+              class="w-full aspect-[3/4] object-cover rounded-lg"
+            />
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <section class="band bg-pool-deep text-white on-dark">
+      <div class="wrap grid lg:grid-cols-[1fr_1.35fr] gap-12 lg:gap-16 items-center">
+        <div>
+          <h2 class="title-lg !text-white">{t.greenTitle}</h2>
+          <p class="lead mt-5 max-w-[30em]">{t.greenText}</p>
+          <p class="mt-6"><a href={localize("/services/pool-restore/", lang)} data-track-event="service_click" data-track-location="gallery" data-track-service="pool-restore" class="link">{t.greenLink}</a></p>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-5">
+          <BeforeAfter lang={lang} before="/photos/screened-pool-before.webp" after="/photos/screened-pool-after.webp" beforeAlt={t.screenedBefore} afterAlt={t.screenedAfter} />
+          <BeforeAfter lang={lang} before="/photos/fenced-pool-before.webp" after="/photos/fenced-pool-after.webp" beforeAlt={t.fencedBefore} afterAlt={t.fencedAfter} />
+        </div>
+      </div>
+    </section>
+
+    <CtaBand lang={lang} title={t.ctaTitle} text={t.ctaText} location="gallery" />
+  </main>
+</Layout>

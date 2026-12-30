@@ -1,0 +1,76 @@
+{
+  "title": "No prenden las luces de mi piscina. ¿Qué hago?",
+  "metaTitle": "No prenden las luces de mi piscina. ¿Qué hago? | M&T Pool Service",
+  "metaDescription": "¿La luz de la piscina no prende o parpadea? Que nadie entre, corta la corriente con seguridad y llama a un profesional con licencia. Conoce las señales.",
+  "summary": "Trata una luz de piscina apagada o que parpadea como un problema de seguridad eléctrica hasta que la revise un profesional con licencia.",
+  "heroAlt": "Piscina clara y spa detrás de una casa moderna de dos pisos",
+  "quickAnswer": "Saca a todos del agua, apaga la luz y llama a alguien con licencia para trabajo eléctrico de piscinas. Puede ser solo un foco gastado o un dispositivo de seguridad que se disparó, pero una luz sumergida con falla puede meter electricidad en el agua. No saques la lámpara, no abras la caja de conexiones ni sigas reiniciando el breaker para probar.",
+  "sections": [
+    {
+      "heading": "Si alguien siente un toque o un hormigueo",
+      "paragraphs": [
+        "El hormigueo, los calambres o sentir que algo te sujeta pueden ser señales de electricidad en el agua. La Consumer Product Safety Commission (CPSC) aconseja:"
+      ],
+      "bullets": [
+        "Si estás en el agua, aléjate de la fuente y sal. Si puedes, evita las escaleras de metal.",
+        "Si otra persona está en peligro, primero corta toda la corriente. No te metas, porque quien rescata también puede recibir la descarga.",
+        "Llama al 911.",
+        "Alcanza a la persona con un gancho de rescate de fibra de vidrio, no con las manos ni con un tubo de metal."
+      ]
+    },
+    {
+      "heading": "Por qué hay que respetar una luz apagada",
+      "paragraphs": [
+        "En una luz de piscina, el agua y la electricidad comparten un espacio muy pequeño. La CPSC reporta 33 muertes con electrocución en piscinas y spas de 2002 a 2018. Es raro para la cantidad de piscinas que hay en el país, pero las señales son fáciles de ignorar. Entre ellas están las luces que parpadean o que se prenden cuando deberían estar apagadas."
+      ]
+    },
+    {
+      "heading": "Qué hacer ahora",
+      "paragraphs": [
+        "Todo esto lo puedes hacer desde un lugar seco, sin tocar la luz."
+      ],
+      "bullets": [
+        "Saca a todos y deja la piscina cerrada hasta que la revisen.",
+        "Apaga la luz en su interruptor o en el panel de automatización. Si puedes llegar al breaker estando seco, apaga también ese circuito.",
+        "Deja apagado un breaker o GFCI que se disparó. Un GFCI es un dispositivo de seguridad que corta la corriente cuando siente que va a donde no debe, así que si se disparó, te está avisando de algo.",
+        "Anota lo que viste: cuándo dejó de funcionar, si parpadeaba y si acababa de llover."
+      ]
+    },
+    {
+      "heading": "Qué no hacer",
+      "paragraphs": [
+        "Algunos videos en internet hacen que parezca como cambiar un foco de la casa. No lo es."
+      ],
+      "bullets": [
+        "No saques la lámpara de la pared.",
+        "No abras la caja de conexiones ni puentees el GFCI.",
+        "No vacíes la piscina para llegar a la luz.",
+        "No nades solo porque las otras luces todavía funcionan."
+      ]
+    },
+    {
+      "heading": "A quién llamar",
+      "paragraphs": [
+        "Con pocas excepciones, Texas exige licencia para el trabajo eléctrico, y eso incluye conectar o desconectar equipo de piscina como una luz. Puede ser un electricista con licencia o un \"residential appliance installer\", una licencia de Texas que también cubre equipo de piscina. Pregúntale a quien llames cuál tiene.",
+        [
+          "Si estás en una de nuestras ",
+          {
+            "label": "rutas de mantenimiento",
+            "href": "/es/services/pool-maintenance/"
+          },
+          ", cuéntale a tu técnico lo que notaste para que lo sepan todos los que trabajan cerca del agua."
+        ]
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo nadar de día si la luz de la piscina no funciona?",
+      "a": "Espera a que la revise un profesional con licencia. El riesgo viene de la falla eléctrica, no de la falta de luz."
+    },
+    {
+      "q": "La luz volvió a prender sola. ¿Ya se arregló?",
+      "a": "No necesariamente. Una luz que va y viene puede tener una conexión floja o agua adentro, así que pide que la revisen antes de que alguien nade."
+    }
+  ]
+}

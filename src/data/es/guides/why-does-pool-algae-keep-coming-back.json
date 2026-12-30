@@ -1,0 +1,95 @@
+{
+  "title": "¿Por qué siguen saliendo algas en mi piscina?",
+  "metaTitle": "¿Por qué siguen saliendo algas en mi piscina? | M&T Pool Service",
+  "metaDescription": "¿Las algas regresan después de cada tratamiento? Aprende por qué vuelven, qué revisar en el cloro, la circulación y el cepillado, y cuándo pedir ayuda.",
+  "summary": "Si las algas vuelven después de cada tratamiento, el tratamiento no es toda la respuesta. Busca el hueco que las deja empezar otra vez.",
+  "heroAlt": "Agua verde brillante en una piscina con cerca antes del tratamiento",
+  "quickAnswer": "Las algas suelen volver porque el cloro baja demasiado entre una revisión y otra, porque el agua se mueve poco en algunas zonas o porque quedó algo en las paredes, los escalones o el filtro. Un solo tratamiento puede aclarar el agua sin arreglar esos huecos. El cloro constante es la primera defensa, y el alguicida es un complemento.",
+  "sections": [
+    {
+      "heading": "Por qué un solo tratamiento muchas veces no alcanza",
+      "paragraphs": [
+        "Agua clara no es lo mismo que una piscina sin algas. Cuando ya puedes verlas, hay una gran cantidad en el agua. Si queda un poco en una esquina con sombra, detrás de una escalera o dentro de un filtro cargado, puede crecer otra vez en cuanto baje el cloro."
+      ]
+    },
+    {
+      "heading": "Los huecos que dejan volver a las algas",
+      "paragraphs": [
+        "Estos son los lugares donde buscar cuando el mismo problema se repite."
+      ],
+      "subsections": [
+        {
+          "heading": "Cloro que sube y baja",
+          "paragraphs": [
+            "El sol, mucha gente nadando, las hojas y la tierra gastan el cloro. Una piscina que está alta el sábado y casi en cero el jueves pasa varios días sin protección. Pista: las algas aparecen al final de la semana o después de un viaje."
+          ]
+        },
+        {
+          "heading": "Demasiado estabilizador",
+          "paragraphs": [
+            "El estabilizador, también llamado ácido cianúrico, protege al cloro del sol, pero también lo hace más lento. Las tabletas y algunos productos granulados agregan más estabilizador cada vez que los usas. Pista: el cloro sale normal y aun así crecen algas."
+          ]
+        },
+        {
+          "heading": "Zonas con poco movimiento",
+          "paragraphs": [
+            "A los escalones, las bancas, las esquinas y detrás de las escaleras les llega menos flujo. Pista: las algas siempre empiezan en el mismo lugar."
+          ]
+        },
+        {
+          "heading": "El producto equivocado para esa alga",
+          "paragraphs": [
+            "No todos los alguicidas funcionan con todos los tipos de algas. Una comparación de laboratorio de cinco productos encontró diferencias claras entre especies. Pista: un producto ayudó una vez y la siguiente no hizo nada."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Cómo romper el ciclo",
+      "paragraphs": [
+        "La meta es sacar lo que hay y luego evitar la próxima bajada."
+      ],
+      "bullets": [
+        "Prueba el cloro y el pH con la frecuencia necesaria para notar una bajada. El CDC aconseja a los dueños de piscinas en casa probar al menos dos veces al día.",
+        "Pide una prueba de estabilizador si crecen algas mientras el cloro parece normal.",
+        "Cepilla las zonas con problema, incluidos los escalones y las esquinas, para soltar lo que está pegado.",
+        "Limpia el filtro después de un tratamiento contra algas, porque ahí se juntó lo que sacaste.",
+        "Lee la etiqueta del producto y confirma que incluya el tipo de alga que tienes."
+      ]
+    },
+    {
+      "heading": "¿Y los removedores de fosfatos?",
+      "paragraphs": [
+        "Los fosfatos son un nutriente para las algas, por eso estos productos se venden mucho como prevención. No encontramos estudios independientes en piscinas residenciales que muestren que por sí solos eviten las algas. Nosotros arreglaríamos primero el cloro, la circulación y la filtración."
+      ]
+    },
+    {
+      "heading": "Cuándo llamar a un profesional",
+      "paragraphs": [
+        [
+          "Llama si la piscina se pone verde otra vez poco después del tratamiento, o si no se ve el fondo. Nuestro ",
+          {
+            "label": "servicio de recuperación de piscinas verdes",
+            "href": "/es/services/pool-restore/"
+          },
+          " trata el agua y busca la razón por la que pasó. Si empezó después de una tormenta, comienza con nuestra ",
+          {
+            "label": "guía de recuperación después de una tormenta",
+            "href": "/es/guides/green-to-clean-after-texas-storms/"
+          },
+          "."
+        ]
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Basta con el alguicida para prevenir algas?",
+      "a": "No. El cloro constante es la defensa principal. El alguicida puede ayudar cuando la etiqueta corresponde al alga que tienes."
+    },
+    {
+      "q": "¿El agua verde siempre significa algas?",
+      "a": "No. El cobre o el hierro en el agua también pueden darle un tono verde. Si el agua está verde pero clara, haz una prueba de metales antes de agregar más productos."
+    }
+  ]
+}

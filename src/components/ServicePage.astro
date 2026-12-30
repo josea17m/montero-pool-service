@@ -4,10 +4,11 @@ import PageHero from "./PageHero.astro";
 import CtaBand from "./CtaBand.astro";
 import Faq from "./Faq.astro";
 import AreaLinks from "./AreaLinks.astro";
-import { SERVICES } from "../data/site";
-import { PUBLISHED_GUIDES } from "../data/guides";
+import { getServices, getGuides } from "../data/localized";
+import { localize, type Lang } from "../lib/i18n";
 
 interface Props {
+  lang?: Lang;
   slug: string;
   metaTitle: string;
   metaDescription: string;
@@ -29,13 +30,15 @@ interface Props {
 }
 
 const props = Astro.props;
-const { ordered = true } = props;
+const { ordered = true, lang = "en" } = props;
+const isEs = lang === "es";
 const List = ordered ? "ol" : "ul";
-const related = SERVICES.filter((s) => s.slug !== props.slug);
-const relatedGuides = PUBLISHED_GUIDES.filter((g) => g.relatedServiceSlug === props.slug).slice(0, 6);
+const related = getServices(lang).filter((s) => s.slug !== props.slug);
+const relatedGuides = getGuides(lang).filter((g) => g.relatedServiceSlug === props.slug).slice(0, 6);
 ---
 
 <Layout
+  lang={lang}
   title={props.metaTitle}
   description={props.metaDescription}
   breadcrumbs={props.breadcrumbs}
@@ -44,13 +47,18 @@ const relatedGuides = PUBLISHED_GUIDES.filter((g) => g.relatedServiceSlug === pr
 >
   <main>
     <PageHero
+      lang={lang}
       title={props.title}
       lead={props.lead}
       image={props.image}
-      crumbs={[{ name: "Home", href: "/" }, { name: "Services", href: "/#services" }, { name: props.crumb }]}
+      crumbs={[
+        { name: isEs ? "Inicio" : "Home", href: localize("/", lang) },
+        { name: isEs ? "Servicios" : "Services", href: localize("/#services", lang) },
+        { name: props.crumb },
+      ]}
     >
-      <a href="/#contact-us" data-track-event="quote_click" data-track-location="service_card" data-track-service={props.slug} class="btn btn-ink mt-8">
-        {props.cta.quoteLabel ?? "Get a free quote"}
+      <a href={localize("/#contact-us", lang)} data-track-event="quote_click" data-track-location="service_card" data-track-service={props.slug} class="btn btn-ink mt-8">
+        {props.cta.quoteLabel ?? (isEs ? "Cotización gratis" : "Get a free quote")}
       </a>
     </PageHero>
 
@@ -88,11 +96,11 @@ const relatedGuides = PUBLISHED_GUIDES.filter((g) => g.relatedServiceSlug === pr
     <section class="py-14 md:py-20 bg-white">
       <div class="wrap grid md:grid-cols-2 gap-10 lg:gap-20">
         <div>
-          <h2 class="title-md mb-4">Where we do this</h2>
-          <AreaLinks prefix={props.areasPrefix} />
+          <h2 class="title-md mb-4">{isEs ? "Dónde lo hacemos" : "Where we do this"}</h2>
+          <AreaLinks prefix={props.areasPrefix} lang={lang} />
         </div>
         <div>
-          <h2 class="title-md mb-4">Also from us</h2>
+          <h2 class="title-md mb-4">{isEs ? "También hacemos" : "Also from us"}</h2>
           <ul class="flex flex-wrap gap-x-6 gap-y-2">
             {related.map((s) => (
               <li><a href={s.href} data-track-event="service_click" data-track-location="related" data-track-service={s.slug} class="link">{s.name}</a></li>
@@ -103,7 +111,7 @@ const relatedGuides = PUBLISHED_GUIDES.filter((g) => g.relatedServiceSlug === pr
 
       {relatedGuides.length > 0 && (
         <div class="wrap mt-10 pt-10 border-t border-aqua-line">
-          <h2 class="title-md mb-4">Related pool guides</h2>
+          <h2 class="title-md mb-4">{isEs ? "Consejos relacionados" : "Related pool guides"}</h2>
           <ul class="grid sm:grid-cols-2 gap-x-10 gap-y-5">
             {relatedGuides.map((guide) => (
               <li>
@@ -116,6 +124,6 @@ const relatedGuides = PUBLISHED_GUIDES.filter((g) => g.relatedServiceSlug === pr
       )}
     </section>
 
-    <CtaBand title={props.cta.title} text={props.cta.text} quoteLabel={props.cta.quoteLabel} location="service_cta" service={props.slug} />
+    <CtaBand lang={lang} title={props.cta.title} text={props.cta.text} quoteLabel={props.cta.quoteLabel} location="service_cta" service={props.slug} />
   </main>
 </Layout>

@@ -10,6 +10,10 @@ import { SITE } from "../data/site";
   description="The page you are looking for could not be found. Explore M&T Pool Service maintenance, filter cleaning, system checks, and restoration services in Greater Houston, TX."
   noindex={true}
 >
+  <!-- The host serves this page for every missing URL, so Spanish visitors are sent to their own version -->
+  <script is:inline>
+    if (location.pathname.startsWith("/es/")) location.replace("/es/404/");
+  </script>
   <main class="bg-aqua">
     <div class="wrap py-20 md:py-28">
       <h1 class="title-xl max-w-[12em]">We couldn't find that page</h1>

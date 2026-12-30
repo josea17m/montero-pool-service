@@ -1,0 +1,328 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import PageHero from "../PageHero.astro";
+import CtaBand from "../CtaBand.astro";
+import Faq from "../Faq.astro";
+import AreaLinks from "../AreaLinks.astro";
+import Icon from "../Icon.astro";
+import { SITE } from "../../data/site";
+import { localize, type Lang } from "../../lib/i18n";
+
+interface Props {
+  lang?: Lang;
+}
+
+const { lang = "en" } = Astro.props;
+
+const t =
+  lang === "es"
+    ? {
+        home: "Inicio",
+        crumb: "Planes",
+        crumbSchema: "Planes de servicio",
+        catalog: "Planes de M&T Pool Service — Greater Houston y Fort Bend, TX",
+        metaTitle: "Planes de Servicio de Piscinas | Solo Químicos, Semanal y VIP | Houston, TX | M&T Pool Service",
+        metaDescription: "Planes sin contrato para piscinas y albercas en Richmond, Katy, Sugar Land, Fulshear y Houston, TX: solo químicos, semanal, VIP y limpiezas únicas. (321) 404-9902.",
+        title: "Planes de servicio para piscinas en Houston y Fort Bend, TX",
+        lead: "Elige cuánto quieres que hagamos. Todos los planes son mes a mes, cada visita incluye fotos y un técnico cotiza tu piscina gratis.",
+        weekly: "Planes semanales",
+        visits: "Cuatro visitas al mes",
+        included: "Incluido",
+        notIncluded: "No incluido",
+        noContract: "Ninguno tiene contrato.",
+        quoteFor: "Cotización gratis para",
+        quote: "Cotización gratis",
+        once: "¿Solo nos necesitas una vez?",
+        questions: "Preguntas sobre los planes",
+        where: "Dónde trabajamos",
+        ctaTitle: "Cada piscina es diferente, por eso cotizamos la tuya",
+        ctaText: "Un técnico te da el precio después de una visita rápida o de ver unas fotos de tu piscina y del equipo.",
+        plans: [
+          { name: "Solo químicos", note: "Tú sacas hojas y aspiras, o lo hace tu robot" },
+          { name: "Semanal completo", note: "Hacemos todo. Es el plan que más nos piden" },
+          { name: "Cuidado VIP anual", note: "Todo, más las limpiezas de tu filtro" },
+        ],
+        features: [
+          "Prueba del agua y balance químico",
+          "Canastas del skimmer y de la bomba vaciadas",
+          "Revisión del equipo y de la presión del filtro",
+          "Reporte con fotos después de cada visita",
+          "Hojas y basura sacadas con red",
+          "Paredes, escalones, azulejo y bancas cepillados",
+          "Fondo aspirado según haga falta",
+          "2 limpiezas profundas de filtro al año (DE o cartucho)",
+          "Prioridad cuando algo falla",
+          "Revisiones de temporada por heladas y tormentas",
+        ],
+        oneTime: [
+          { name: "Limpieza de filtro", desc: "Desarmado completo, inspección de rejillas o cartuchos, lavado con manguera, lubricación de O-rings, DE nuevo y revisión de presión. Toca cada 3 a 6 meses.", label: "Ver cómo lo hacemos" },
+          { name: "Limpieza única o por vacaciones", desc: "Una visita para sacar hojas, cepillar, aspirar, vaciar canastas y balancear una piscina clara, antes de una fiesta o mientras estás de viaje.", label: "Pedir cotización" },
+          { name: "Piscinas verdes y revisión del sistema", desc: "Recuperación de algas, lavado ácido, fugas de tubería y una revisión completa cuando la bomba, el calentador o el sistema de sal fallan. Manda una foto y te contestamos rápido.", label: "Mandar foto por WhatsApp" },
+        ],
+        offers: [
+          ["Plan semanal de solo químicos o parcial", "Prueba y balance semanal del agua, vaciado de canastas, inspección del equipo y reporte digital con fotos cada semana (el dueño saca hojas y aspira)."],
+          ["Mantenimiento semanal completo", "Limpieza semanal completa de 5 puntos: balance del agua, hojas, cepillado, aspirado, revisión del equipo y reporte semanal con fotos."],
+          ["Plan VIP todo incluido", "Servicio semanal completo más 2 limpiezas profundas de filtro DE o de cartucho al año y prioridad cuando algo falla."],
+          ["Limpieza de filtros DE y de cartucho", "Desarmado completo del filtro, inspección de rejillas o cartuchos, lavado profundo con manguera, lubricación de O-rings y revisión del flujo."],
+          ["Limpieza única, por vacaciones o para una fiesta", "Limpieza y balance del agua en una sola visita o durante tus vacaciones, para piscinas residenciales con agua clara."],
+        ],
+        faqs: [
+          {
+            q: "¿Cuál es la diferencia entre Solo químicos, Semanal completo y el Plan VIP?",
+            a: "Solo químicos o parcial cubre la prueba semanal del agua, el balance químico, el vaciado de canastas, la revisión del equipo y el reporte con fotos. Es ideal si tienes robot y tú sacas las hojas y aspiras. El Semanal completo agrega la limpieza de toda la superficie, el cepillado de paredes y escalones y el aspirado del fondo. El Plan VIP anual incluye todo lo del Semanal completo más 2 limpiezas profundas de filtro DE o de cartucho al año y prioridad cuando algo falla.",
+          },
+          {
+            q: "¿Cómo pido el precio para mi piscina?",
+            a: "Cada piscina cambia en galones, árboles y equipo, así que el estimado final lo da nuestro técnico después de una visita rápida o de ver fotos. Llama o manda un mensaje al (321) 404-9902 para una cotización gratis.",
+          },
+          {
+            q: "¿Piden contrato anual en alguno de los planes?",
+            a: "No, sin contratos largos. Todos los planes semanales son mes a mes en Richmond, Katy, Sugar Land, Fulshear, Missouri City, Rosenberg, Stafford y West Houston.",
+          },
+          {
+            q: "¿Puedo pedir una sola limpieza antes de una fiesta o mientras estoy de vacaciones?",
+            a: "Sí. Ofrecemos limpiezas únicas y por vacaciones para piscinas claras y con mantenimiento (hojas, cepillado, aspirado, canastas y balance del agua). Si la piscina está verde o descuidada, manda una foto al (321) 404-9902 para una evaluación gratis.",
+          },
+        ],
+      }
+    : {
+        home: "Home",
+        crumb: "Service plans",
+        crumbSchema: "Service Plans",
+        catalog: "M&T Pool Service Plans — Greater Houston & Fort Bend, TX",
+        metaTitle: "Pool Service Plans | Chemical-Only, Full Weekly & VIP | Houston, TX | M&T Pool Service",
+        metaDescription: "Flexible no-contract pool service plans in Richmond, Katy, Sugar Land, Fulshear & Houston, TX: Chemical-Only, Full Weekly, VIP + Filter Cleanings & One-Time Cleanings. Free technician quote: (321) 404-9902.",
+        title: "Pool service plans in Houston & Fort Bend, TX",
+        lead: "Pick how much you want us to do. Every plan is month to month, every visit comes with photos, and a technician quotes your pool for free.",
+        weekly: "Weekly plans",
+        visits: "Four visits a month",
+        included: "Included",
+        notIncluded: "Not included",
+        noContract: "No contract on any of them.",
+        quoteFor: "Get a free quote for",
+        quote: "Free quote",
+        once: "Just need us once?",
+        questions: "Questions about plans",
+        where: "Where we work",
+        ctaTitle: "Every pool is different, so we quote yours",
+        ctaText: "A technician gives you the price after a quick visit or a few photos of your pool and equipment.",
+        plans: [
+          { name: "Chemical-only", note: "You skim and vacuum, or your robot does" },
+          { name: "Full weekly", note: "We do all of it. Our most popular plan" },
+          { name: "VIP annual care", note: "All of it, plus your filter cleanings" },
+        ],
+        features: [
+          "Water testing and chemical balancing",
+          "Skimmer and pump baskets emptied",
+          "Equipment and filter pressure check",
+          "Report with photos after every visit",
+          "Leaves and debris netted",
+          "Walls, steps, tile and benches brushed",
+          "Floor vacuumed as needed",
+          "2 deep filter cleanings a year (DE or cartridge)",
+          "Priority scheduling when something fails",
+          "Seasonal freeze-guard and storm checkups",
+        ],
+        oneTime: [
+          { name: "Filter cleaning", desc: "Full tear-down, grid or cartridge inspection, hose wash, O-ring lube, DE recharge and pressure check. Due every 3 to 6 months.", label: "See how we do it" },
+          { name: "One-time or vacation clean", desc: "One visit of skimming, brushing, vacuuming, baskets and balancing for a clear pool, before a party or while you're away.", label: "Ask for a quote" },
+          { name: "Green pools and system checks", desc: "Algae recovery, acid wash, plumbing leaks, and a full check when the pump, heater or salt system acts up. Send a photo for a fast answer.", label: "WhatsApp us a photo" },
+        ],
+        offers: [
+          ["Chemical-Only / Partial Weekly Pool Plan", "Weekly water chemistry testing & balancing, basket clearing, equipment pad inspection, and weekly digital photo report (homeowner handles skimming/vacuuming)."],
+          ["Full Weekly Pool Maintenance", "Complete 5-point weekly pool cleaning, water chemistry balancing, skimming, brushing, vacuuming, equipment check, and weekly photo report."],
+          ["VIP All-Inclusive Pool Care Plan", "Full weekly pool service plus 2 deep DE or cartridge filter cleanings per year included and priority scheduling."],
+          ["DE & Cartridge Pool Filter Cleaning", "Full filter disassembly, grid/cartridge inspection, deep hose washing, O-ring lubrication, and flow check."],
+          ["One-Time / Vacation / Party Pool Cleaning", "Single-visit or vacation pool cleaning and water balancing for clear residential pools."],
+        ],
+        faqs: [
+          {
+            q: "What is the difference between Chemical-Only, Full Weekly Service, and the VIP Plan?",
+            a: "Chemical-Only / Partial covers weekly water testing, chemical balancing, basket clearing, equipment checks, and photo reports — ideal if you run a robotic cleaner and skim/vacuum yourself. Full Weekly Service adds full surface skimming, wall/step brushing, and floor vacuuming. Our VIP Annual Care Plan includes everything in Full Service plus 2 deep DE or cartridge filter cleanings per year and priority scheduling.",
+          },
+          {
+            q: "How do I get a price quote for my pool?",
+            a: "Because every backyard pool differs in gallonage, tree cover, and equipment setup, all final estimates are provided directly by our technician after a quick on-site check or photo review. Call or text (321) 404-9902 for a free quote.",
+          },
+          {
+            q: "Do you require an annual contract for any of your pool plans?",
+            a: "No long-term lock-in contracts. Every weekly plan is straightforward month-to-month service across Richmond, Katy, Sugar Land, Fulshear, Missouri City, Rosenberg, Stafford, and West Houston.",
+          },
+          {
+            q: "Can I book a one-time pool cleaning before a party or while on vacation?",
+            a: "Yes! We offer One-Time and Vacation Pool Cleanings for clear, maintained pools (skimming, brushing, vacuuming, basket clearing, and water balancing). If a pool is green or neglected, text a photo to (321) 404-9902 for a free green-to-clean assessment.",
+          },
+        ],
+      };
+
+const breadcrumbs = [
+  { name: t.home, url: localize("/", lang) },
+  { name: t.crumbSchema, url: localize("/pricing/", lang) },
+];
+
+const offerUrls = ["/pricing/", "/services/pool-maintenance/", "/pricing/", "/services/filter-cleaning/", "/pricing/"];
+const offerCatalogSchema = {
+  "@context": "https://schema.org",
+  "@type": "OfferCatalog",
+  name: t.catalog,
+  itemListElement: t.offers.map(([name, description], i) => ({
+    "@type": "Offer",
+    name,
+    description,
+    url: `${SITE.url}${localize(offerUrls[i], lang)}`,
+  })),
+};
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: t.faqs.map((item) => ({
+    "@type": "Question",
+    name: item.q,
+    acceptedAnswer: { "@type": "Answer", text: item.a },
+  })),
+};
+
+const PLAN_TRACKS = ["pricing_partial", "pricing_weekly", "pricing_vip"];
+const plans = t.plans.map((plan, i) => ({ ...plan, track: PLAN_TRACKS[i] }));
+
+// One row per feature, in the order of `t.features`; one flag per plan, in the order of `t.plans`.
+const INCLUDED = [
+  [true, true, true],
+  [true, true, true],
+  [true, true, true],
+  [true, true, true],
+  [false, true, true],
+  [false, true, true],
+  [false, true, true],
+  [false, false, true],
+  [false, false, true],
+  [false, false, true],
+];
+const features = t.features.map((name, i) => ({ name, plans: INCLUDED[i] }));
+
+const ONE_TIME_LINKS = [
+  { href: localize("/services/filter-cleaning/", lang), event: "service_click", location: "pricing_filter" },
+  { href: localize("/#contact-us", lang), event: "quote_click", location: "pricing_onetime" },
+  { href: SITE.whatsappHref, event: "whatsapp_click", location: "pricing_repair" },
+];
+const oneTime = t.oneTime.map(({ name, desc, label }, i) => ({ name, desc, link: { label, ...ONE_TIME_LINKS[i] } }));
+---
+
+<Layout
+  lang={lang}
+  title={t.metaTitle}
+  description={t.metaDescription}
+  breadcrumbs={breadcrumbs}
+  extraSchemas={[offerCatalogSchema, faqSchema]}
+>
+  <main>
+    <PageHero
+      lang={lang}
+      title={t.title}
+      lead={t.lead}
+      crumbs={[{ name: t.home, href: localize("/", lang) }, { name: t.crumb }]}
+    />
+
+    <section class="band bg-white">
+      <div class="wrap">
+        <h2 class="title-lg">{t.weekly}</h2>
+
+        <!-- Wide screens: one table to compare -->
+        <table class="hidden md:table w-full mt-10 text-left">
+          <thead>
+            <tr class="align-bottom">
+              <th scope="col" class="pb-5 pr-6 w-[34%] font-normal">{t.visits}</th>
+              {plans.map((plan, i) => (
+                <th scope="col" class:list={["p-5 w-[22%] align-top font-normal", i === 1 && "bg-sun rounded-t-xl"]}>
+                  <span class="block title-md text-ink">{plan.name}</span>
+                  <span class="block mt-1 text-ink">{plan.note}</span>
+                </th>
+              ))}
+            </tr>
+          </thead>
+          <tbody>
+            {features.map((feature) => (
+              <tr>
+                <th scope="row" class="py-3.5 pr-6 border-t border-aqua-line font-semibold text-ink">{feature.name}</th>
+                {feature.plans.map((included, i) => (
+                  <td class:list={["px-5 border-t", i === 1 ? "bg-sun border-ink/20" : "border-aqua-line"]}>
+                    {included ? (
+                      <><Icon name="check" class="w-6 h-6 text-ink" /><span class="sr-only">{t.included}</span></>
+                    ) : (
+                      <span class="text-[0.95rem]">{t.notIncluded}</span>
+                    )}
+                  </td>
+                ))}
+              </tr>
+            ))}
+            <tr>
+              <td class="border-t border-aqua-line pr-6 py-5">{t.noContract}</td>
+              {plans.map((plan, i) => (
+                <td class:list={["p-5 border-t", i === 1 ? "bg-sun border-ink/20 rounded-b-xl" : "border-aqua-line"]}>
+                  <a href={localize("/#contact-us", lang)} data-track-event="quote_click" data-track-location={plan.track} class:list={["btn w-full", i === 1 ? "btn-ink" : "btn-line"]} aria-label={`${t.quoteFor} ${plan.name}`}>{t.quote}</a>
+                </td>
+              ))}
+            </tr>
+          </tbody>
+        </table>
+
+        <!-- Phones: one list per plan -->
+        <div class="md:hidden mt-8 space-y-10">
+          {plans.map((plan, i) => (
+            <div class:list={[i === 1 ? "bg-sun rounded-xl p-6 -mx-2" : "border-t-2 border-ink pt-5"]}>
+              <h3 class="title-md">{plan.name}</h3>
+              <p class="text-ink mt-1">{plan.note}</p>
+              <ul class="mt-4 space-y-2.5">
+                {features.filter((f) => f.plans[i]).map((f) => (
+                  <li class="flex gap-3 text-ink"><Icon name="check" class="w-5 h-5 mt-0.5 shrink-0" />{f.name}</li>
+                ))}
+              </ul>
+              <a href={localize("/#contact-us", lang)} data-track-event="quote_click" data-track-location={plan.track} class:list={["btn w-full mt-6", i === 1 ? "btn-ink" : "btn-line"]}>{t.quote}</a>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="band bg-pool text-white on-dark">
+      <div class="wrap grid lg:grid-cols-[1fr_1.7fr] gap-10 lg:gap-16">
+        <h2 class="title-lg !text-white">{t.once}</h2>
+        <ul class="border-t-2 border-white">
+          {oneTime.map((item) => (
+            <li class="py-5 border-b border-white/40">
+              <h3 class="title-md !text-white">{item.name}</h3>
+              <p class="mt-2 max-w-[60ch]">{item.desc}</p>
+              <a
+                href={item.link.href}
+                data-track-event={item.link.event}
+                data-track-location={item.link.location}
+                target={item.link.href.startsWith("http") ? "_blank" : undefined}
+                rel={item.link.href.startsWith("http") ? "noopener noreferrer" : undefined}
+                class="link inline-block mt-3"
+              >{item.link.label}</a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+
+    <section class="band bg-white">
+      <div class="wrap grid lg:grid-cols-[1fr_1.7fr] gap-10 lg:gap-16">
+        <div>
+          <h2 class="title-lg">{t.questions}</h2>
+          <h3 class="mt-10 mb-3 font-bold text-[1.125rem]">{t.where}</h3>
+          <AreaLinks lang={lang} />
+        </div>
+        <Faq items={t.faqs} />
+      </div>
+    </section>
+
+    <CtaBand
+      lang={lang}
+      title={t.ctaTitle}
+      text={t.ctaText}
+      location="pricing_cta"
+    />
+  </main>
+</Layout>

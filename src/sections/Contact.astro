@@ -26,7 +26,7 @@ const t = isEs
       email: "Correo electrónico",
       phone: "Teléfono",
       service: "¿Qué necesitas?",
-      location: "Ciudad o ZIP",
+      location: "Ciudad o código postal",
       message: "¿Cómo podemos ayudarte?",
       optional: "opcional",
       options: [
@@ -40,6 +40,8 @@ const t = isEs
       submit: "Pedir mi cotización",
       sending: "Enviando…",
       error: "No se pudo enviar. Inténtalo otra vez o llámanos al",
+      required: "Completa este campo.",
+      invalidEmail: "Escribe un correo válido, como nombre@ejemplo.com.",
       doneTitle: "¡Gracias! Ya nos llegó",
       done: "Te contestamos hoy mismo por teléfono o desde",
     }
@@ -71,6 +73,8 @@ const t = isEs
       submit: "Ask for my free quote",
       sending: "Sending…",
       error: "That didn't go through. Please try again, or call us at",
+      required: undefined,
+      invalidEmail: undefined,
       doneTitle: "Thanks, we got it",
       done: "We'll get back to you today by phone or from",
     };
@@ -110,6 +114,8 @@ const t = isEs
         action="/api/contact/"
         data-event-location={t.event}
         data-sending={t.sending}
+        data-required={t.required}
+        data-invalid-email={t.invalidEmail}
         class="grid sm:grid-cols-2 gap-5"
       >
         <input type="hidden" name="form-name" value={t.formName} />
@@ -164,6 +170,17 @@ const t = isEs
   const success = document.getElementById("formSuccess") as HTMLElement;
   const error = document.getElementById("formError") as HTMLElement;
   const btn = document.getElementById("submitBtn") as HTMLButtonElement;
+
+  // Browsers show their own messages in the browser's language, so the Spanish form brings its own.
+  if (form?.dataset.required) {
+    const { required, invalidEmail } = form.dataset;
+    form.querySelectorAll<HTMLInputElement | HTMLTextAreaElement>("[required]").forEach((field) => {
+      field.addEventListener("invalid", () => {
+        field.setCustomValidity((field.validity.valueMissing ? required : invalidEmail) ?? "");
+      });
+      field.addEventListener("input", () => field.setCustomValidity(""));
+    });
+  }
 
   form?.addEventListener("submit", async (e) => {
     e.preventDefault();

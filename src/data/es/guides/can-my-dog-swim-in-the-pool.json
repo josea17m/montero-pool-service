@@ -1,0 +1,82 @@
+{
+  "title": "¿Mi perro puede nadar en la piscina?",
+  "metaTitle": "¿Mi perro puede nadar en la piscina? | M&T Pool Service",
+  "metaDescription": "La mayoría de los perros puede disfrutar la piscina con unas precauciones. Mira cómo proteger el agua, a la gente y a tu perro, y cuándo no debe entrar.",
+  "summary": "Sí, con cuidado: enjuágalo antes y después, vigila el cloro y no metas a un perro enfermo.",
+  "heroAlt": "Entrada baja de una piscina clara de patio con mucho sol",
+  "quickAnswer": "Normalmente sí, si el perro está sano, alguien lo vigila y puede salir con facilidad. Los perros traen pelo, tierra y gérmenes, y unos pocos de esos gérmenes resisten el cloro. Enjuaga a tu perro antes y después, revisa el cloro antes de que la gente vuelva a nadar y no metas al agua a un perro con diarrea o una herida abierta. Consulta a tu veterinario cualquier duda de salud.",
+  "sections": [
+    {
+      "heading": "Lo que un perro mete en el agua",
+      "paragraphs": [
+        "El Departamento de Salud de Indiana publica pautas de seguridad para eventos de perros en piscinas públicas. Señala que los perros pueden llevar gérmenes y parásitos que afectan a las personas, entre ellos Giardia y Cryptosporidium, que resisten el cloro. El agua bien clorada se encarga de muchos otros.",
+        "Esas pautas son para eventos públicos con muchos perros. Un perro sano de la familia es una situación más pequeña, pero en casa tienen sentido los mismos hábitos."
+      ]
+    },
+    {
+      "heading": "Antes de nadar",
+      "paragraphs": [
+        "Unos minutos de preparación te ahorran trabajo después."
+      ],
+      "bullets": [
+        "Báñalo con la manguera para quitar pelo suelto, tierra y lo que traiga en las patas.",
+        "Llévalo primero a hacer sus necesidades.",
+        "Prueba el agua. Las pautas de Indiana mantienen el cloro en 1 ppm o más mientras nadan los perros, y no más de 5 ppm por el bien de ellos.",
+        "Enséñale dónde están los escalones y practica la salida con él."
+      ]
+    },
+    {
+      "heading": "Durante y después",
+      "paragraphs": [
+        "Nunca dejes solo a un perro con la piscina abierta, aunque nade bien."
+      ],
+      "bullets": [
+        "Ofrécele agua fresca para que no beba tanto de la piscina.",
+        "Para antes de que se canse.",
+        "Enjuágalo otra vez con agua limpia cuando salga.",
+        "Vacía las canastas del skimmer y de la bomba, porque ahí se junta el pelo.",
+        "Prueba el cloro y el pH antes de que nade la gente. Las pautas de Indiana van más lejos y aconsejan que en los eventos no compartan el agua personas y perros."
+      ]
+    },
+    {
+      "heading": "Cuándo no debe entrar tu perro",
+      "paragraphs": [
+        "Mejor que no nade si tiene diarrea, una infección o heridas abiertas, si no tiene sus vacunas al día o si entra en pánico en el agua."
+      ]
+    },
+    {
+      "heading": "¿Y si hay un accidente?",
+      "paragraphs": [
+        "Saca a la gente y a las mascotas. Quita el excremento con una red, no con la aspiradora, y limpia la red. Luego revisa y corrige el cloro y el pH antes de que alguien regrese. Para excremento humano, el CDC recomienda 30 minutos con 2 ppm de cloro libre y el pH en 7.5 o menos, y da los mismos pasos para el excremento de aves."
+      ]
+    },
+    {
+      "heading": "Cuándo llamar a un profesional",
+      "paragraphs": [
+        [
+          "Si la piscina se tapa con pelo, o el agua se opaca cada vez que nada el perro, cuéntanos cada cuánto se mete. Podemos planear las canastas y la ",
+          {
+            "label": "limpieza de filtros",
+            "href": "/es/services/filter-cleaning/"
+          },
+          " según eso, como parte de tu ",
+          {
+            "label": "mantenimiento regular",
+            "href": "/es/services/pool-maintenance/"
+          },
+          "."
+        ]
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿El cloro es malo para los perros?",
+      "a": "Las pautas de Indiana dicen que más de 5 ppm de cloro puede afectar a los perros y aconsejan enjuagarlos después. Si tu perro tiene comezón, ojos rojos o un problema de salud, pregúntale a tu veterinario."
+    },
+    {
+      "q": "¿El pelo de perro daña el filtro de la piscina?",
+      "a": "Sobre todo llena más rápido las canastas y el filtro. Enjuaga primero al perro, vacía las canastas después y vigila la presión del filtro."
+    }
+  ]
+}

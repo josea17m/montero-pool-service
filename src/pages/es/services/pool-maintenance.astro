@@ -1,0 +1,101 @@
+---
+import ServicePage from "../../../components/ServicePage.astro";
+import VisitReport from "../../../components/VisitReport.astro";
+import { SITE, AREAS } from "../../../data/site";
+
+const steps = [
+  {
+    title: "Prueba y balance del agua",
+    desc: "Cada semana probamos y balanceamos el cloro libre, el pH, la alcalinidad total, el ácido cianúrico (estabilizador) y la dureza de calcio, para prevenir algas y proteger el plaster y el equipo.",
+  },
+  {
+    title: "Hojas y canastas",
+    desc: "Sacamos con red las hojas y el polen de la superficie y vaciamos las canastas del skimmer, de la bomba y del limpiador para que la circulación siga fuerte.",
+  },
+  {
+    title: "Cepillado de paredes, escalones y azulejo",
+    desc: "Cepillamos paredes, escalones, áreas bajas y bancas para soltar las algas antes de que crezcan y prevenir el sarro de calcio en la línea del agua.",
+  },
+  {
+    title: "Aspirado del fondo",
+    desc: "Aspiramos la tierra, la arena y la basura que dejan las tormentas en el fondo para que el agua siga cristalina.",
+  },
+  {
+    title: "Revisión del equipo y la presión del filtro",
+    desc: "En cada visita revisamos la bomba, el manómetro del filtro, la celda de sal, los timers y la tubería del equipo para detectar fugas o desgaste antes de que se conviertan en averías caras.",
+  },
+];
+
+const faqs = [
+  {
+    q: "¿Necesito mantenimiento semanal en invierno en Houston, TX?",
+    a: "Sí. El invierno de Houston es lo bastante suave para que crezcan algas mientras caen muchas hojas, y una helada repentina de Texas puede romper bombas y tuberías si nadie vigila la química del agua y la protección contra heladas.",
+  },
+  {
+    q: "¿Atienden piscinas de cloro y de sal?",
+    a: "Sí. Damos mantenimiento a piscinas de cloro tradicional y a sistemas de sal, y revisamos el nivel de sal, el estabilizador y el estado de la celda como parte del cuidado de rutina.",
+  },
+  {
+    q: "¿Amarran a los clientes a contratos anuales?",
+    a: "No. Ofrecemos servicio semanal mes a mes en Richmond, Katy, Sugar Land, Fulshear y Houston, sin contratos largos.",
+  },
+];
+
+const breadcrumbs = [
+  { name: "Inicio", url: "/es/" },
+  { name: "Mantenimiento semanal de piscinas", url: "/es/services/pool-maintenance/" },
+];
+
+const serviceSchema = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  inLanguage: "es-US",
+  name: "Mantenimiento semanal de piscinas",
+  serviceType: "Limpieza y mantenimiento de piscinas y albercas",
+  provider: { "@id": `${SITE.url}/#business` },
+  areaServed: AREAS.map((a) => `${a.city}, ${a.state}`),
+  description:
+    "Mantenimiento semanal de piscinas residenciales en Richmond, Katy, Sugar Land, Fulshear y Houston, TX: prueba del agua, balance químico, limpieza de superficie, cepillado, aspirado y revisión del equipo.",
+};
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((item) => ({
+    "@type": "Question",
+    name: item.q,
+    acceptedAnswer: { "@type": "Answer", text: item.a },
+  })),
+};
+---
+
+<ServicePage
+  lang="es"
+  slug="pool-maintenance"
+  metaTitle="Mantenimiento Semanal de Piscinas en Richmond, Katy y Houston, TX | M&T Pool Service"
+  metaDescription="Limpieza semanal de piscinas y albercas sin contrato en Richmond, Katy, Sugar Land, Fulshear y Houston, TX. Balance químico, cepillado y aspirado. (321) 404-9902."
+  schemas={[serviceSchema, faqSchema]}
+  breadcrumbs={breadcrumbs}
+  crumb="Mantenimiento semanal"
+  title="Mantenimiento semanal de piscinas"
+  lead="Limpieza semanal de piscinas y albercas sin contrato, en Richmond, Katy, Sugar Land, Fulshear y Greater Houston. Recibes fotos y un reporte de la química después de cada visita."
+  image={{ src: "/photos/backyard-shade-trees.webp", alt: "Piscina rectangular bajo árboles de sombra después de una visita semanal", width: 900, height: 1600, position: "50% 55%" }}
+  stepsTitle="Lo que hacemos en cada visita"
+  stepsIntro="El calor de Texas, el polen de roble y las lluvias del Golfo desbalancean el agua muy rápido. Hacer las mismas cinco cosas cada semana mantiene el agua bien y detecta a tiempo los problemas del equipo."
+  steps={steps}
+  areasPrefix="Servicio de piscinas en "
+  faqTitle="Preguntas sobre el servicio semanal"
+  faqs={faqs}
+  cta={{ title: "¿Quieres recuperar tus fines de semana?", text: "Llámanos o mándanos un mensaje y te ponemos en una ruta semanal." }}
+>
+  <section class="band bg-pool text-white on-dark">
+    <div class="wrap grid lg:grid-cols-[1fr_1.25fr] gap-12 lg:gap-16 items-center">
+      <div>
+        <h2 class="title-lg !text-white">Siempre vas a saber cómo está tu piscina</h2>
+        <p class="lead mt-5 max-w-[30em]">Te mandamos esto después de cada visita, así que no tienes que estar en casa ni adivinar qué hicimos.</p>
+        <p class="mt-6"><a href="/es/pricing/" data-track-event="pricing_click" data-track-location="service_maintenance" class="link">Comparar los planes semanales</a></p>
+      </div>
+      <VisitReport lang="es" />
+    </div>
+  </section>
+</ServicePage>

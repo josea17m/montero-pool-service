@@ -1,0 +1,73 @@
+{
+  "title": "¿Qué hago si hay excremento, vómito o un animal muerto en la piscina?",
+  "metaTitle": "Excremento, vómito o animal muerto en la piscina | M&T Pool Service",
+  "metaDescription": "Sigue los pasos del CDC para excremento, vómito o un animal muerto en la piscina de casa: cierra, saca y desinfecta 30 minutos. Con mapaches es distinto.",
+  "summary": "Cierra la piscina, sácalo con red y guantes, y luego desinfecta. Los mapaches necesitan pasos extra.",
+  "heroAlt": "Piscina curva y clara de patio junto a un spa elevado",
+  "quickAnswer": "Saca a todos, ponte guantes desechables y retíralo con una red o una cubeta. Nunca lo aspires. Luego mantén el cloro libre en 2 ppm o más y el pH en 7.5 o menos durante 30 minutos con el filtro trabajando, como recomienda el CDC. Un mapache muerto o el excremento de mapache necesitan pasos extra, porque el cloro no mata los huevos de parásito que pueden llevar.",
+  "sections": [
+    {
+      "heading": "Los pasos básicos",
+      "paragraphs": [
+        "El CDC da casi los mismos pasos para excremento formado, vómito y la mayoría de los animales muertos."
+      ],
+      "bullets": [
+        "Cierra la piscina a los nadadores.",
+        "Ponte guantes desechables.",
+        "Saca el material con una red o una cubeta. No uses la aspiradora de la piscina.",
+        "Deséchalo de forma segura. Mete al animal en doble bolsa y ponlo en un bote de basura cerrado.",
+        "Quítate los guantes y lávate bien las manos con agua y jabón.",
+        "Sube el cloro libre a 2 ppm, o déjalo ahí si ya está más alto, con el pH en 7.5 o menos y el agua a 77°F o más. Mantenlo así 30 minutos.",
+        "Revisa que el sistema de filtración funcione. Puedes desinfectar la red dejándola en la piscina durante esos 30 minutos."
+      ]
+    },
+    {
+      "heading": "¿La diarrea es distinta?",
+      "paragraphs": [
+        "Sí, el riesgo es mayor. Puede llevar Cryptosporidium, o Crypto, un parásito que puede sobrevivir días en agua bien clorada. Las piscinas públicas responden con cloro muy alto durante horas.",
+        "El CDC dice que esa recomendación no aplica a las piscinas de casa, porque manejar tanta cantidad de químico puede lastimar al dueño. Saca lo que puedas, sigue los pasos básicos y que nadie con diarrea entre al agua. Si a alguien en casa le diagnosticaron Crypto, pregunta a tu médico o al departamento de salud local antes de reabrir la piscina."
+      ]
+    },
+    {
+      "heading": "¿Y el vómito o la sangre?",
+      "paragraphs": [
+        "Es poco probable que un niño que traga agua de la piscina y la regresa contagie una enfermedad. Si trae comida, sigue enseguida los pasos básicos. El cloro mata los gérmenes que se encuentran en la sangre, y el CDC no conoce a nadie que se haya infectado por sangre en una piscina."
+      ]
+    },
+    {
+      "heading": "Animales muertos, y por qué los mapaches son distintos",
+      "paragraphs": [
+        "La mayoría de los animales que aparecen en piscinas, como ranas, ratones, aves y serpientes, no son un riesgo de salud para los nadadores. Bastan los pasos básicos.",
+        "Los mapaches pueden llevar un gusano llamado Baylisascaris. Sus huevos sobreviven al cloro y pueden causar una enfermedad grave si se tragan. Cierra la piscina, llama a control de animales para pedir consejo y no dejes entrar a nadie. El seguimiento del CDC incluye filtrar la piscina al menos 24 horas, luego limpiar el filtro y cambiar con cuidado su material donde se pueda. También pide un profesional si el animal es una cría de vaca, oveja o cabra."
+      ]
+    },
+    {
+      "heading": "Cuándo llamar a un profesional",
+      "paragraphs": [
+        [
+          "Llámanos si no alcanzas el material, o si no sabes bien cómo está tu cloro o tu filtro. Si la piscina ya estaba verde o turbia, puede necesitar primero nuestro ",
+          {
+            "label": "servicio de recuperación de piscinas",
+            "href": "/es/services/pool-restore/"
+          },
+          ". Si no, podemos probar y balancear el agua como parte de nuestro ",
+          {
+            "label": "servicio de mantenimiento",
+            "href": "/es/services/pool-maintenance/"
+          },
+          ". Si alguien se siente mal después de nadar, busca a un médico."
+        ]
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Tengo que vaciar la piscina?",
+      "a": "Normalmente no. Los pasos del CDC para excremento formado, vómito y la mayoría de los animales muertos son sacar y desinfectar. Un jacuzzi es distinto: el CDC dice que hay que vaciarlo y limpiarlo."
+    },
+    {
+      "q": "¿Cambian los 30 minutos si uso estabilizador?",
+      "a": "El cloro trabaja más despacio con estabilizador (ácido cianúrico), y el CDC aclara que sus tiempos de desinfección se basan en agua sin él. Si tu estabilizador está alto, o no lo sabes, pregunta a un profesional antes de reabrir."
+    }
+  ]
+}

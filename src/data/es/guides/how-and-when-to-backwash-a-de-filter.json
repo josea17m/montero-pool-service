@@ -1,0 +1,78 @@
+{
+  "title": "¿Cómo y cuándo hago el retrolavado de un filtro DE?",
+  "metaTitle": "¿Cómo y cuándo hago el retrolavado de un filtro DE? | M&T Pool Service",
+  "metaDescription": "La mayoría de los filtros DE se retrolavan cuando la presión sube de 8 a 10 PSI sobre la limpia, y luego llevan DE nuevo. Mira los pasos y qué evitar.",
+  "summary": "Guíate por la presión, apaga la bomba antes de mover cualquier válvula y repón siempre el DE que se fue con el lavado.",
+  "heroAlt": "Cartucho de filtro con pliegues blancos y limpios apoyado en una pared",
+  "quickAnswer": "Haz el retrolavado cuando la presión suba unas 8 a 10 PSI sobre la presión limpia inicial, que es lo que indica Hayward para sus filtros DE. Apaga la bomba antes de mover la válvula, déjala trabajar hasta que el agua salga clara, regresa la válvula a filtrar y agrega la cantidad de DE nuevo que diga tu manual. Algunos filtros DE no se pueden retrolavar, así que revisa primero tu modelo.",
+  "sections": [
+    {
+      "heading": "Primero, confirma que el tuyo se puede retrolavar",
+      "paragraphs": [
+        "DE significa tierra diatomea (diatomaceous earth), un polvo fino que cubre las rejillas dentro del filtro y atrapa partículas muy pequeñas. El retrolavado invierte el flujo para sacar el polvo sucio.",
+        "No todos los filtros DE funcionan así. En los modelos Perflex de Hayward se mueve una palanca para sacudir el polvo. Busca el nombre del modelo en la etiqueta y encuentra su manual antes de empezar."
+      ]
+    },
+    {
+      "heading": "Cuándo hacerlo",
+      "paragraphs": [
+        "Deja que el manómetro te lo diga. Anota la presión justo después de una limpieza completa y haz el retrolavado cuando esté de 8 a 10 PSI más alta a la misma velocidad de bomba. La guía de piscinas de la EPA también indica cada 4 a 8 semanas como lo típico para filtros DE. Retrolavar más de lo necesario gasta agua y polvo."
+      ]
+    },
+    {
+      "heading": "Los pasos básicos",
+      "paragraphs": [
+        "Este es un resumen de las instrucciones de Hayward para sus filtros de rejillas verticales. Sigue tu propio manual donde sea distinto."
+      ],
+      "bullets": [
+        "Apaga la bomba. Nunca muevas la válvula con la bomba prendida.",
+        "Pon la válvula en retrolavado (backwash). En una válvula de empujar y jalar, eso es deslizar la manija a la otra posición.",
+        "Revisa que la manguera de desagüe esté firme y vaya a un lugar permitido. Prende la bomba y mantente lejos del filtro.",
+        "Cuando el agua salga clara, apaga la bomba.",
+        "Si tu válvula tiene posición de enjuague (rinse), úsala de 20 a 30 segundos y vuelve a apagar la bomba.",
+        "Regresa la válvula a filtrar y prende la bomba. Cuando el agua fluya normal, agrega la cantidad de DE que indique tu manual.",
+        "Anota la nueva presión limpia y rellena la piscina si bajó el nivel."
+      ]
+    },
+    {
+      "heading": "No te saltes el DE nuevo",
+      "paragraphs": [
+        "El retrolavado se lleva el polvo. Sin una capa nueva, la suciedad llega directo a las rejillas y las puede tapar. Mide lo que diga el manual, porque demasiado también da problemas. Respirar el polvo de DE hace daño, así que evita levantar una nube y sigue las instrucciones de seguridad de la bolsa."
+      ]
+    },
+    {
+      "heading": "A dónde pueden ir el agua y el polvo",
+      "paragraphs": [
+        "El agua del retrolavado lleva DE y tierra, y las ciudades tienen reglas sobre eso. Sugar Land, por ejemplo, pide a los residentes usar un tanque separador para atrapar el DE, mandar el agua a áreas con plantas de su propio terreno, y secar y embolsar el DE viejo para la basura. Revisa las reglas de donde vives."
+      ]
+    },
+    {
+      "heading": "El retrolavado no reemplaza una limpieza completa",
+      "paragraphs": [
+        [
+          "Hayward dice que hay que desarmar el filtro y limpiarlo a fondo una vez al año. Para piscinas del área de Houston recomendamos hacerlo al menos dos veces al año, y algunas lo necesitan tres o cuatro. Depende de la piscina. Llámanos si la presión sigue alta después de un retrolavado o si el polvo regresa a la piscina. Puede ser una rejilla rota, y nuestro ",
+          {
+            "label": "servicio de limpieza de filtros",
+            "href": "/es/services/filter-cleaning/"
+          },
+          " incluye revisarlas. Nuestra ",
+          {
+            "label": "guía para comparar filtros",
+            "href": "/es/guides/de-vs-cartridge-filter-cleaning-houston/"
+          },
+          " explica lado a lado el cuidado de los DE y los de cartucho."
+        ]
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo retrolavar un filtro de cartucho?",
+      "a": "No. Los cartuchos se sacan y se enjuagan con manguera de jardín. Sigue el manual y abre el filtro solo con la bomba apagada y la presión en cero."
+    },
+    {
+      "q": "¿Por qué regresa polvo de DE a mi piscina?",
+      "a": "Puede salir un poco justo después de agregar DE. Si sigue, puede haber una rejilla rota o una pieza fuera de lugar, y hay que abrir el filtro y revisarlo."
+    }
+  ]
+}

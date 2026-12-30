@@ -1,0 +1,101 @@
+{
+  "title": "¿Por qué está tan alta la presión del filtro de mi piscina?",
+  "metaTitle": "¿Por qué está tan alta la presión del filtro de mi piscina? | M&T Pool Service",
+  "metaDescription": "La presión alta suele ser un filtro sucio, pero también cuentan las válvulas y los bloqueos. Aprende a leer el manómetro y cuándo parar.",
+  "summary": "El número que importa es cuánto cambió frente a tu propia presión limpia. Así se lee y esto es lo que la sube.",
+  "heroAlt": "Cartucho de filtro con pliegues blancos y limpios apoyado en una pared",
+  "quickAnswer": "Lo más común es un filtro sucio. Compara el manómetro con la lectura de justo después de la última limpieza: muchos fabricantes piden limpiarlo cuando sube unas 8 a 10 PSI sobre ese número. Si la presión está alta justo después de limpiarlo, busca una válvula cerrada, una línea de retorno tapada o un manómetro dañado. No hay una presión normal única para todas las piscinas.",
+  "sections": [
+    {
+      "heading": "Nunca abras un filtro con presión",
+      "paragraphs": [
+        "El filtro de la piscina es un recipiente a presión, y una tapa o abrazadera que se suelta con presión puede causar heridas graves. No aflojes la abrazadera, la tapa ni ninguna conexión para bajar la lectura. Si el manómetro se acerca al máximo de la etiqueta del filtro, apaga la bomba y déjala apagada hasta encontrar la causa."
+      ]
+    },
+    {
+      "heading": "¿Cuál es la presión normal del filtro?",
+      "paragraphs": [
+        "Tu presión normal es la que marca con el filtro limpio, a la velocidad de bomba que usas siempre. Una piscina puede estar en 10 PSI y otra en 20, y las dos pueden estar bien.",
+        "Cuánto tiene que subir para pedir limpieza depende del modelo. Pentair indica 10 PSI sobre la presión inicial para su Clean & Clear Plus. Hayward indica de 7 a 10 para los filtros de cartucho SwimClear y de 8 a 10 para sus filtros DE. Tu manual trae el número del tuyo."
+      ]
+    },
+    {
+      "heading": "¿Qué sube la presión?",
+      "paragraphs": [
+        "El momento en que cambió es tu mejor pista."
+      ],
+      "subsections": [
+        {
+          "heading": "Un filtro cargado",
+          "paragraphs": [
+            "Las hojas, las flores del roble, la tierra y las algas muertas se juntan hasta que al agua le cuesta pasar. Pista: la presión sube poco a poco durante semanas y las boquillas de retorno salen más débiles."
+          ]
+        },
+        {
+          "heading": "Una válvula o un retorno cerrado",
+          "paragraphs": [
+            "El agua tiene menos salidas. Pista: la presión subió de golpe justo después de que alguien movió una válvula o usó un limpiador."
+          ]
+        },
+        {
+          "heading": "Una velocidad de bomba más alta",
+          "paragraphs": [
+            "Las bombas de velocidad variable empujan más agua a mayor velocidad. Pista: la presión sigue el horario de la bomba. Compara siempre lecturas tomadas a la misma velocidad."
+          ]
+        },
+        {
+          "heading": "Un filtro que ya no queda limpio",
+          "paragraphs": [
+            "Pueden quedar aceites, minerales o material gastado. Pista: la presión sigue alta justo después de una buena limpieza, o vuelve a subir en pocos días."
+          ]
+        },
+        {
+          "heading": "Un manómetro que marca mal",
+          "paragraphs": [
+            "Pista: la aguja no regresa a cero con la bomba apagada, o nunca se mueve."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Lo que puedes revisar de forma segura",
+      "paragraphs": [
+        "En estas revisiones no hay que abrir nada con presión."
+      ],
+      "bullets": [
+        "Anota la presión y la velocidad de la bomba al mismo tiempo.",
+        "Mira el manómetro con la bomba apagada. Debe marcar cero.",
+        "Confirma que las válvulas de retorno estén abiertas y que las salidas no estén tapadas.",
+        "Después de cada limpieza, escribe la presión limpia y la fecha en una etiqueta cerca del filtro."
+      ]
+    },
+    {
+      "heading": "Cuándo llamar a un profesional",
+      "paragraphs": [
+        [
+          "Llama si la presión sigue alta después de una limpieza, si sube de golpe o si ves agua saliendo alrededor del filtro. Nuestro ",
+          {
+            "label": "servicio de limpieza de filtros",
+            "href": "/es/services/filter-cleaning/"
+          },
+          " incluye desarmar el filtro de forma segura y revisar sus piezas. Para ver cada cuánto suele necesitarlo cada tipo, lee nuestra ",
+          {
+            "label": "guía de filtros DE y de cartucho",
+            "href": "/es/guides/de-vs-cartridge-filter-cleaning-houston/"
+          },
+          "."
+        ]
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Qué significa una presión baja en el filtro?",
+      "a": "Muchas veces a la bomba no le llega suficiente agua. Revisa el nivel del agua y las canastas del skimmer y de la bomba. Una pieza dañada dentro del filtro o una velocidad de bomba más baja también pueden bajar la lectura."
+    },
+    {
+      "q": "¿La presión alta puede dañar mi equipo?",
+      "a": "Puede forzar los sellos y las piezas, y es peligrosa cerca del límite del filtro. Apaga la bomba si el manómetro se acerca al máximo de la etiqueta."
+    }
+  ]
+}

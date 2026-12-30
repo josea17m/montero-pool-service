@@ -5,12 +5,9 @@ import "../styles/global.css";
 import Navbar from "../components/Navbar.astro";
 import Footer from "../sections/Footer.astro";
 import ContactBar from "../components/ContactBar.astro";
-import { SITE, SERVICES } from "../data/site";
-
-interface AlternateLink {
-  hreflang: string;
-  href: string;
-}
+import { SITE } from "../data/site";
+import { getServices } from "../data/localized";
+import { pathPair, type Lang } from "../lib/i18n";
 
 interface BreadcrumbItem {
   name: string;
@@ -24,9 +21,10 @@ interface Props {
   description?: string;
   image?: string;
   imageAlt?: string;
-  lang?: "en" | "es";
+  lang?: Lang;
+  /** false when the page has no counterpart in the other language */
+  translated?: boolean;
   noindex?: boolean;
-  alternates?: AlternateLink[];
   breadcrumbs?: BreadcrumbItem[];
   extraSchemas?: Record<string, unknown>[];
   preloadHeroImage?: string;
@@ -36,10 +34,12 @@ const {
   title = "M&T Pool Service | Pool Cleaning & Maintenance in Houston & Richmond, TX",
   description = "Weekly pool maintenance, DE & cartridge filter cleaning, green-to-clean recovery & system checks in Richmond, Katy, Sugar Land & Houston, TX. (321) 404-9902.",
   image = "/og-image.jpg",
-  imageAlt = "Crystal clear residential swimming pool serviced by M&T Pool Service in Greater Houston, TX",
   lang = "en",
+  imageAlt = lang === "es"
+    ? "Piscina residencial cristalina cuidada por M&T Pool Service en Greater Houston, TX"
+    : "Crystal clear residential swimming pool serviced by M&T Pool Service in Greater Houston, TX",
   noindex = false,
-  alternates = [],
+  translated = !noindex,
   breadcrumbs = [],
   extraSchemas = [],
   preloadHeroImage,
@@ -50,6 +50,16 @@ const rawPath = Astro.url.pathname;
 const normalizedPath =
   rawPath === "/" ? "/" : rawPath.endsWith("/") ? rawPath : `${rawPath}/`;
 const canonicalURL = new URL(normalizedPath, SITE.url).toString();
+const pair = pathPair(rawPath);
+const alternates = translated
+  ? [
+      { hreflang: "en-US", href: `${SITE.url}${pair.en}` },
+      { hreflang: "es-US", href: `${SITE.url}${pair.es}` },
+      { hreflang: "x-default", href: `${SITE.url}${pair.en}` },
+    ]
+  : [];
+const homes = { en: "/", es: "/es/" };
+const switchHref = (translated ? pair : homes)[lang === "es" ? "en" : "es"];
 const ogImage = new URL(image, SITE.url).toString();
 const logoUrl = new URL("/logo-full.png", SITE.url).toString();
 
@@ -75,7 +85,9 @@ const localBusinessSchema = {
   name: SITE.name,
   alternateName: [...SITE.alternateNames],
   description:
-    "Family-owned residential pool service: weekly maintenance, cartridge and DE filter cleaning, green-to-clean pool restoration, and pool system checks serving Richmond, Katy, Sugar Land, Fulshear, Mission Bend, and Greater Houston, TX.",
+    lang === "es"
+      ? "Empresa familiar de servicio de piscinas residenciales: mantenimiento semanal, limpieza de filtros de cartucho y DE, recuperación de piscinas verdes y revisión del sistema en Richmond, Katy, Sugar Land, Fulshear, Mission Bend y el área de Houston, TX."
+      : "Family-owned residential pool service: weekly maintenance, cartridge and DE filter cleaning, green-to-clean pool restoration, and pool system checks serving Richmond, Katy, Sugar Land, Fulshear, Mission Bend, and Greater Houston, TX.",
   url: `${SITE.url}/`,
   telephone: "+1-321-404-9902",
   email: SITE.email,
@@ -125,8 +137,8 @@ const localBusinessSchema = {
   ],
   hasOfferCatalog: {
     "@type": "OfferCatalog",
-    name: "Pool Services",
-    itemListElement: SERVICES.map((service) => ({
+    name: lang === "es" ? "Servicios de piscina" : "Pool Services",
+    itemListElement: getServices(lang).map((service) => ({
       "@type": "Offer",
       url: new URL(service.href, SITE.url).toString(),
       itemOffered: {
@@ -228,9 +240,9 @@ const allSchemas = [
     data-umami-id={umamiWebsiteId || undefined}
     data-analytics-disabled={isPreviewBuild ? "1" : undefined}
   >
-    <Navbar lang={lang} overlay={overlayHeader} />
+    <Navbar lang={lang} overlay={overlayHeader} switchHref={switchHref} />
     <slot />
-    <Footer lang={lang} />
+    <Footer lang={lang} switchHref={switchHref} />
     <ContactBar lang={lang} />
 
     <!-- Analytics (Umami Cloud, cookieless, real users only) -->

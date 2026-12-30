@@ -1,0 +1,290 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import PageHero from "../PageHero.astro";
+import CtaBand from "../CtaBand.astro";
+import Faq from "../Faq.astro";
+import AreaLinks from "../AreaLinks.astro";
+import RichText from "../RichText.astro";
+import { SITE } from "../../data/site";
+import type { GuideItem } from "../../data/guides";
+import { getGuides, getServices, getGuideCategories } from "../../data/localized";
+import { localize, type Lang } from "../../lib/i18n";
+
+function toAnchorId(heading: string): string {
+  return heading
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/[^a-z0-9\s-]/g, "")
+    .trim()
+    .replace(/\s+/g, "-");
+}
+
+interface Props {
+  guide: GuideItem;
+  lang?: Lang;
+}
+
+const { guide, lang = "en" } = Astro.props;
+
+const t =
+  lang === "es"
+    ? {
+        home: "Inicio",
+        guides: "Guías para cuidar tu piscina",
+        tips: "Consejos",
+        updated: "Actualizado el",
+        reviewedBy: "Revisado por",
+        quickAnswer: "Respuesta rápida",
+        toc: "Contenido",
+        inThisGuide: "En esta guía",
+        sources: "Fuentes (en inglés)",
+        seeService: "Ver este servicio",
+        quickAnswers: "Preguntas rápidas",
+        more: "Más consejos",
+        where: "Dónde trabajamos",
+        ctaTitle: "¿Buscas un vecino que sepa de piscinas?",
+        ctaText: "Llama, manda un mensaje o una foto por WhatsApp. Contestamos el mismo día, en español o en inglés.",
+      }
+    : {
+        home: "Home",
+        guides: "Pool Care Guides",
+        tips: "Pool tips",
+        updated: "Updated",
+        reviewedBy: "Reviewed by",
+        quickAnswer: "Quick answer",
+        toc: "Table of contents",
+        inThisGuide: "In this guide",
+        sources: "Sources",
+        seeService: "See this service",
+        quickAnswers: "Quick answers",
+        more: "More pool tips",
+        where: "Where we work",
+        ctaTitle: "Need a neighbor who knows pools?",
+        ctaText: "Call, text or send a photo on WhatsApp. We answer the same day, in English or Spanish.",
+      };
+
+const services = getServices(lang);
+const relatedService = services.find((s) => s.slug === guide.relatedServiceSlug) ?? services[0];
+const categoryName = getGuideCategories(lang).find((c) => c.key === guide.category)?.name ?? guide.category;
+const otherGuides = getGuides(lang).filter((g) => g.slug !== guide.slug).sort((a, b) => {
+  const aSame = a.category === guide.category ? 0 : 1;
+  const bSame = b.category === guide.category ? 0 : 1;
+  return aSame - bSame;
+}).slice(0, 6);
+
+const breadcrumbs = [
+  { name: t.home, url: localize("/", lang) },
+  { name: t.guides, url: localize("/guides/", lang) },
+  { name: guide.title, url: guide.href },
+];
+
+const articleSchema = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  inLanguage: lang === "es" ? "es-US" : "en-US",
+  headline: guide.title,
+  description: guide.metaDescription,
+  image: new URL(guide.heroImage, SITE.url).toString(),
+  datePublished: guide.publishedDate,
+  dateModified: guide.updatedDate,
+  author: {
+    "@type": "Organization",
+    "@id": `${SITE.url}/#business`,
+    name: SITE.name,
+  },
+  publisher: {
+    "@type": "Organization",
+    "@id": `${SITE.url}/#business`,
+    name: SITE.name,
+    logo: {
+      "@type": "ImageObject",
+      url: new URL("/logo-full.png", SITE.url).toString(),
+    },
+  },
+  mainEntityOfPage: new URL(guide.href, SITE.url).toString(),
+};
+
+const faqSchema =
+  guide.faqs.length > 0
+    ? {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        mainEntity: guide.faqs.map((item) => ({
+          "@type": "Question",
+          name: item.q,
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: item.a,
+          },
+        })),
+      }
+    : null;
+
+const extraSchemas = faqSchema ? [articleSchema, faqSchema] : [articleSchema];
+
+const updated = new Date(`${guide.updatedDate}T12:00:00Z`).toLocaleDateString(lang === "es" ? "es-US" : "en-US", {
+  year: "numeric",
+  month: "long",
+  day: "numeric",
+  timeZone: "UTC",
+});
+
+const sectionAnchors = guide.sections.map((section) => ({
+  heading: section.heading,
+  id: toAnchorId(section.heading),
+}));
+const showToc = guide.sections.length >= 5;
+---
+
+<Layout
+  lang={lang}
+  title={guide.metaTitle}
+  description={guide.metaDescription}
+  noindex={Boolean(guide.draft)}
+  breadcrumbs={breadcrumbs}
+  extraSchemas={extraSchemas}
+  preloadHeroImage={guide.heroImage}
+>
+  <main>
+    {guide.draft && (
+      <div role="status" class="bg-sun text-ink border-b-2 border-ink">
+        <div class="wrap py-3 flex flex-wrap items-center gap-x-3 gap-y-1 text-[0.95rem] font-semibold">
+          <span class="inline-block bg-ink text-white text-[0.8rem] uppercase tracking-wider px-2.5 py-0.5 rounded">Draft</span>
+          <span>Local preview only (noindex). Excluded from production builds, listings, and sitemap until approved.</span>
+        </div>
+      </div>
+    )}
+    <PageHero
+      lang={lang}
+      title={guide.title}
+      lead={guide.summary}
+      image={{ src: guide.heroImage, alt: guide.heroAlt, width: guide.heroImageWidth, height: guide.heroImageHeight }}
+      crumbs={[{ name: t.home, href: localize("/", lang) }, { name: t.tips, href: localize("/guides/", lang) }, { name: categoryName }]}
+    >
+      <p class="mt-6 text-ink font-semibold">
+        {t.updated} {updated}
+        {guide.reviewedBy && ` · ${t.reviewedBy} ${guide.reviewedBy}`}
+        {" · "}
+        {guide.readTime}
+      </p>
+    </PageHero>
+
+    <div class="wrap py-8 md:py-12 grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_19rem] gap-x-16 gap-y-10">
+      <article class="prose-mt text-[1.125rem] min-w-0">
+        {guide.quickAnswer && (
+          <div class="bg-aqua border-l-4 border-pool rounded-r-xl p-6 md:p-7 mb-8">
+            <p class="text-[0.875rem] font-bold uppercase tracking-wider text-pool mb-2">{t.quickAnswer}</p>
+            <p class="text-ink leading-relaxed">
+              <RichText content={guide.quickAnswer} />
+            </p>
+          </div>
+        )}
+
+        {showToc && (
+          <nav aria-label={t.toc} class="bg-white border border-aqua-line rounded-xl p-5 md:p-6 mb-8">
+            <p class="font-bold text-ink text-[1rem] mb-3">{t.inThisGuide}</p>
+            <ol class="space-y-2 list-decimal pl-5 text-[1rem]">
+              {sectionAnchors.map((item) => (
+                <li>
+                  <a href={`#${item.id}`} class="link">{item.heading}</a>
+                </li>
+              ))}
+            </ol>
+          </nav>
+        )}
+
+        {guide.sections.map((section, idx) => (
+          <section id={sectionAnchors[idx].id}>
+            <h2>{section.heading}</h2>
+            {section.paragraphs.map((p) => (
+              <p><RichText content={p} /></p>
+            ))}
+            {section.bullets && (
+              <ul>
+                {section.bullets.map((b) => (
+                  <li><RichText content={b} /></li>
+                ))}
+              </ul>
+            )}
+            {section.subsections && section.subsections.map((sub) => (
+              <div class="mt-6">
+                <h3>{sub.heading}</h3>
+                {sub.paragraphs.map((p) => (
+                  <p><RichText content={p} /></p>
+                ))}
+                {sub.bullets && (
+                  <ul>
+                    {sub.bullets.map((b) => (
+                      <li><RichText content={b} /></li>
+                    ))}
+                  </ul>
+                )}
+              </div>
+            ))}
+            {section.images && section.images.map((img) => (
+              <figure class="my-7">
+                <img
+                  src={img.src}
+                  alt={img.alt}
+                  width={img.width}
+                  height={img.height}
+                  loading="lazy"
+                  decoding="async"
+                  class="w-full h-auto rounded-xl border border-aqua-line bg-white"
+                />
+                <figcaption class="mt-2.5 text-[0.95rem] text-body leading-snug">
+                  {img.caption}
+                </figcaption>
+              </figure>
+            ))}
+          </section>
+        ))}
+
+        {guide.sources && (
+          <section id="sources">
+            <h2>{t.sources}</h2>
+            <ul>
+              {guide.sources.map((source) => (
+                <li><a href={source.href} class="link">{source.label}</a></li>
+              ))}
+            </ul>
+          </section>
+        )}
+      </article>
+
+      <aside class="lg:pt-11">
+        <div class="lg:sticky lg:top-28 bg-sun rounded-xl p-6 text-ink">
+          <p class="title-md">{relatedService.name}</p>
+          <p class="mt-2">{relatedService.description}</p>
+          <a href={relatedService.href} data-track-event="service_click" data-track-location={`guide_${guide.slug}`} data-track-service={relatedService.slug} class="btn btn-ink w-full mt-5">{t.seeService}</a>
+        </div>
+      </aside>
+    </div>
+
+    {guide.faqs.length > 0 && (
+      <section class="band bg-aqua">
+        <div class="wrap grid lg:grid-cols-[1fr_1.7fr] gap-10 lg:gap-16">
+          <h2 class="title-lg">{t.quickAnswers}</h2>
+          <Faq items={guide.faqs} />
+        </div>
+      </section>
+    )}
+
+    <section class="py-14 md:py-20 bg-white">
+      <div class="wrap grid md:grid-cols-2 gap-10 lg:gap-20">
+        <div>
+          <h2 class="title-md mb-4">{t.more}</h2>
+          <ul class="space-y-3">
+            {otherGuides.map((other) => <li><a href={other.href} class="link">{other.title}</a></li>)}
+          </ul>
+        </div>
+        <div>
+          <h2 class="title-md mb-4">{t.where}</h2>
+          <AreaLinks lang={lang} />
+        </div>
+      </div>
+    </section>
+
+    <CtaBand lang={lang} title={t.ctaTitle} text={t.ctaText} location={`guide_${guide.slug}`} />
+  </main>
+</Layout>

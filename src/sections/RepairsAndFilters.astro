@@ -1,6 +1,8 @@
 ---
+import { localize, type Lang } from "../lib/i18n";
+
 interface Props {
-  lang?: "en" | "es";
+  lang?: Lang;
 }
 
 const { lang = "en" } = Astro.props;
@@ -22,7 +24,7 @@ const symptoms = isEs
             : "Text us a photo and we'll come prepared."}
         </p>
         <p class="mt-6">
-          <a href="/services/pool-repair/" data-track-event="service_click" data-track-location="services_grid" data-track-service="pool-repair" class="link">
+          <a href={localize("/services/pool-repair/", lang)} data-track-event="service_click" data-track-location="services_grid" data-track-service="pool-repair" class="link">
             {isEs ? "Todo lo que revisamos" : "Everything we check"}
           </a>
         </p>
@@ -37,7 +39,7 @@ const symptoms = isEs
     <div class="mt-16 md:mt-24 grid md:grid-cols-[1fr_1.2fr] bg-aqua rounded-xl overflow-hidden">
       <img
         src="/filter-beforeafter.webp"
-        alt={isEs ? "Cartucho de filtro de alberca y piscina recién lavado, apoyado en una pared de ladrillo" : "Freshly washed pool filter cartridge leaning against a brick wall"}
+        alt={isEs ? "Cartucho de filtro de piscina recién lavado, apoyado en una pared de ladrillo" : "Freshly washed pool filter cartridge leaning against a brick wall"}
         width="720"
         height="960"
         loading="lazy"
@@ -52,7 +54,7 @@ const symptoms = isEs
             : "Around here it's due every 3 to 6 months."}
         </p>
         <p class="mt-6">
-          <a href="/services/filter-cleaning/" data-track-event="service_click" data-track-location="services_grid" data-track-service="filter-cleaning" class="link !text-ink">
+          <a href={localize("/services/filter-cleaning/", lang)} data-track-event="service_click" data-track-location="services_grid" data-track-service="filter-cleaning" class="link !text-ink">
             {isEs ? "Ver la limpieza de filtros" : "See how we clean filters"}
           </a>
         </p>

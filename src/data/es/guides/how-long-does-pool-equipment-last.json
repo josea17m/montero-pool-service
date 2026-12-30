@@ -1,0 +1,95 @@
+{
+  "title": "¿Cuánto dura el equipo de una piscina?",
+  "metaTitle": "¿Cuánto dura el equipo de una piscina? | M&T Pool Service",
+  "metaDescription": "Mira los promedios publicados para bombas, calentadores y piezas de filtro, qué les acorta la vida y cómo decidir entre reparar y cambiar.",
+  "summary": "Los promedios publicados sirven para planear, pero el número real lo deciden tu agua, las horas de uso y el mantenimiento.",
+  "heroAlt": "Piscina de patio con una pared de piedra por donde cae agua",
+  "quickAnswer": "Para planear, los estudios del Departamento de Energía de Estados Unidos usan promedios de unos 4 a 7 años para las bombas de piscina, según el tipo, y de unos 11 años para los calentadores. La EPA indica de 2 a 4 años para los cartuchos de filtro y de 2 a 3 para las rejillas DE. Son promedios, no garantías. Un equipo bien cuidado puede durar más, y un agua mal balanceada puede acabar con él mucho antes.",
+  "sections": [
+    {
+      "heading": "Los promedios publicados, de un vistazo",
+      "paragraphs": [
+        "Estas cifras vienen de documentos federales. Algunas se apoyan en información de la industria de piscinas."
+      ],
+      "bullets": [
+        "Bombas de piscina: unos 4 a 7 años, según la clase de bomba (Departamento de Energía, 2017).",
+        "Calentadores de gas y bombas de calor para piscina: unos 11 años (Departamento de Energía, 2023).",
+        "Cartuchos de filtro: de 2 a 4 años (EPA WaterSense).",
+        "Rejillas de filtro DE: de 2 a 3 años (EPA WaterSense).",
+        "Arena de un filtro de arena: de 3 a 6 años (EPA WaterSense)."
+      ]
+    },
+    {
+      "heading": "¿Y las celdas de sal?",
+      "paragraphs": [
+        [
+          "No hemos encontrado un promedio independiente para las celdas de sal. Su vida depende de las horas de uso, los ajustes y el sarro, así que revisa las horas de operación si tu sistema las muestra. Nuestra ",
+          {
+            "label": "guía de piscinas de sal",
+            "href": "/es/guides/saltwater-vs-chlorine-pool-houston-tx/"
+          },
+          " explica cómo cuidar una."
+        ]
+      ]
+    },
+    {
+      "heading": "¿Qué le acorta la vida al equipo?",
+      "paragraphs": [
+        "Casi todo esto está en tus manos."
+      ],
+      "bullets": [
+        "Agua fuera de balance. Un pH bajo puede corroer el metal y las piezas del calentador, y un pH y una dureza altos dejan sarro.",
+        "Una bomba trabajando con la canasta llena, con poca agua o con aire en la línea.",
+        "Dejar alta la presión del filtro durante semanas.",
+        "Agua que se congela atrapada dentro del equipo.",
+        "Inundaciones o mala ventilación alrededor de motores y electrónica."
+      ]
+    },
+    {
+      "heading": "¿Reparar o cambiar?",
+      "paragraphs": [
+        "La edad por sí sola no es razón para cambiar algo que funciona. Sirve cuando ya hay una reparación sobre la mesa. Hazte estas preguntas:"
+      ],
+      "bullets": [
+        "¿Todavía se consigue la pieza y el equipo está en garantía?",
+        "¿Es la primera falla o una de varias?",
+        "¿Lo causó otra cosa, como una entrada de aire o un mal balance del agua? Si es así, a un equipo nuevo le va a pasar lo mismo.",
+        "¿La reparación es una parte pequeña o casi toda la máquina?"
+      ]
+    },
+    {
+      "heading": "Cómo sacarle más años",
+      "paragraphs": [
+        "Mantén el pH y el cloro en rango, vacía las canastas cada semana, limpia el filtro cuando la presión lo pida y sigue el calendario de servicio de cada manual. Guarda juntos los manuales y las fechas de instalación, porque las garantías muchas veces los piden."
+      ]
+    },
+    {
+      "heading": "Cuándo llamar a un profesional",
+      "paragraphs": [
+        [
+          "Llama cuando algo gotea, dispara el breaker, hace más ruido o ya no rinde. Encontramos la causa y te explicamos tus opciones con nuestra ",
+          {
+            "label": "revisión del sistema",
+            "href": "/es/services/pool-repair/"
+          },
+          ". Si es la bomba, nuestra ",
+          {
+            "label": "guía de problemas de la bomba",
+            "href": "/es/guides/pool-pump-repair-vs-replace-variable-speed-texas/"
+          },
+          " entra en más detalle."
+        ]
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Debo cambiar todo el equipo al mismo tiempo?",
+      "a": "Normalmente no. Cada pieza envejece distinto. Puede tener sentido planear juntas las que deben trabajar como sistema, por ejemplo una bomba nueva con un control más viejo."
+    },
+    {
+      "q": "¿La bomba dura más si trabaja menos horas?",
+      "a": "Menos horas puede significar menos desgaste, pero la piscina sigue necesitando suficiente circulación y filtración. No recortes tanto el tiempo que el agua lo sufra."
+    }
+  ]
+}

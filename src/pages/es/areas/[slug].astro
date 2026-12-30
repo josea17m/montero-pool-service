@@ -1,0 +1,12 @@
+---
+import AreaPage from "../../../components/pages/AreaPage.astro";
+import { getAreas } from "../../../data/localized";
+
+export function getStaticPaths() {
+  return getAreas("es").map((area) => ({ params: { slug: area.slug }, props: { area } }));
+}
+
+const { area } = Astro.props;
+---
+
+<AreaPage area={area} lang="es" />

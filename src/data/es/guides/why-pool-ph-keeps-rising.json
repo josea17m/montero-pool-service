@@ -1,0 +1,189 @@
+{
+  "title": "¿Por qué sigue subiendo el pH de mi piscina?",
+  "metaTitle": "¿Por qué sigue subiendo el pH de mi piscina? | M&T Pool Service",
+  "metaDescription": "Conoce las razones comunes por las que sube el pH de la piscina, qué revisar en tus pruebas y cuándo llamar a un técnico en Houston o Richmond.",
+  "summary": "Una guía práctica para entender por qué el pH de la piscina sigue subiendo, qué revisar en los resultados de tus pruebas y cuándo llamar a un técnico.",
+  "heroAlt": "Ilustración de una escala de colores de pH que sube de 7.2 hacia 8.0 sobre olas azules de agua",
+  "quickAnswer": "El pH de la piscina casi siempre sigue subiendo porque el agua que se mezcla con aire suelta dióxido de carbono (CO2), porque un generador de cloro por sal saca más CO2 al trabajar, porque la alcalinidad total (TA) está alta, o porque un plaster nuevo o un agua de llenado alcalina empujan la química hacia arriba. La causa exacta cambia de una piscina a otra, así que lo mejor es empezar por probar juntos el pH y la alcalinidad total antes de ajustar nada.",
+  "sections": [
+    {
+      "heading": "¿Qué hace que suba el pH de la piscina?",
+      "paragraphs": [
+        "En las piscinas de casa de Greater Houston y Fort Bend County, el pH que sube suele venir de procesos físicos y químicos normales, no de una sola falla repentina. Saber qué factor corresponde a tu piscina te ayuda a dejar de perseguir la misma lectura cada semana."
+      ],
+      "subsections": [
+        {
+          "heading": "Aire y movimiento en la superficie",
+          "paragraphs": [
+            "El dióxido de carbono (CO2) disuelto actúa como un ácido suave en el agua. Cada vez que el agua salpica o se mezcla con fuerza con el aire (en caídas de spas elevados, cascadas de piedra, chorros del patio, boquillas de retorno que apuntan hacia arriba o un fin de semana con mucha gente nadando), el CO2 se escapa al aire y el pH sube.",
+            "Pista para distinguirlo: el pH sube más rápido después de usar varias horas las cascadas o los chorros del spa, mientras la alcalinidad total queda más o menos igual."
+          ]
+        },
+        {
+          "heading": "Generadores de cloro por sal",
+          "paragraphs": [
+            [
+              "Los sistemas de sal como Pentair IntelliChlor o Hayward AquaRite convierten la sal disuelta en cloro por electrólisis. La celda también suelta burbujas muy pequeñas de hidrógeno, que ayudan a sacar del agua el CO2 disuelto, así que el pH tiende a subir semana tras semana (mira nuestra ",
+              {
+                "label": "comparación entre piscinas de sal y de cloro",
+                "href": "/es/guides/saltwater-vs-chlorine-pool-houston-tx/"
+              },
+              ")."
+            ],
+            "Pista para distinguirlo: el pH sube parejo cada semana aunque las cascadas estén apagadas, a veces con depósitos blancos de calcio en el azulejo de la línea del agua o dentro de la celda."
+          ]
+        },
+        {
+          "heading": "Alcalinidad total (TA) alta",
+          "paragraphs": [
+            [
+              "La alcalinidad total mide qué tanto resiste tu agua los cambios de pH. El ",
+              {
+                "label": "manual del IntelliChlor de Pentair",
+                "href": "https://www.pentair.com/content/dam/extranet/nam/pentair-pool/residential/sanitizers/intellichlor/intellichlor-installation-users-guide-ic15-ic20-ic40-ic60.pdf"
+              },
+              ", por ejemplo, da un rango de 80 a 120 ppm. Cuando la TA está muy por encima, el agua se resiste a quedarse en un pH más bajo y lo regresa hacia arriba rápido después de un ajuste."
+            ],
+            "Pista para distinguirlo: el pH vuelve a subir uno o dos días después de bajarlo, y tu prueba muestra una alcalinidad total de más de 120 ppm."
+          ]
+        },
+        {
+          "heading": "Plaster que está curando y agua de llenado alcalina",
+          "paragraphs": [
+            "Las piscinas de gunite con plaster nuevo o renovado sueltan hidróxido de calcio en el agua mientras cura, y eso sube mucho el pH y la alcalinidad durante el arranque y las primeras semanas. Rellenar con agua de la llave alcalina lo que se evapora en verano también puede ir subiendo el pH con el tiempo. El cloro líquido (hipoclorito de sodio) sube el pH cuando lo agregas, pero casi todo ese aumento se revierte cuando el cloro se gasta, así que rara vez es la causa principal de una subida constante.",
+            "Pista para distinguirlo: una piscina renovada hace poco, o que se rellena seguido en verano."
+          ]
+        }
+      ],
+      "images": [
+        {
+          "src": "/guides/why-pool-ph-keeps-rising/causes-ph-rise-es.webp",
+          "alt": "Ilustración con cuatro causas comunes de que suba el pH de la piscina: aire y salpicaduras, clorador de sal, alcalinidad total alta, y plaster nuevo o agua de llenado",
+          "caption": "Ilustración: cuatro mecanismos comunes que empujan hacia arriba el pH de una piscina residencial.",
+          "width": 1200,
+          "height": 675
+        }
+      ]
+    },
+    {
+      "heading": "Por qué importa un pH alto para el cloro y las superficies",
+      "paragraphs": [
+        [
+          "El ",
+          {
+            "label": "CDC recomienda",
+            "href": "https://www.cdc.gov/healthy-swimming/about/home-pool-and-hot-tub-water-treatment-and-testing.html"
+          },
+          " mantener el pH de la piscina entre 7.0 y 7.8 (el ",
+          {
+            "label": "manual del IntelliChlor de Pentair",
+            "href": "https://www.pentair.com/content/dam/extranet/nam/pentair-pool/residential/sanitizers/intellichlor/intellichlor-installation-users-guide-ic15-ic20-ic40-ic60.pdf"
+          },
+          " da un rango un poco más estrecho, de 7.2 a 7.8). Cuando el pH pasa de 8.0, el cloro libre mata gérmenes y previene algas claramente peor, aunque tu prueba muestre que hay cloro."
+        ],
+        "Un pH alto junto con una dureza de calcio o una alcalinidad total elevadas también lleva el agua a formar sarro: agua opaca, costra blanca en el azulejo y acumulación de calcio dentro de calentadores de gas y celdas de sal. Por el otro lado, dejar que el pH baje de 7.0 vuelve el agua corrosiva para el plaster y el equipo de metal, y aumenta la irritación de ojos y piel."
+      ],
+      "images": [
+        {
+          "src": "/guides/why-pool-ph-keeps-rising/ph-scale-es.webp",
+          "alt": "Ilustración de la escala de pH de una piscina, de 6.8 a 8.2, que marca el rango ideal de 7.2 a 7.8, el pH bajo y corrosivo por debajo de 7.0 y el pH alto por encima de 8.0",
+          "caption": "Ilustración: rango ideal de pH para una piscina residencial y qué pasa cuando la lectura baja o sube demasiado.",
+          "width": 1200,
+          "height": 675
+        }
+      ]
+    },
+    {
+      "heading": "Lo que puedes revisar primero con seguridad",
+      "paragraphs": [
+        "Antes de agregar ácido o un producto de alcalinidad, junta lecturas claras y revisa tu equipo. No adivines las dosis, porque la cantidad exacta depende de los galones reales de tu piscina, de la alcalinidad total que tienes y de la concentración del producto."
+      ],
+      "bullets": [
+        "Prueba juntos el pH y la alcalinidad total con buena luz natural, con un kit de gotas sin vencer (como uno de Taylor) o con tiras frescas. Ojo: un cloro muy alto (más de 10 ppm) puede alterar el indicador de pH de rojo de fenol. Sigue las instrucciones de tu kit sobre cloro alto antes de actuar con esa lectura.",
+        "Revisa las cascadas y las boquillas de retorno: fíjate si una caída de spa, una cascada o una boquilla que apunta hacia arriba trabaja casi todo el día.",
+        [
+          "Confirma las indicaciones químicas del fabricante de tu equipo: por ejemplo, el ",
+          {
+            "label": "manual del IntelliChlor de Pentair",
+            "href": "https://www.pentair.com/content/dam/extranet/nam/pentair-pool/residential/sanitizers/intellichlor/intellichlor-installation-users-guide-ic15-ic20-ic40-ic60.pdf"
+          },
+          " dice que nunca se use ácido seco (bisulfato de sodio) para ajustar el pH en zonas áridas con mucha evaporación y poca agua nueva, porque sus residuos se pueden acumular y dañar la celda de sal."
+        ],
+        "Agrega siempre el ácido al agua, nunca el agua al ácido. Agregar agua al ácido puede causar una reacción violenta.",
+        [
+          "Sigue siempre los ",
+          {
+            "label": "pasos de seguridad del CDC con químicos de piscina",
+            "href": "https://www.cdc.gov/mmwr/volumes/68/wr/mm6819a2.htm"
+          },
+          ": nunca mezcles ácido muriático con cloro ni con ningún otro químico (la mezcla puede soltar gas de cloro tóxico o causar una reacción violenta), lee la etiqueta completa, usa protección para los ojos y guantes resistentes a químicos, y guarda los químicos en seco y fuera del alcance de los niños."
+        ]
+      ]
+    },
+    {
+      "heading": "Hábitos que ayudan a tener un pH más estable",
+      "paragraphs": [
+        "Cuando la química ya está balanceada, unos hábitos simples hacen que el pH suba más despacio entre revisiones:"
+      ],
+      "bullets": [
+        "Apunta las boquillas de retorno un poco hacia abajo para que el agua circule bien sin romper la superficie más de lo necesario.",
+        "Programa las cascadas, los chorros y las caídas del spa para que trabajen menos horas al día, en vez de todo el tiempo cuando nadie usa el patio.",
+        "Lleva un registro semanal corto del pH, el cloro libre y la alcalinidad total, sobre todo después de lluvias fuertes en Houston o de fines de semana con mucha gente, para notar temprano los patrones.",
+        [
+          "Mantén al día la circulación y la filtración: con poco flujo es más difícil conservar el balance del agua, como explica nuestra ",
+          {
+            "label": "guía de limpieza de filtros DE y de cartucho",
+            "href": "/es/guides/de-vs-cartridge-filter-cleaning-houston/"
+          },
+          "."
+        ]
+      ]
+    },
+    {
+      "heading": "Cuándo llamar a un técnico de piscinas",
+      "paragraphs": [
+        "Piensa en pedir una evaluación profesional si el pH vuelve a pasar de 8.0 cada pocos días aunque hayas reducido el movimiento del agua, si la alcalinidad total no regresa a su rango, si aparece sarro de calcio en el azulejo o en las placas de la celda, si el agua sigue opaca aunque haya cloro, o simplemente si prefieres no manejar ácido muriático.",
+        [
+          "Un técnico prueba todo el balance del agua (pH, cloro libre, alcalinidad total, dureza de calcio, ácido cianúrico y nivel de sal si aplica), revisa la circulación y el estado de la ",
+          {
+            "label": "limpieza del filtro",
+            "href": "/es/services/filter-cleaning/"
+          },
+          ", e inspecciona si hay sarro en la celda de sal o en el calentador. Para que la visita sea más rápida, ayuda que nos digas tus últimas dos o tres lecturas, el tipo de desinfectante, si hubo trabajo reciente de plaster y si tu piscina está en ",
+          {
+            "label": "Houston, TX",
+            "href": "/es/areas/houston-tx/"
+          },
+          " o en ",
+          {
+            "label": "Richmond, TX",
+            "href": "/es/areas/richmond-tx/"
+          },
+          "."
+        ],
+        [
+          "Si el pH de tu piscina no deja de subir, M&T Pool Service puede ayudarte a encontrar la causa y a mantener el agua balanceada con nuestras rutas de ",
+          {
+            "label": "mantenimiento semanal de piscinas",
+            "href": "/es/services/pool-maintenance/"
+          },
+          ". Llama o manda un mensaje al (321) 404-9902 para pedir una cotización a tu medida."
+        ]
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Un cloro alto puede hacer que mi prueba de pH salga más alta de lo que es?",
+      "a": "Sí. Un cloro libre muy alto (en general más de 10 ppm) puede interferir con el reactivo normal de pH, el rojo de fenol, y mover el color hacia el morado, así que el pH parece más alto de lo que es. Revisa las instrucciones de tu kit (muchos kits de Taylor explican qué hacer con cloro alto) o espera a que el cloro vuelva a su rango normal antes de ajustar el pH."
+    },
+    {
+      "q": "¿Debo usar ácido seco (bisulfato de sodio) para bajar el pH en una piscina de sal?",
+      "a": "Revisa primero el manual de tu generador de cloro por sal. El manual del IntelliChlor de Pentair, por ejemplo, dice que nunca se use ácido seco en zonas áridas con mucha evaporación y poca agua nueva, porque sus residuos se pueden acumular y dañar la celda de sal. Indica el ácido muriático como el producto para bajar el pH."
+    },
+    {
+      "q": "¿La lluvia fuerte de Houston sube o baja el pH de la piscina?",
+      "a": "El agua de lluvia es un poco ácida, pero una lluvia fuerte también mezcla aire en la superficie y arrastra a la piscina materia orgánica y agua del patio, y eso puede mover el pH hacia cualquier lado según la alcalinidad que ya tenías. Prueba siempre el pH, la alcalinidad total y el cloro después de una tormenta antes de agregar químicos."
+    }
+  ]
+}

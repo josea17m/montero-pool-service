@@ -1,6 +1,7 @@
 ---
 import { SITE } from "../data/site";
 import Icon from "./Icon.astro";
+import { localize, type Lang } from "../lib/i18n";
 
 interface Props {
   title: string;
@@ -8,9 +9,11 @@ interface Props {
   location: string;
   service?: string;
   quoteLabel?: string;
+  lang?: Lang;
 }
 
-const { title, text, location, service, quoteLabel = "Get a free quote" } = Astro.props;
+const { title, text, location, service, lang = "en" } = Astro.props;
+const { quoteLabel = lang === "es" ? "Cotización gratis" : "Get a free quote" } = Astro.props;
 ---
 
 <section class="bg-pool text-white on-dark">
@@ -20,7 +23,7 @@ const { title, text, location, service, quoteLabel = "Get a free quote" } = Astr
       <p class="lead mt-4 max-w-[34em]">{text}</p>
     </div>
     <div class="flex flex-col sm:flex-row lg:flex-col xl:flex-row gap-3 lg:justify-end">
-      <a href="/#contact-us" data-track-event="quote_click" data-track-location={location} data-track-service={service} class="btn btn-sun">
+      <a href={localize("/#contact-us", lang)} data-track-event="quote_click" data-track-location={location} data-track-service={service} class="btn btn-sun">
         {quoteLabel}
       </a>
       <a href={SITE.phoneHref} data-track-event="call_click" data-track-location={location} data-track-service={service} class="btn btn-line whitespace-nowrap">

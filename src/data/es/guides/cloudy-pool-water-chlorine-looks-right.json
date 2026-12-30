@@ -1,0 +1,96 @@
+{
+  "title": "¿Por qué mi piscina está turbia si el cloro sale bien?",
+  "metaTitle": "¿Por qué mi piscina está turbia si el cloro sale bien? | M&T Pool Service",
+  "metaDescription": "¿Piscina turbia pero el cloro sale bien? Revisa el pH, la circulación, el filtro, los químicos recientes y las algas, y aprende cuándo no hay que nadar.",
+  "summary": "El cloro es solo una parte del agua clara. Esto es lo demás que debes revisar, y cuándo el agua turbia es un problema de seguridad.",
+  "heroAlt": "Vista de cerca de agua clara de piscina con sol en la superficie",
+  "quickAnswer": "Que el cloro salga normal no descarta el agua turbia. Las causas más comunes son un pH alto, un filtro sucio o poca circulación, químicos que no se han disuelto, minerales que forman sarro o algas que apenas empiezan. Si no ves claramente el fondo en el punto más hondo, que nadie entre hasta que el agua se aclare.",
+  "sections": [
+    {
+      "heading": "Primero, la seguridad",
+      "paragraphs": [
+        "El agua turbia puede esconder a un nadador en apuros. Los departamentos de salud piden a los operadores de piscinas cerrarlas cuando el agua está turbia o no se ve el fondo, y la misma regla tiene sentido en casa. Mira el punto más hondo desde la orilla. Si no distingues bien el piso, nadie nada."
+      ]
+    },
+    {
+      "heading": "¿Qué enturbia el agua cuando el cloro está bien?",
+      "paragraphs": [
+        "Cada causa deja una pista un poco distinta. Puede haber más de una a la vez."
+      ],
+      "subsections": [
+        {
+          "heading": "pH o alcalinidad altos",
+          "paragraphs": [
+            [
+              "Cuando el pH sube, el cloro funciona peor y los minerales se separan del agua con más facilidad. Puedes tener un buen número de cloro y aun así un agua mal tratada. Pista: tu prueba de pH marca más de 7.8. Nuestra guía sobre ",
+              {
+                "label": "por qué el pH de la piscina sigue subiendo",
+                "href": "/es/guides/why-pool-ph-keeps-rising/"
+              },
+              " explica las razones."
+            ]
+          ]
+        },
+        {
+          "heading": "Un filtro sucio o poca circulación",
+          "paragraphs": [
+            "Las partículas finas se quedan en el agua cuando el filtro está cargado o la bomba no mueve suficiente agua. Pista: las boquillas de retorno salen más débiles de lo normal, o el manómetro del filtro marca bastante más que su presión limpia."
+          ]
+        },
+        {
+          "heading": "Algo que acabas de agregar",
+          "paragraphs": [
+            "Los productos granulados que no se han disuelto pueden enturbiar el agua. También un producto alcalino echado en un solo punto, porque ahí los minerales pueden separarse del agua. Pista: lo turbio apareció poco después de un tratamiento."
+          ]
+        },
+        {
+          "heading": "Aire en el sistema",
+          "paragraphs": [
+            "Las burbujas muy pequeñas pueden parecer agua turbia. Pista: ves burbujas en las boquillas de retorno, y un vaso con agua de la piscina se aclara después de unos minutos."
+          ]
+        },
+        {
+          "heading": "Algas que apenas empiezan",
+          "paragraphs": [
+            "Las algas pueden opacar el agua antes de que veas algo verde. Pista: las paredes o los escalones se sienten resbalosos, o el cloro baja más rápido de lo normal."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Lo que puedes revisar hoy",
+      "paragraphs": [
+        "Sigue estos pasos en orden antes de comprar un clarificador. Cambia una sola cosa a la vez para saber qué ayudó."
+      ],
+      "bullets": [
+        "Prueba el cloro libre y el pH juntos, con reactivos frescos. El CDC recomienda un pH de 7.0 a 7.8 y al menos 1 ppm de cloro libre, o al menos 2 ppm si la piscina usa estabilizador.",
+        "Vacía las canastas del skimmer y comprueba que el agua llegue a la boca del skimmer.",
+        "Compara la presión del filtro con la lectura que tenía justo después de su última limpieza.",
+        "Anota qué se agregó en los últimos dos días y cuánto."
+      ]
+    },
+    {
+      "heading": "Cuándo llamar a un profesional",
+      "paragraphs": [
+        [
+          "Pide ayuda si el fondo sigue sin verse bien, si lo turbio regresa después de cada tratamiento o si la presión del filtro vuelve a subir rápido después de una limpieza. En el ",
+          {
+            "label": "mantenimiento semanal de piscinas",
+            "href": "/es/services/pool-maintenance/"
+          },
+          " probamos el agua y revisamos el equipo juntos, porque el agua turbia muchas veces tiene que ver con los dos."
+        ]
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo nadar con el agua un poco turbia si el cloro está normal?",
+      "a": "No, si no ves claramente el fondo en el punto más hondo. La visibilidad es una revisión de seguridad por sí sola, aparte de la lectura de cloro."
+    },
+    {
+      "q": "¿Debo dejar la bomba más tiempo cuando la piscina está turbia?",
+      "a": "Más circulación suele ayudar mientras encuentras la causa. Un departamento de salud de condado aconseja filtrar día y noche hasta que el agua se aclare. Si la presión del filtro está alta, límpialo primero."
+    }
+  ]
+}

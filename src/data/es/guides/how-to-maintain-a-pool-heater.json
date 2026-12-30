@@ -1,0 +1,91 @@
+{
+  "title": "¿Cómo doy mantenimiento al calentador de mi piscina?",
+  "metaTitle": "¿Cómo doy mantenimiento al calentador de mi piscina? | M&T Pool Service",
+  "metaDescription": "Cuidado del calentador en casa: balance del agua, aire libre alrededor, servicio anual y heladas, y las señales que piden apagarlo.",
+  "summary": "Agua balanceada, espacio libre alrededor y una visita al año de un técnico calificado hacen casi todo el trabajo.",
+  "heroAlt": "Piscina de patio con spa elevado y plataforma de azulejo bajo el agua, con cielo nublado",
+  "quickAnswer": "Mantén el agua balanceada, deja libre el área alrededor del calentador y pide que lo inspeccione una vez al año un técnico calificado. El manual del MasterTemp 125 de Pentair da de 7.4 a 7.6 como pH ideal y dice que la garantía no cubre daños al intercambiador de calor por agua mal balanceada. Deja el gas, el quemador y lo eléctrico a un profesional.",
+  "sections": [
+    {
+      "heading": "Cuándo apagarlo y llamar",
+      "paragraphs": [
+        "Algunas señales no deben esperar a la próxima visita."
+      ],
+      "bullets": [
+        "Huele a gas. No toques ningún interruptor ni uses un teléfono cerca. Aléjate y llama a la compañía de gas desde otro lugar.",
+        "Alguna parte del calentador estuvo bajo el agua. Pentair dice que no lo uses hasta que lo inspeccione un técnico, y eso importa después de una inundación en Houston.",
+        "Oyes agua hirviendo adentro, o el tubo de salida se siente caliente y no solo un poco tibio. Puede que no esté pasando suficiente agua.",
+        "Los ductos de ventilación tienen grietas, óxido, manchas o una conexión floja."
+      ]
+    },
+    {
+      "heading": "Protégelo con agua balanceada",
+      "paragraphs": [
+        [
+          "Cada gota de agua caliente pasa por una pieza de metal llamada intercambiador de calor. El agua con pH bajo la puede corroer. Un pH alto puede dejar sarro adentro, y eso bloquea el flujo. Si tu pH no se queda abajo, nuestra guía sobre ",
+          {
+            "label": "por qué el pH sigue subiendo",
+            "href": "/es/guides/why-pool-ph-keeps-rising/"
+          },
+          " puede ayudar."
+        ],
+        "No pongas tabletas de cloro en el skimmer. Cuando la bomba se apaga, un cloro muy fuerte puede llegar al calentador y corroerlo. El manual de Pentair lo advierte directamente."
+      ]
+    },
+    {
+      "heading": "Lo que puedes hacer durante el año",
+      "paragraphs": [
+        "Estas tareas son seguras porque no abres el calentador."
+      ],
+      "bullets": [
+        "Mantén lejos del equipo las hojas, plantas, cajas y químicos guardados. Los vapores de los químicos lo pueden dañar.",
+        "Busca fugas, óxido o nidos alrededor de la ventilación.",
+        "Mantén limpios el filtro y las canastas para que el agua fluya bien.",
+        "Prueba las alarmas de monóxido de carbono de tu casa.",
+        "Guarda el manual donde lo encuentres."
+      ]
+    },
+    {
+      "heading": "La visita profesional de cada año",
+      "paragraphs": [
+        "El manual de Pentair pide que un técnico capacitado inspeccione y dé servicio cada año al sistema de calefacción, incluida la ventilación. En nuestra zona, un buen momento es al empezar el otoño, antes de que lo necesites."
+      ]
+    },
+    {
+      "heading": "Qué hacer antes de una helada",
+      "paragraphs": [
+        [
+          "El agua atrapada en un calentador se puede congelar y agrietarlo, y la garantía de este manual no cubre ese daño. Las instrucciones cambian según el modelo: algunos se apagan y se vacían, y otros dependen de la protección contra heladas. Busca las del tuyo antes del invierno y mira nuestra ",
+          {
+            "label": "guía para proteger la piscina de heladas en Houston",
+            "href": "/es/guides/houston-pool-freeze-protection/"
+          },
+          "."
+        ]
+      ]
+    },
+    {
+      "heading": "Cuándo llamar a un profesional",
+      "paragraphs": [
+        [
+          "Llama si el calentador no prende, se apaga solo, muestra un error o tarda mucho más que antes. Nuestro ",
+          {
+            "label": "equipo",
+            "href": "/es/services/pool-repair/"
+          },
+          " puede revisar el flujo y los controles y decirte qué necesita."
+        ]
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo dejar prendido el calentador todo el invierno?",
+      "a": "Revisa tu manual. Pentair advierte que usar el MasterTemp 125 sin parar con el agua por debajo de 68°F causa condensación que daña el calentador y anula la garantía."
+    },
+    {
+      "q": "¿Esto aplica a una bomba de calor?",
+      "a": "Lo básico sí: agua balanceada, aire libre alrededor y servicio regular. Los detalles son distintos, así que usa el manual de tu modelo."
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "title": "Servicio semanal o mensual: ¿cuál necesita mi piscina?",
+  "metaTitle": "Servicio semanal o mensual: ¿cuál necesita mi piscina? | M&T Pool Service",
+  "metaDescription": "Compara el servicio semanal y el mensual por lo que pasa entre visitas: cloro, canastas, basura y equipo. Mira a quién le puede servir el mensual.",
+  "summary": "La pregunta de verdad es quién cuida la piscina los días en que nadie viene.",
+  "heroAlt": "Piscina y spa de agua azul clara dentro de una estructura con malla",
+  "quickAnswer": "El servicio semanal le queda bien a la mayoría de las piscinas en uso, porque el cloro, el pH y la basura cambian en pocos días. Las visitas mensuales solo funcionan si tú pruebas, balanceas y limpias la piscina el resto del mes. No hemos encontrado un estudio que compare los dos, así que esta es nuestra opinión profesional, basada en lo que las piscinas necesitan entre visitas.",
+  "sections": [
+    {
+      "heading": "Qué cambia entre visitas",
+      "paragraphs": [
+        "Una piscina no espera a su próxima cita. En una semana normal cerca de Houston:"
+      ],
+      "bullets": [
+        "El sol, los nadadores y la basura gastan el cloro.",
+        "El pH se puede mover, sobre todo con un sistema de sal o con cascadas y fuentes.",
+        "Las canastas se llenan de hojas y frenan el agua. Pentair dice que hay que revisar la canasta de la bomba al menos una vez por semana.",
+        "La lluvia, el viento o una fiesta pueden cambiarlo todo en una tarde."
+      ]
+    },
+    {
+      "heading": "Semanal y mensual, lado a lado",
+      "paragraphs": [
+        "Piensa en quién hace cada trabajo."
+      ],
+      "subsections": [
+        {
+          "heading": "Con servicio semanal",
+          "paragraphs": [
+            "Un técnico prueba, balancea, limpia y mira el equipo más o menos cada siete días. Los cambios pequeños se corrigen más fácil. Tú sigues probando entre visitas y vacías una canasta después de un día con viento."
+          ]
+        },
+        {
+          "heading": "Con servicio mensual",
+          "paragraphs": [
+            "Tú eres quien más la cuida durante unas cuatro semanas seguidas. La visita es una revisión. Si nadie prueba entre medio, un cloro bajo puede pasar sin notarse el tiempo suficiente para que empiecen las algas."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Cuándo podría bastar el mensual",
+      "paragraphs": [
+        "Le puede servir a un dueño que cumple todo esto:"
+      ],
+      "bullets": [
+        "Ya tienes un buen kit de prueba y lo usas.",
+        "Te sientes cómodo agregando químicos según la etiqueta.",
+        "Sacas hojas, cepillas y vacías canastas cada semana.",
+        "Estás en casa la mayor parte del año."
+      ]
+    },
+    {
+      "heading": "Lo que ninguno de los dos reemplaza",
+      "paragraphs": [
+        "El CDC aconseja a los dueños de piscinas probar el cloro y el pH al menos dos veces al día, y más seguido con muchos nadadores. Ningún plan semanal o mensual hace eso por ti. El servicio te da un ajuste profesional y otro par de ojos. Las revisiones rápidas entre medio siguen siendo tuyas."
+      ]
+    },
+    {
+      "heading": "¿Y cada dos semanas?",
+      "paragraphs": [
+        "Vale el mismo razonamiento. Dos visitas al mes dejan unas dos semanas en las que alguien tiene que probar, dosificar y limpiar. Puede funcionar como apoyo para un dueño activo. No lo recomendamos como el único cuidado de una piscina."
+      ]
+    },
+    {
+      "heading": "Cómo elegir",
+      "paragraphs": [
+        [
+          "Sé honesto sobre cuánto vas a hacer un martes cualquiera. Si la respuesta es que no mucho, elige el semanal. Nuestros ",
+          {
+            "label": "planes de servicio",
+            "href": "/es/pricing/"
+          },
+          " muestran distintos niveles de cuidado semanal, y nuestra guía sobre ",
+          {
+            "label": "qué cambia una cotización",
+            "href": "/es/guides/pool-service-cost-richmond-katy-tx/"
+          },
+          " explica en qué nos fijamos."
+        ]
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo usar menos servicio en invierno?",
+      "a": "Las piscinas suelen necesitar menos cloro con el agua fría, pero las hojas, la lluvia y las heladas siguen pidiendo atención. Pregunta antes de cambiar el horario para que no se pase nada importante."
+    },
+    {
+      "q": "¿Se va a poner verde mi piscina con servicio mensual?",
+      "a": "No necesariamente. Depende de lo que hagas entre visitas, del clima y de cuánto se use la piscina. El riesgo es que nadie note un problema a tiempo."
+    }
+  ]
+}

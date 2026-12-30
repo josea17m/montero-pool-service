@@ -1,20 +1,22 @@
 ---
 import TileBand from "./TileBand.astro";
+import type { Lang } from "../lib/i18n";
 
 interface Props {
   title: string;
   lead: string;
+  lang?: Lang;
   crumbs: Array<{ name: string; href?: string }>;
   image?: { src: string; alt: string; width: number; height: number; position?: string };
 }
 
-const { title, lead, crumbs, image } = Astro.props;
+const { title, lead, crumbs, image, lang = "en" } = Astro.props;
 ---
 
 <section class="bg-aqua">
   <div class:list={["wrap grid gap-x-12", image && "md:grid-cols-[1.35fr_1fr]"]}>
     <div class="py-10 md:py-16 lg:py-20 self-center">
-      <nav aria-label="Breadcrumb" class="mb-6">
+      <nav aria-label={lang === "es" ? "Ruta de navegación" : "Breadcrumb"} class="mb-6">
         <ol class="flex flex-wrap gap-x-2 text-[0.95rem]">
           {crumbs.map((crumb, i) => (
             <li class="flex gap-2">

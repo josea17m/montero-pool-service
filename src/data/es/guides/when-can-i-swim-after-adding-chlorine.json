@@ -1,0 +1,70 @@
+{
+  "title": "¿Cuándo puedo nadar después de agregar cloro?",
+  "metaTitle": "¿Cuándo puedo nadar después de agregar cloro? | M&T Pool Service",
+  "metaDescription": "No te guíes solo por las horas. Lee la etiqueta y luego prueba: mira qué rango de cloro pide una etiqueta registrada por la EPA antes de volver a nadar.",
+  "summary": "La respuesta segura sale de la etiqueta del producto y de una prueba del agua, no de un número fijo de horas.",
+  "heroAlt": "Piscina de patio con spa elevado y plataforma de azulejo bajo el agua, con cielo nublado",
+  "quickAnswer": "Vuelve a nadar cuando la etiqueta del producto que usaste lo permita y una prueba lo confirme. Una etiqueta de cloro registrada por la EPA que revisamos dice que no entres hasta que el cloro libre esté entre 1 y 4 ppm. No hay un tiempo de espera que sirva para todas las piscinas, porque lo cambian la dosis, el sol, el movimiento del agua y el tamaño.",
+  "sections": [
+    {
+      "heading": "Por qué no hay un número fijo de horas",
+      "paragraphs": [
+        "Dos piscinas tratadas con el mismo producto pueden estar listas en momentos muy distintos. Una dosis pequeña en una piscina con sol y la bomba prendida baja rápido. Un tratamiento fuerte de noche, en una piscina con mucho estabilizador, puede seguir alto hasta bien entrado el día siguiente.",
+        "Por eso una prueba te dice más que un reloj."
+      ]
+    },
+    {
+      "heading": "Cómo decidir, paso a paso",
+      "paragraphs": [
+        "Sigue este orden cada vez que agregues cloro."
+      ],
+      "bullets": [
+        "Lee en la etiqueta las instrucciones para volver a entrar. La etiqueta del producto exacto que usaste siempre va primero.",
+        "Deja la bomba prendida para que el cloro se mezcle en toda la piscina.",
+        "Prueba el cloro libre y el pH. El CDC recomienda un pH de 7.0 a 7.8 y al menos 1 ppm de cloro libre, o al menos 2 ppm con estabilizador.",
+        "Confirma que ves claramente el fondo en el punto más hondo.",
+        "Si la lectura sigue por encima del límite de la etiqueta, espera y prueba otra vez."
+      ]
+    },
+    {
+      "heading": "Cuidado con el cero falso",
+      "paragraphs": [
+        "Justo después de un tratamiento fuerte, la prueba puede salir baja o en cero porque más de 10 ppm de cloro decoloran la muestra. Si acabas de agregar cloro y la prueba marca nada, no des por hecho que es seguro ni agregues más. Espera y luego prueba otra vez siguiendo las instrucciones de tu kit."
+      ]
+    },
+    {
+      "heading": "¿Y el ácido y otros productos?",
+      "paragraphs": [
+        "No uses las reglas del cloro para otros químicos. El ácido, los alguicidas, los clarificadores y los productos de choque tienen cada uno sus instrucciones. Agrégalos uno a la vez como indique la etiqueta y nunca mezcles químicos de piscina entre sí."
+      ]
+    },
+    {
+      "heading": "Cuándo llamar a un profesional",
+      "paragraphs": [
+        [
+          "Pide ayuda si el cloro sigue alto durante días, si no se mantiene para nada o si no sabes qué se agregó. Una piscina verde que necesita un tratamiento fuerte es trabajo para nuestro ",
+          {
+            "label": "servicio de recuperación de piscinas",
+            "href": "/es/services/pool-restore/"
+          },
+          ". Si prefieres no manejar químicos, nuestros ",
+          {
+            "label": "planes de servicio",
+            "href": "/es/pricing/"
+          },
+          " incluyen la prueba y el balance del agua."
+        ]
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo nadar justo después de la visita de servicio?",
+      "a": "Pregúntale a tu técnico qué se agregó ese día. La respuesta depende del producto y de la lectura, así que revisa el reporte de la visita o prueba el agua antes de entrar."
+    },
+    {
+      "q": "¿Es seguro si no huele a cloro?",
+      "a": "El olor no es una prueba confiable. El agua limpia y bien tratada muchas veces casi no huele. Usa un kit de prueba."
+    }
+  ]
+}

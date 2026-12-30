@@ -1,0 +1,90 @@
+---
+import ServicePage from "../../../components/ServicePage.astro";
+import { SITE, AREAS } from "../../../data/site";
+
+const steps = [
+  {
+    title: "Bombas",
+    desc: "¿La bomba hace ruido, gotea, pierde el cebado o no arranca? La revisamos y te decimos cuál es la causa.",
+  },
+  {
+    title: "Calentadores de piscina y spa",
+    desc: "¿El spa o la piscina no calienta? Revisamos el flujo de agua, el filtro, los ajustes y los códigos de error para encontrar por qué.",
+  },
+  {
+    title: "Fugas de tubería y daños por heladas",
+    desc: "Localizamos y reparamos tubería de PVC agrietada, fugas en los manifolds del equipo y conexiones dañadas por heladas para que dejes de perder agua y energía.",
+  },
+  {
+    title: "Automatización y sistemas de sal",
+    desc: "¿Problemas con la app, la protección contra heladas o el generador de cloro por sal? Revisamos sistemas Pentair, Hayward y Jandy y encontramos el problema.",
+  },
+  {
+    title: "Válvulas",
+    desc: "Reparamos o cambiamos válvulas de 3 vías y válvulas check atascadas, rotas o con fuga, para que el flujo entre el spa y la piscina funcione bien.",
+  },
+];
+
+const faqs = [
+  {
+    q: "¿Qué marcas de equipo revisan?",
+    a: "Revisamos equipo residencial de los principales fabricantes, como Pentair, Hayward, Jandy (Zodiac) y Raypak.",
+  },
+  {
+    q: "Mi spa se vacía hacia la piscina cuando se apaga la bomba. ¿Lo pueden arreglar?",
+    a: "Sí. Casi siempre es la tapa gastada de una válvula check o el sello de una válvula de paso, y lo podemos diagnosticar y reparar rápido.",
+  },
+  {
+    q: "¿Puedo mandar una foto de mi equipo para un diagnóstico más rápido?",
+    a: "Sí. Manda por mensaje o WhatsApp una foto o un video corto de la bomba, el filtro o el calentador al (321) 404-9902 y así llegamos preparados.",
+  },
+];
+
+const breadcrumbs = [
+  { name: "Inicio", url: "/es/" },
+  { name: "Revisión del sistema y reparación de fugas", url: "/es/services/pool-repair/" },
+];
+
+const serviceSchema = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  inLanguage: "es-US",
+  name: "Revisión del sistema de la piscina y reparación de fugas",
+  serviceType: "Diagnóstico del sistema de la piscina y reparación de fugas de tubería",
+  provider: { "@id": `${SITE.url}/#business` },
+  areaServed: AREAS.map((a) => `${a.city}, ${a.state}`),
+  description:
+    "Revisión del sistema de piscinas residenciales en Richmond, Katy, Sugar Land, Fulshear y Houston, TX: encontramos qué falla en la bomba, el filtro, el calentador, el sistema de sal o la automatización, y reparamos válvulas y fugas en tubería de PVC.",
+};
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((item) => ({
+    "@type": "Question",
+    name: item.q,
+    acceptedAnswer: { "@type": "Answer", text: item.a },
+  })),
+};
+---
+
+<ServicePage
+  lang="es"
+  slug="pool-repair"
+  metaTitle="Revisión del Sistema y Reparación de Fugas de Piscina en Houston, TX | M&T Pool Service"
+  metaDescription="¿Falla la bomba, el calentador o la sal? Revisamos el sistema, encontramos el problema y reparamos fugas en Richmond, Katy, Sugar Land, Fulshear y Houston, TX. (321) 404-9902."
+  schemas={[serviceSchema, faqSchema]}
+  breadcrumbs={breadcrumbs}
+  crumb="Revisión del sistema"
+  title="Revisión del sistema y reparación de fugas"
+  lead="Bomba, filtro, calentador, válvulas, sistema de sal o una fuga: lo revisamos, encontramos el problema y te decimos claro qué necesita."
+  image={{ src: "/pool6.webp", alt: "Piscina de patio con mesa de azulejo, spa y sombrilla en el área de Houston", width: 540, height: 960, position: "50% 45%" }}
+  stepsTitle="Lo que revisamos"
+  stepsIntro="Cuando una bomba se para en el calor de Texas, el agua puede ponerse verde en días. Trabajamos con Pentair, Hayward, Jandy y otras marcas principales, y nos movemos rápido."
+  ordered={false}
+  steps={steps}
+  areasPrefix="Revisión del sistema en "
+  faqTitle="Preguntas sobre la revisión"
+  faqs={faqs}
+  cta={{ title: "¿Algo no funciona?", text: "Llámanos o manda hoy mismo una foto del equipo.", quoteLabel: "Pedir una revisión" }}
+/>

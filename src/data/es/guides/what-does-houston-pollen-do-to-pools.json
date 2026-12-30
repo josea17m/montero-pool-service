@@ -1,0 +1,84 @@
+{
+  "title": "¿Qué le hace el polen de Houston a mi piscina?",
+  "metaTitle": "¿Qué le hace el polen de Houston a mi piscina? | M&T Pool Service",
+  "metaDescription": "¿Capa amarilla en la piscina en primavera? Mira cuándo hay más polen de árbol en Houston, qué les hace a canastas y filtros, y cómo distinguirlo de algas.",
+  "summary": "El polen es sobre todo un asunto de limpieza y de filtro. La clave es sacarlo de la superficie y no confundirlo con algas.",
+  "heroAlt": "Vista de cerca de agua clara de piscina con sol en la superficie",
+  "quickAnswer": "El polen deja una capa amarilla en la superficie, se junta en la línea del agua y le suma carga a tu filtro. La temporada de polen de árbol en Houston va más o menos de mediados de enero a mediados de abril. Sacarlo con red, tener limpias las canastas y vigilar la presión del filtro resuelve casi todo. El polen no es alga, pero se pueden parecer, así que revisa antes de tratar.",
+  "sections": [
+    {
+      "heading": "¿Cuándo es la temporada de polen en Houston?",
+      "paragraphs": [
+        "El Departamento de Salud de Houston mide el polen de árbol de mediados de enero a mediados de abril. El olmo de cedro (cedar elm) tiene su propia temporada en septiembre y octubre, y los pastos y hierbas suman más en otras épocas. La ciudad publica los conteos entre semana, así que puedes ver cuándo viene una semana pesada."
+      ]
+    },
+    {
+      "heading": "Qué hace el polen en el agua",
+      "paragraphs": [
+        "No hemos encontrado un estudio que mida el efecto del polen en las piscinas, así que esto es lo que vemos en las que cuidamos. Primero flota, se junta en las esquinas tranquilas y en el azulejo, y luego se hunde. El filtro atrapa una parte, y la presión puede subir más rápido que en otros meses.",
+        "El polen por sí solo no significa que tu cloro falló. Simplemente es más material con el que la piscina tiene que lidiar."
+      ]
+    },
+    {
+      "heading": "¿Polen o alga mostaza?",
+      "paragraphs": [
+        "Los dos pueden verse como polvo amarillo. Unas pistas ayudan:"
+      ],
+      "bullets": [
+        "El polen muchas veces aparece primero en la superficie, y también en tu carro y en los muebles del patio.",
+        "El alga mostaza suele estar en las paredes o el piso, muchas veces del lado con sombra, y regresa al mismo lugar después de cepillar.",
+        "Las paredes resbalosas, o un cloro que no deja de bajar, apuntan a algas."
+      ]
+    },
+    {
+      "heading": "Qué hacer en las semanas pesadas",
+      "paragraphs": [
+        "El polen más fácil de sacar es el que todavía flota."
+      ],
+      "bullets": [
+        "Sácalo con una red de malla fina, de preferencia antes de que empiece el viento.",
+        "Vacía más seguido las canastas del skimmer y de la bomba, con la bomba apagada.",
+        "Asegúrate de que el nivel del agua deje al skimmer jalar de la superficie.",
+        "Revisa la presión del filtro cada semana y compárala con la lectura limpia.",
+        "Cepilla la línea del agua antes de que la capa se seque en el azulejo.",
+        "Prueba el cloro y el pH como siempre, y ajusta según los resultados."
+      ]
+    },
+    {
+      "heading": "Cuándo limpiar el filtro",
+      "paragraphs": [
+        [
+          "Guíate por la presión y no por el calendario. Muchos manuales piden limpiarlo cuando sube unas 8 a 10 PSI sobre la lectura limpia, y Pentair incluye las flores del roble entre lo que cambia cada cuánto lo necesitas. Para muchas piscinas de aquí tiene sentido limpiarlo hacia el final de la temporada. Nuestra ",
+          {
+            "label": "guía de DE y cartucho",
+            "href": "/es/guides/de-vs-cartridge-filter-cleaning-houston/"
+          },
+          " explica cada tipo."
+        ]
+      ]
+    },
+    {
+      "heading": "Cuándo llamar a un profesional",
+      "paragraphs": [
+        [
+          "Llama si el polvo amarillo regresa siempre a los mismos puntos, si el agua se opaca o si la presión sube poco después de una limpieza. Podemos decirte si es polen o alga y encargarnos de la ",
+          {
+            "label": "limpieza de filtros",
+            "href": "/es/services/filter-cleaning/"
+          },
+          "."
+        ]
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo nadar con polen en la piscina?",
+      "a": "Si el agua está clara y balanceada, una capa ligera es más que nada una molestia. Quien tenga alergia al polen puede preferir sacarlo primero o esperar un conteo más bajo."
+    },
+    {
+      "q": "¿Debo darle un choque de cloro a la piscina por el polen?",
+      "a": "No de forma automática. Prueba primero. El cloro extra no saca el polen, así que primero van la red y el filtro."
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "title": "Algas verdes, mostaza o negras: ¿cuáles tengo en mi piscina?",
+  "metaTitle": "Algas verdes, mostaza o negras: ¿cuáles tengo en mi piscina? | M&T Pool Service",
+  "metaDescription": "Compara las algas verdes, mostaza y negras por aspecto, textura y lugar. Mira por qué el color engaña y qué hacer antes de comprar un alguicida.",
+  "summary": "El color, la textura y el lugar dan buenas pistas sobre las algas, pero el color solo te puede engañar.",
+  "heroAlt": "Agua verde oscuro en una piscina con malla antes del tratamiento",
+  "quickAnswer": "Las algas verdes suelen teñir el agua o cubrir las paredes. Las mostaza parecen polvo entre amarillo y café, muchas veces en la sombra, y aguantan mejor el cloro. Las negras forman manchas oscuras que se agarran a la superficie y resisten el cepillo. El color por sí solo no es prueba, porque los metales, las manchas, el polen y la tierra pueden verse parecidos.",
+  "sections": [
+    {
+      "heading": "Cómo distinguirlas",
+      "paragraphs": [
+        "Fíjate dónde está, cómo se siente y qué pasa cuando la cepillas."
+      ],
+      "subsections": [
+        {
+          "heading": "Algas verdes",
+          "paragraphs": [
+            "Pueden flotar y poner el agua verde, o dejar una capa resbalosa en paredes y escalones. Casi siempre salen fácil con el cepillo, y eso enturbia el agua alrededor."
+          ]
+        },
+        {
+          "heading": "Algas mostaza",
+          "paragraphs": [
+            "Parecen arena o polen sobre la pared o el piso, muchas veces del lado con sombra. Se levantan con un cepillado suave y luego se vuelven a asentar. Un departamento de salud de condado las describe como resistentes al cloro."
+          ]
+        },
+        {
+          "heading": "Algas negras",
+          "paragraphs": [
+            "Aparecen como manchas oscuras separadas, casi siempre en el plaster o en la lechada, y se sienten levantadas. En su mayoría no son algas de verdad. Un estudio de 2025 en 15 piscinas de Mallorca, España, encontró que en estas manchas dominaban las cianobacterias, que viven en una capa protectora llamada biopelícula. Esa capa ayuda a explicar por qué cuesta tanto quitarlas."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "¿Qué más podría ser?",
+      "paragraphs": [
+        "Antes de tratar, descarta lo que se parece."
+      ],
+      "bullets": [
+        "El agua verde pero clara puede ser cobre o hierro.",
+        "Las marcas café, azules o negras que nunca cambian pueden ser manchas de metal.",
+        "El polvo amarillo en primavera puede ser polen. Suele flotar antes de hundirse.",
+        "Las marcas café claro con forma de hoja suelen ser manchas de hojas."
+      ]
+    },
+    {
+      "heading": "Lo que puedes hacer primero",
+      "paragraphs": [
+        "Una buena información te evita comprar el producto equivocado."
+      ],
+      "bullets": [
+        "Toma una foto clara con luz de día y anota dónde crece.",
+        "Prueba el cloro libre, el pH y el estabilizador.",
+        "Cepilla una zona pequeña y mira si enturbia el agua, se vuelve a asentar o no se mueve.",
+        "Compara la etiqueta del producto con el tipo que tienes. El trabajo de laboratorio muestra que no todos los alguicidas controlan las mismas especies."
+      ]
+    },
+    {
+      "heading": "Cuándo llamar a un profesional",
+      "paragraphs": [
+        [
+          "Las manchas oscuras que regresan, o un agua que no deja ver a través, son buenas razones para llamar. Podemos verla en persona y explicarte las opciones con nuestro ",
+          {
+            "label": "servicio de recuperación de piscinas",
+            "href": "/es/services/pool-restore/"
+          },
+          ". Si se puso verde después de mucha lluvia, mira la ",
+          {
+            "label": "guía de recuperación después de una tormenta",
+            "href": "/es/guides/green-to-clean-after-texas-storms/"
+          },
+          "."
+        ]
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo nadar si hay algas en la piscina?",
+      "a": "Es mejor esperar. Las algas son señal de que el cloro no ha dado abasto, las superficies pueden estar resbalosas y el agua turbia puede esconder el fondo."
+    },
+    {
+      "q": "¿El cloro normal mata las algas negras?",
+      "a": "Es difícil, porque crecen dentro de una capa protectora pegada a la superficie. Casi siempre hay que quitarlas físicamente junto con el tratamiento correcto."
+    }
+  ]
+}

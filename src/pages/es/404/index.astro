@@ -1,0 +1,26 @@
+---
+import Layout from "../../../layouts/Layout.astro";
+import AreaLinks from "../../../components/AreaLinks.astro";
+import Icon from "../../../components/Icon.astro";
+import { SITE } from "../../../data/site";
+---
+
+<Layout
+  lang="es"
+  title="Página no encontrada | M&T Pool Service"
+  description="No encontramos la página que buscas. Conoce los servicios de mantenimiento, limpieza de filtros, revisión del sistema y restauración de M&T Pool Service en Greater Houston, TX."
+  noindex={true}
+>
+  <main class="bg-aqua">
+    <div class="wrap py-20 md:py-28">
+      <h1 class="title-xl max-w-[12em]">No encontramos esa página</h1>
+      <p class="lead mt-6 max-w-[34em]">Puede que el enlace haya cambiado. Vuelve al inicio o llámanos y te orientamos.</p>
+      <div class="mt-8 flex flex-col sm:flex-row gap-3">
+        <a href="/es/" class="btn btn-ink">Volver al inicio</a>
+        <a href={SITE.phoneHref} class="btn btn-line"><Icon name="phone" />{SITE.phoneDisplay}</a>
+      </div>
+      <h2 class="title-md mt-14 mb-4">¿Buscas tu ciudad?</h2>
+      <AreaLinks lang="es" />
+    </div>
+  </main>
+</Layout>

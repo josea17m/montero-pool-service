@@ -1,0 +1,98 @@
+{
+  "title": "¿Cómo vacío mi piscina, y debo hacerlo?",
+  "metaTitle": "¿Cómo vacío mi piscina, y debo hacerlo? | M&T Pool Service",
+  "metaDescription": "Antes de vaciar una piscina cerca de Houston, conoce el riesgo de que se levante y las reglas de Sugar Land, Fulshear y Houston. Cuándo llamar primero.",
+  "summary": "Aquí, vaciar una piscina casi nunca es trabajo para hacerlo uno mismo. Conoce primero el suelo, las reglas y las alternativas.",
+  "heroAlt": "Piscina clara con azulejo azul en la línea del agua",
+  "quickAnswer": "No vacíes por completo una piscina enterrada sin que antes la vea un profesional. Donde el agua del subsuelo está alta, una piscina vacía puede levantarse del suelo. Las ciudades también controlan a dónde va el agua: en general debe ir sin cloro y no puede inundar a un vecino. Muchos problemas se resuelven con tratamiento o cambiando parte del agua.",
+  "sections": [
+    {
+      "heading": "El riesgo de una piscina vacía",
+      "paragraphs": [
+        "El agua dentro de la piscina le hace peso hacia abajo. Cuando el suelo está mojado, el agua de abajo empuja hacia arriba. Si le quitas el peso, el casco puede agrietarse o levantarse. Puede pasar sin aviso, y la reparación es mayor.",
+        "La lluvia lo hace más probable, y en el área de Houston llueve bastante. No puedes saber cómo está el agua del subsuelo mirando el pasto."
+      ]
+    },
+    {
+      "heading": "¿De verdad necesitas vaciarla?",
+      "paragraphs": [
+        "Pregúntate qué problema quieres resolver."
+      ],
+      "bullets": [
+        [
+          "Agua verde: muchas veces se recupera con tratamiento, cepillado y filtración, como explica nuestra ",
+          {
+            "label": "guía para recuperar una piscina verde",
+            "href": "/es/guides/green-to-clean-after-texas-storms/"
+          },
+          "."
+        ],
+        "Estabilizador, dureza o sólidos disueltos altos: puede hacer falta cambiar parte del agua.",
+        "Manchas profundas, trabajo de plaster o algunas reparaciones: puede hacer falta vaciarla, planeado por un profesional.",
+        "Cuidado de rutina: la EPA dice que una piscina con buen mantenimiento solo debería vaciarse cada 3 a 7 años."
+      ]
+    },
+    {
+      "heading": "Reglas locales sobre a dónde puede ir el agua",
+      "paragraphs": [
+        "Las reglas cambian, así que confirma con tu ciudad antes de empezar. A diciembre de 2026, esto es lo que encontramos:"
+      ],
+      "subsections": [
+        {
+          "heading": "Sugar Land",
+          "paragraphs": [
+            "Es una infracción mandar agua de piscina con cloro al drenaje pluvial. La ciudad prefiere que el agua sin cloro vaya a tu propio pasto, sin inundar a los vecinos ni causar erosión. El drenaje pluvial solo se permite si el agua no tiene cloro, tiene un pH entre 6 y 9 y va sin algas, material de filtro ni residuos de ácido."
+          ]
+        },
+        {
+          "heading": "Fulshear",
+          "paragraphs": [
+            "Los residentes deben avisar a la ciudad por escrito al menos 24 horas antes de vaciar. El agua puede ir a tu jardín, o al drenaje pluvial con condiciones parecidas a las de Sugar Land. No se permite vaciar al drenaje sanitario."
+          ]
+        },
+        {
+          "heading": "Houston",
+          "paragraphs": [
+            "El código de la ciudad dice que las piscinas no se pueden construir para descargar en el drenaje sanitario ni en el drenaje público sin aprobación por escrito. No encontramos una guía simple para dueños de casa, así que llama al 311 y pregunta antes de vaciar."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Qué hacer antes de vaciar",
+      "paragraphs": [
+        "Esta es una lista para planear, no instrucciones para vaciar."
+      ],
+      "bullets": [
+        "Pide a un profesional que revise el tipo de piscina, el suelo y el clima.",
+        "Pregunta a tu ciudad, y a tu HOA si tienes, por las reglas de descarga.",
+        "Prueba el agua y confirma que ya no tiene cloro antes de que salga de la piscina.",
+        "Planea el llenado, para que la piscina no esté vacía más tiempo del necesario.",
+        "Mantén lejos a niños y mascotas. Una piscina vacía es un peligro de caída."
+      ]
+    },
+    {
+      "heading": "Cuándo llamar a un profesional",
+      "paragraphs": [
+        [
+          "Llama antes de bajar el agua más de unas pocas pulgadas. Si la razón es agua verde o descuidada, nuestro ",
+          {
+            "label": "servicio de recuperación de piscinas",
+            "href": "/es/services/pool-restore/"
+          },
+          " puede resolverlo sin vaciarla toda. Te diremos con honestidad si el tuyo es un caso en que conviene vaciar."
+        ]
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo bajar un poco el agua después de mucha lluvia?",
+      "a": "Es común regresar el nivel a la mitad del skimmer. Sigue las reglas de tu ciudad sobre a dónde va el agua, y asegúrate de que no tenga cloro si puede llegar a un drenaje pluvial."
+    },
+    {
+      "q": "¿Tengo que vaciar una piscina verde?",
+      "a": "Normalmente no. Muchas piscinas verdes se recuperan con tratamiento y filtración. Lo deciden el estado de la superficie y cuánta basura hay adentro."
+    }
+  ]
+}

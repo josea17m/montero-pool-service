@@ -1,0 +1,89 @@
+{
+  "title": "¿Cómo limpio el azulejo de la piscina?",
+  "metaTitle": "¿Cómo limpio el azulejo de la piscina? | M&T Pool Service",
+  "metaDescription": "Limpia el azulejo empezando por lo más suave, aprende por qué se forma el sarro blanco y qué evitar. El agua balanceada evita que regrese.",
+  "summary": "Primero averigua si es grasa o sarro mineral. Cada uno se trata distinto.",
+  "heroAlt": "Pared de piscina con azulejo mosaico azul junto al agua clara",
+  "quickAnswer": "Empieza con un cepillo suave y un limpiador que diga en la etiqueta que es para azulejo de piscina, y prueba primero en un punto pequeño. Una línea grasosa u oscura suele ser aceite y tierra, y se quita al tallar. Una costra dura, blanca o gris, suele ser sarro de calcio, ligado a una dureza alta junto con pH y alcalinidad altos. Corrige el agua, o el sarro va a regresar después de cualquier limpieza.",
+  "sections": [
+    {
+      "heading": "¿Grasa o sarro? Una revisión rápida",
+      "paragraphs": [
+        "Pásale la uña o un cepillo suave."
+      ],
+      "bullets": [
+        "Lisa, grasosa y oscura: una mezcla de protector solar, grasa del cuerpo, polen y polvo.",
+        "Áspera, blanca, gris o café claro: sarro mineral.",
+        "Verde o resbalosa: algas. Revisa primero el cloro.",
+        "Polvo que regresa entre los azulejos: puede ser la lechada misma, y vale la pena verlo de cerca."
+      ]
+    },
+    {
+      "heading": "Cómo limpiar la capa de grasa",
+      "paragraphs": [
+        "Poco y seguido funciona mejor que una tallada grande."
+      ],
+      "bullets": [
+        "Usa un cepillo suave de nylon o una fibra que no raye.",
+        "Elige un limpiador cuya etiqueta diga que es seguro para azulejo y agua de piscina. Los limpiadores de casa pueden hacer espuma o alterar la química.",
+        "Prueba en un punto escondido y revisa que no opaque el acabado.",
+        "Trabaja por secciones pequeñas a lo largo de la línea del agua."
+      ]
+    },
+    {
+      "heading": "Qué hacer con el sarro blanco",
+      "paragraphs": [
+        "El sarro es señal de agua fuera de balance. Un departamento de salud de condado lo relaciona con una dureza de calcio alta, casi siempre junto con pH y alcalinidad altos. Agrega un aviso útil: si ves sarro en las paredes, probablemente también hay en el calentador y la tubería.",
+        [
+          "Prueba el pH, la alcalinidad y la dureza de calcio antes de tallar. Nuestra guía sobre ",
+          {
+            "label": "el pH que sigue subiendo",
+            "href": "/es/guides/why-pool-ph-keeps-rising/"
+          },
+          " explica por qué sube ese número. El sarro ligero puede salir con un producto hecho para eso, usado tal como dice la etiqueta. El sarro grueso necesita herramientas y experiencia."
+        ]
+      ]
+    },
+    {
+      "heading": "Qué evitar",
+      "paragraphs": [
+        "La mayor parte del daño al azulejo que nos preocupa viene de limpiar con demasiada fuerza."
+      ],
+      "bullets": [
+        "Cepillos de alambre y raspadores de metal, que rayan y dejan marcas de óxido.",
+        "Mezclas caseras con ácido. El ácido puede lastimarte, comerse la lechada y la piedra, y reacciona de forma peligrosa con los productos de cloro.",
+        "Mezclar limpiadores, o usar cualquiera junto a un envase abierto de cloro.",
+        "Una hidrolavadora sobre lechada vieja o azulejo suelto."
+      ]
+    },
+    {
+      "heading": "Cómo mantenerlo limpio",
+      "paragraphs": [
+        "Cepilla la línea del agua cada semana, enjuágate el protector solar antes de nadar y mantén el pH y la dureza en rango. El agua que se evapora deja minerales, por eso el sarro aparece primero justo arriba del agua."
+      ]
+    },
+    {
+      "heading": "Cuándo llamar a un profesional",
+      "paragraphs": [
+        [
+          "Llama si la costra es gruesa, si el azulejo es de vidrio o piedra natural, o si hay piezas sueltas. Cepillamos el azulejo como parte del ",
+          {
+            "label": "mantenimiento semanal",
+            "href": "/es/services/pool-maintenance/"
+          },
+          " y podemos decirte si el sarro necesita una limpieza especializada."
+        ]
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo usar vinagre en el azulejo?",
+      "a": "Es un ácido, así que puede afectar la lechada y la piedra natural, y no resuelve el balance del agua que causa el sarro. Usa un producto para azulejo de piscina y pruébalo primero."
+    },
+    {
+      "q": "¿Tengo que bajar el agua para limpiar el azulejo?",
+      "a": "No para una limpieza normal. Puedes cepillar la línea del agua desde la orilla o desde adentro de la piscina."
+    }
+  ]
+}

@@ -54,17 +54,11 @@ const faqSchema = {
   })),
 };
 
-const alternates = [
-  { hreflang: "en-US", href: `${SITE.url}/` },
-  { hreflang: "es-US", href: `${SITE.url}/es/` },
-  { hreflang: "x-default", href: `${SITE.url}/` },
-];
 ---
 
 <Layout
   title="M&T Pool Service | Pool Cleaning & Maintenance in Houston & Richmond, TX"
   description="Family-owned pool service in Richmond, Katy, Sugar Land & Houston, TX. Weekly cleaning, filter cleaning, green pool recovery & system checks. (321) 404-9902."
-  alternates={alternates}
   extraSchemas={[faqSchema]}
   overlayHeader
 >

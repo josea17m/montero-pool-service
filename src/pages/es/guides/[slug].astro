@@ -1,0 +1,12 @@
+---
+import GuidePage from "../../../components/pages/GuidePage.astro";
+import { getVisibleGuidesIn } from "../../../data/localized";
+
+export function getStaticPaths() {
+  return getVisibleGuidesIn("es").map((guide) => ({ params: { slug: guide.slug }, props: { guide } }));
+}
+
+const { guide } = Astro.props;
+---
+
+<GuidePage guide={guide} lang="es" />

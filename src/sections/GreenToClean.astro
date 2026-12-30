@@ -1,9 +1,10 @@
 ---
 import BeforeAfter from "../components/BeforeAfter.astro";
 import { SITE } from "../data/site";
+import { localize, type Lang } from "../lib/i18n";
 
 interface Props {
-  lang?: "en" | "es";
+  lang?: Lang;
 }
 
 const { lang = "en" } = Astro.props;
@@ -14,7 +15,7 @@ const isEs = lang === "es";
   <div class="wrap grid lg:grid-cols-[1fr_1.35fr] gap-12 lg:gap-16 items-center">
     <div>
       <h2 class="title-lg !text-white">
-        {isEs ? "¿Tu alberca se puso verde? Le pasa a los mejores vecinos" : "Pool went green? It happens to good neighbors"}
+        {isEs ? "¿Tu alberca se puso verde? Le pasa hasta al mejor vecino" : "Pool went green? It happens to good neighbors"}
       </h2>
       <p class="lead mt-5 max-w-[24em]">
         {isEs ? "La mayoría vuelve a estar clara en 3 a 7 días. Desliza para ver." : "Most come back clear in 3 to 7 days. Slide to see."}
@@ -23,7 +24,7 @@ const isEs = lang === "es";
         <a href={SITE.whatsappHref} target="_blank" rel="noopener noreferrer" data-track-event="whatsapp_click" data-track-location={isEs ? "es_green" : "green_to_clean"} class="btn btn-sun">
           {isEs ? "Mándanos una foto" : "Send us a photo of yours"}
         </a>
-        <a href="/services/pool-restore/" data-track-event="service_click" data-track-location="services_grid" data-track-service="pool-restore" class="link">
+        <a href={localize("/services/pool-restore/", lang)} data-track-event="service_click" data-track-location="services_grid" data-track-service="pool-restore" class="link">
           {isEs ? "Cómo la recuperamos" : "How we bring it back"}
         </a>
       </div>

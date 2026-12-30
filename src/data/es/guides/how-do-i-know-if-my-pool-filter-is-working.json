@@ -1,0 +1,96 @@
+{
+  "title": "¿Cómo sé si el filtro de mi piscina está funcionando?",
+  "metaTitle": "¿Cómo sé si el filtro de mi piscina está funcionando? | M&T Pool Service",
+  "metaDescription": "Agua clara, presión estable y buen flujo de retorno son señales de un filtro que funciona. Aprende una revisión semanal simple y las señales de alerta.",
+  "summary": "Tres señales te dicen casi todo lo que necesitas: el agua, la presión y el flujo.",
+  "heroAlt": "Piscina clara de fondo oscuro con el sol llegando al piso",
+  "quickAnswer": "Un filtro que funciona te da agua clara, una lectura de presión cercana a su punto limpio inicial y un flujo constante en las boquillas de retorno. Una sola señal no basta: el manómetro puede verse normal mientras una pieza rota deja pasar suciedad. Revisa las tres a la misma velocidad de bomba una vez por semana y anota los números.",
+  "sections": [
+    {
+      "heading": "Las tres señales que debes buscar",
+      "paragraphs": [
+        "Puedes revisarlas en un par de minutos sin abrir nada."
+      ],
+      "subsections": [
+        {
+          "heading": "Agua clara",
+          "paragraphs": [
+            "Debes ver claramente el piso en el punto más hondo. Si el agua sigue opaca con la química balanceada, la filtración o la circulación necesitan atención."
+          ]
+        },
+        {
+          "heading": "Presión estable",
+          "paragraphs": [
+            "La presión debe subir despacio mientras el filtro junta suciedad y bajar después de una limpieza. Una lectura que nunca se mueve es tan sospechosa como una que se dispara."
+          ]
+        },
+        {
+          "heading": "Buen flujo",
+          "paragraphs": [
+            "Pon la mano cerca de una boquilla de retorno. Debes sentir un empuje parejo, parecido al de la semana pasada a la misma velocidad de bomba."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Señales de alerta y qué sugieren",
+      "paragraphs": [
+        "Úsalas como pistas, no como diagnóstico final."
+      ],
+      "bullets": [
+        "Tierra o polvo blanco que regresa a la piscina: un cartucho o una rejilla rota, o una pieza fuera de lugar.",
+        "Presión alta y flujo débil: un filtro cargado o algo que bloquea la salida.",
+        "Presión baja y flujo débil: a la bomba no le llega suficiente agua.",
+        "La presión vuelve a subir a los pocos días de una limpieza: material filtrante gastado o tapado, o una piscina con algas activas.",
+        "Presión normal pero agua turbia: revisa también el balance del agua y el horario de la bomba."
+      ]
+    },
+    {
+      "heading": "¿Algunos filtros limpian mejor que otros?",
+      "paragraphs": [
+        "Atrapan partículas de distinto tamaño. La guía de piscinas de la EPA indica unas 5 micras para filtros DE, unas 10 para cartuchos y de 20 a 40 para arena. Una micra es la millonésima parte de un metro.",
+        "En una prueba controlada, los filtros cubiertos con DE o un polvo parecido quitaron más del 99% del Cryptosporidium, un parásito muy pequeño. Los de arena y cartucho quitaron el 36% o menos. Eso no significa que un filtro de cartucho no limpie tu piscina. Significa que ningún filtro reemplaza el cloro correcto y los buenos hábitos al nadar."
+      ]
+    },
+    {
+      "heading": "Una rutina semanal simple",
+      "paragraphs": [
+        "Un registro corto hace fácil notar los cambios."
+      ],
+      "bullets": [
+        "Anota la presión, la velocidad de la bomba y la fecha.",
+        "Vacía la canasta del skimmer.",
+        "Mira el punto más hondo y anota qué tan claro está.",
+        "Planea una limpieza cuando la presión llegue al aumento que indica tu manual, muchas veces entre 8 y 10 PSI sobre la limpia."
+      ]
+    },
+    {
+      "heading": "Cuándo llamar a un profesional",
+      "paragraphs": [
+        [
+          "Llama si regresa basura a la piscina, si la presión se comporta raro o si el agua sigue opaca después de una limpieza. Nuestra ",
+          {
+            "label": "limpieza de filtros",
+            "href": "/es/services/filter-cleaning/"
+          },
+          " incluye ver las piezas internas, que es donde aparecen muchos problemas escondidos. Para el cuidado según el tipo de filtro, mira nuestra ",
+          {
+            "label": "guía de DE y cartucho",
+            "href": "/es/guides/de-vs-cartridge-filter-cleaning-houston/"
+          },
+          "."
+        ]
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿El agua clara significa que el filtro está bien?",
+      "a": "Es buena señal, pero no es prueba. La presión y el flujo pueden cambiar antes que el agua."
+    },
+    {
+      "q": "¿Un filtro puede limpiar el agua sin cloro?",
+      "a": "No. Un filtro atrapa partículas. No desinfecta, así que sigues necesitando el cloro y el pH correctos."
+    }
+  ]
+}

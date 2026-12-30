@@ -1,0 +1,89 @@
+---
+import ServicePage from "../../../components/ServicePage.astro";
+import { SITE, AREAS } from "../../../data/site";
+
+const steps = [
+  {
+    title: "Apagado y despresurización",
+    desc: "Apagamos las bombas de forma segura y soltamos la presión de aire antes de abrir el tanque del filtro DE o de cartucho.",
+  },
+  {
+    title: "Desarmado completo e inspección",
+    desc: "Sacamos cada cartucho o el juego de rejillas DE y buscamos pliegues rotos, manifolds agrietados o tubos gastados que dejan regresar la suciedad a la piscina.",
+  },
+  {
+    title: "Lavado profundo y desengrase",
+    desc: "Usamos manguera de jardín, no hidrolavadora, para sacar aceites, protector solar, polen y algas muertas de cada pliegue y rejilla. Si hay mucha acumulación, ofrecemos desengrase químico.",
+  },
+  {
+    title: "Limpieza y lubricación de O-rings",
+    desc: "Limpiamos el sello del tanque y ponemos lubricante para piscinas en los O-rings para prevenir fugas y alargar la vida de los empaques.",
+  },
+  {
+    title: "Armado, DE nuevo y revisión del flujo",
+    desc: "Armamos el filtro, ponemos tierra diatomea nueva en los filtros DE, sacamos el aire atrapado y comprobamos que la presión quede limpia y el retorno salga con fuerza.",
+  },
+];
+
+const faqs = [
+  {
+    q: "¿Cada cuánto debo limpiar el filtro de mi piscina en Houston, TX?",
+    a: "La mayoría de los filtros de cartucho y DE en Greater Houston necesitan una limpieza profunda cada 3 a 6 meses: normalmente en primavera, después del polen de roble, y otra vez en otoño, después de la temporada fuerte de verano.",
+  },
+  {
+    q: "¿Cómo sé que mi filtro necesita limpieza?",
+    a: "Hay señales claras de un filtro tapado: la presión sube 8–10 PSI sobre su lectura limpia, el agua está turbia aunque el cloro esté bien, el retorno sale débil o el limpiador se mueve despacio.",
+  },
+  {
+    q: "¿Limpian filtros Pentair, Hayward y Jandy de cartucho y DE?",
+    a: "Sí. Limpiamos e inspeccionamos las principales marcas residenciales de cartucho y DE, como Pentair Clean & Clear / FNS Plus, Hayward SwimClear / Pro-Grid y Jandy serie CL / DEV.",
+  },
+];
+
+const breadcrumbs = [
+  { name: "Inicio", url: "/es/" },
+  { name: "Limpieza de filtros de piscina", url: "/es/services/filter-cleaning/" },
+];
+
+const serviceSchema = {
+  "@context": "https://schema.org",
+  "@type": "Service",
+  inLanguage: "es-US",
+  name: "Limpieza de filtros de piscina",
+  serviceType: "Limpieza profunda de filtros DE y de cartucho",
+  provider: { "@id": `${SITE.url}/#business` },
+  areaServed: AREAS.map((a) => `${a.city}, ${a.state}`),
+  description:
+    "Limpieza profesional de filtros DE y de cartucho en Richmond, Katy, Sugar Land, Fulshear y Houston, TX: desarmado, inspección de rejillas, lavado profundo con manguera, lubricación de O-rings y comprobación del flujo.",
+};
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((item) => ({
+    "@type": "Question",
+    name: item.q,
+    acceptedAnswer: { "@type": "Answer", text: item.a },
+  })),
+};
+---
+
+<ServicePage
+  lang="es"
+  slug="filter-cleaning"
+  metaTitle="Limpieza de Filtros DE y de Cartucho en Houston y Richmond, TX | M&T Pool Service"
+  metaDescription="Limpieza profunda de filtros de piscina y alberca, DE y de cartucho, en Richmond, Katy, Sugar Land, Fulshear y Houston, TX. Desarmado, lavado y revisión. (321) 404-9902."
+  schemas={[serviceSchema, faqSchema]}
+  breadcrumbs={breadcrumbs}
+  crumb="Limpieza de filtros"
+  title="Limpieza de filtros de piscina"
+  lead="Una limpieza a fondo para filtros de cartucho y DE, para que el agua pase libre, baje la presión y tu bomba no tenga que forzarse."
+  image={{ src: "/filter-beforeafter.webp", alt: "Cartucho de filtro de piscina recién lavado, apoyado en una pared de ladrillo", width: 720, height: 960, position: "50% 30%" }}
+  stepsTitle="Desarmado, lavado y armado de nuevo"
+  stepsIntro="Un filtro tapado hace trabajar de más a la bomba y le quita fuerza al cloro. Lo desarmamos por completo, lo inspeccionamos, lo lavamos y lo comprobamos. Solo cambiamos cartuchos o rejillas cuando de verdad hace falta."
+  steps={steps}
+  areasPrefix="Limpieza de filtros en "
+  faqTitle="Preguntas sobre filtros"
+  faqs={faqs}
+  cta={{ title: "¿Tu filtro anda lento?", text: "Lo dejamos limpio y con buen flujo otra vez, normalmente esa misma semana." }}
+/>
