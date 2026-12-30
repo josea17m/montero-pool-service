@@ -199,6 +199,17 @@ const showToc = guide.sections.length >= 5;
             ))}
           </section>
         ))}
+
+        {guide.sources && (
+          <section id="sources">
+            <h2>Sources</h2>
+            <ul>
+              {guide.sources.map((source) => (
+                <li><a href={source.href} class="link">{source.label}</a></li>
+              ))}
+            </ul>
+          </section>
+        )}
       </article>
 
       <aside class="lg:pt-11">

@@ -72,6 +72,7 @@ export interface GuideItem {
   quickAnswer?: RichText;
   sections: GuideSection[];
   faqs: Array<{ q: string; a: string }>;
+  sources?: Array<{ label: string; href: string }>;
   relatedServiceSlug: string;
 }
 
@@ -200,7 +201,13 @@ export const GUIDES: GuideItem[] = [
         ],
         bullets: [
           "Step 1 — Heavy Debris Removal: Scoop all leaves and organic sludge off the floor first; chlorine gets wasted fighting leaves instead of algae.",
-          "Step 2 — pH Adjustment & Hyper-Chlorination: Lower pH to ~7.2 so chlorine works at peak effectiveness, then dose targeted liquid shock based on stabilizer (CYA) level.",
+          [
+            "Step 2 — pH Adjustment & Hyper-Chlorination: Bring pH to the low end of the normal range, around 7.2. The ",
+            { label: "CDC notes", href: "https://www.cdc.gov/healthy-swimming/about/home-pool-and-hot-tub-water-treatment-and-testing.html" },
+            " that chlorine kills germs less well as pH rises, and this ",
+            { label: "EPA-registered chlorine label", href: "https://www3.epa.gov/pesticides/chem_search/ppls/001258-01069-20241009.pdf" },
+            " keeps pool pH between 7.2 and 7.6. Then dose liquid shock by its own label and your stabilizer (CYA) level.",
+          ],
           "Step 3 — Continuous Filtration & Brushing: Run the pump 24/7 and brush walls, steps, and benches aggressively to break open algae biofilms.",
           [
             "Step 4 — Deep Filter Cleanings: As dead algae turns the water cloudy grey-blue, your DE or cartridge filter loads up rapidly and needs a ",
@@ -216,6 +223,7 @@ export const GUIDES: GuideItem[] = [
         heading: "When an Acid Wash IS the Right Call",
         paragraphs: [
           "If a pool has sat neglected for many months with thick black algae roots, dark copper/iron mineral stains, or heavy calcium scale etched into the plaster, chemical shocking alone will clear the water but leave discolored walls behind. Once ground moisture settles, a controlled drain and acid wash strips off the top microscopic stained layer and restores bright plaster.",
+          "Leave draining and acid washing to a professional. The job means working with strong acid inside an empty pool, and a shell that is drained while the ground is still wet can crack or lift. Please do not try it yourself.",
         ],
       },
       {
@@ -232,7 +240,7 @@ export const GUIDES: GuideItem[] = [
     faqs: [
       {
         q: "Can I swim right after shocking a green pool?",
-        a: "No. Wait until the water is completely clear (you can clearly see the main drain at the deep end) and free chlorine drops back into the safe 1–4 ppm range with balanced pH.",
+        a: "No. Wait until the water is completely clear (you can clearly see the main drain at the deep end) and free chlorine is back within the range on your product's label. The CDC gives 1–4 ppm as the typical range, with at least 2 ppm if the pool uses stabilizer (cyanuric acid), and a pH of 7.0–7.8.",
       },
       {
         q: "Will a green-to-clean clog my pool filter?",
@@ -242,6 +250,11 @@ export const GUIDES: GuideItem[] = [
         q: "How much does green-to-clean pool recovery cost in Houston or Richmond?",
         a: "Cost depends on pool gallonage, algae severity, debris load, and whether a filter tear-down or acid wash is needed. Send us a photo via text or WhatsApp at (321) 404-9902 for an honest same-day estimate.",
       },
+    ],
+    sources: [
+      { label: "CDC: Guidelines for keeping your pool safe and healthy", href: "https://www.cdc.gov/healthy-swimming/safety/what-you-can-do-to-stay-healthy-in-swimming-pools.html" },
+      { label: "CDC: Home pool water treatment and testing", href: "https://www.cdc.gov/healthy-swimming/about/home-pool-and-hot-tub-water-treatment-and-testing.html" },
+      { label: "EPA-registered label: HTH granular pool chlorine", href: "https://www3.epa.gov/pesticides/chem_search/ppls/001258-01069-20241009.pdf" },
     ],
     relatedServiceSlug: "pool-restore",
   },
@@ -255,7 +268,7 @@ export const GUIDES: GuideItem[] = [
     category: "Maintenance & Troubleshooting",
     readTime: "4 min read",
     publishedDate: "2026-12-26",
-    updatedDate: "2026-12-28",
+    updatedDate: "2026-12-30",
     heroImage: "/pool.webp",
     heroImageWidth: 540,
     heroImageHeight: 960,
@@ -278,7 +291,7 @@ export const GUIDES: GuideItem[] = [
           [
             "One-time services include ",
             { label: "DE or cartridge filter cleanings", href: "/services/filter-cleaning/" },
-            " (recommended every 3–6 months), One-Time / Vacation Pool Cleanings for clear pools, Pre-Purchase Pool Inspections (with written photo report), green-to-clean recoveries, and equipment repairs. Because every backyard pool is different, our technician evaluates your pool or equipment pad first and provides a clear, upfront custom quote before any work begins.",
+            " (recommended every 3–6 months), One-Time / Vacation Pool Cleanings for clear pools, green-to-clean recoveries, and equipment repairs. Because every backyard pool is different, our technician evaluates your pool or equipment pad first and provides a clear, upfront custom quote before any work begins.",
           ],
         ],
       },
@@ -351,7 +364,7 @@ export const GUIDES: GuideItem[] = [
       {
         heading: "Recommended Cleaning Schedule in Greater Houston",
         paragraphs: [
-          "Because Houston pools run 12 months a year under heavy pollen, dust, and long swim seasons, we recommend a full professional tear-down cleaning every 3 to 6 months:",
+          "Because Houston pools run 12 months a year under heavy pollen, dust, and long swim seasons, we recommend a full professional tear-down cleaning every 3 to 6 months. That is our own recommendation for this area. Manufacturers go by pressure instead, so clean sooner if your gauge calls for it (see the warning signs below). That means at least these two each year:",
         ],
         bullets: [
           "Spring Cleaning (April–May): Right after Texas live-oak pollen and spring storms coat pleats and DE grids.",
@@ -369,7 +382,13 @@ export const GUIDES: GuideItem[] = [
           "Do not wait for your calendar if you notice any of these symptoms at your pool or equipment pad:",
         ],
         bullets: [
-          "Filter pressure gauge reads 8–10 PSI higher than its clean starting baseline.",
+          [
+            "Filter pressure gauge reads 8–10 PSI higher than its clean starting baseline. The exact figure depends on the model: ",
+            { label: "Pentair", href: "https://www.pentair.com/content/dam/extranet/nam/pentair-pool/residential/filters/clean-and-clear-family/clean-and-clear-plus/clean-and-clear-plus-guides-manuals/clean-and-clear-plus-install-guide-2025-english.pdf" },
+            " says about 10 PSI for its Clean & Clear Plus, and ",
+            { label: "Hayward", href: "https://hayward.com/media/akeneo_connector/asset_files/S/w/SwimClear_Cxx30_8c81.pdf" },
+            " says 7 to 10 PSI for its SwimClear.",
+          ],
           "Water stays dull or slightly cloudy even when chlorine and pH test in range.",
           "Weak water flow coming out of return jets or sluggish spillway waterfall.",
           "Automatic pressure-side or suction-side pool cleaner barely moves across the floor.",
@@ -378,6 +397,24 @@ export const GUIDES: GuideItem[] = [
             { label: "pool equipment repair", href: "/services/pool-repair/" },
             ").",
           ],
+        ],
+      },
+      {
+        heading: "Before You Open the Filter: Power Off, Pressure at Zero",
+        paragraphs: [
+          [
+            "A pool filter holds water and air under pressure. Pentair warns in its ",
+            { label: "cartridge", href: "https://www.pentair.com/content/dam/extranet/nam/pentair-pool/residential/filters/clean-and-clear-family/clean-and-clear-plus/clean-and-clear-plus-guides-manuals/clean-and-clear-plus-install-guide-2025-english.pdf" },
+            " and ",
+            { label: "DE", href: "https://www.pentair.com/content/dam/extranet/nam/pentair-pool/residential/filters/fns-plus/manual/fns-plus-install-guide-2025.pdf" },
+            " filter manuals that trapped air can blow the lid off with deadly force. Follow your own filter's manual, and never skip these steps:",
+          ],
+        ],
+        bullets: [
+          "Shut off power to the pump and any automatic controls at the circuit breaker, so nothing can start while you work.",
+          "Open the air relief valve on top of the filter, then stand clear while the pressure escapes.",
+          "Wait until the gauge reads zero before you touch the clamp or lid. If it does not drop to zero, leave the filter closed: there may still be pressure inside, or the gauge may need replacing.",
+          "If you are unsure about any step, stop and call a pool professional.",
         ],
       },
       {
@@ -396,26 +433,32 @@ export const GUIDES: GuideItem[] = [
     faqs: [
       {
         q: "How long do pool filter cartridges and DE grids last?",
-        a: "The EPA's WaterSense program lists typical lifetimes of 2 to 4 years for filter cartridges and 2 to 3 years for DE grids. Actual life depends on the filter, your water chemistry, and how it is cleaned.",
+        a: "The EPA's WaterSense pool guide (2022) lists lifetimes of 2 to 4 years for filter cartridges and 2 to 3 years for DE grids. Actual life depends on the filter, your water chemistry, and how it is cleaned.",
       },
       {
         q: "Does backwashing a DE filter replace a full filter cleaning?",
-        a: "No. Backwashing only flushes loose debris and leaves compacted DE cake and body oils stuck between the grids. A full disassembly and wash is still needed, and we recommend it at least twice a year in the Houston area.",
+        a: "No. Backwashing only flushes loose debris and leaves compacted DE cake and body oils stuck between the grids. A full disassembly and wash is still needed, and we recommend it every 3 to 6 months in the Houston area.",
       },
       {
         q: "Do you clean Pentair, Hayward, and Jandy filters?",
         a: "Yes — we service all major cartridge and DE pool filters across Richmond, Katy, Sugar Land, Fulshear, Missouri City, Rosenberg, Stafford, and West Houston.",
       },
     ],
+    sources: [
+      { label: "EPA WaterSense: Pool water efficiency guide (filter types and lifetimes)", href: "https://www.epa.gov/system/files/documents/2022-09/ws-outdoor-pool-guide.pdf" },
+      { label: "Pentair: Clean & Clear Plus cartridge filter manual", href: "https://www.pentair.com/content/dam/extranet/nam/pentair-pool/residential/filters/clean-and-clear-family/clean-and-clear-plus/clean-and-clear-plus-guides-manuals/clean-and-clear-plus-install-guide-2025-english.pdf" },
+      { label: "Pentair: FNS Plus DE filter manual", href: "https://www.pentair.com/content/dam/extranet/nam/pentair-pool/residential/filters/fns-plus/manual/fns-plus-install-guide-2025.pdf" },
+      { label: "Hayward: SwimClear cartridge filter manual", href: "https://hayward.com/media/akeneo_connector/asset_files/S/w/SwimClear_Cxx30_8c81.pdf" },
+    ],
     relatedServiceSlug: "filter-cleaning",
   },
   {
     slug: "saltwater-vs-chlorine-pool-houston-tx",
     href: "/guides/saltwater-vs-chlorine-pool-houston-tx/",
-    title: "Saltwater vs. Chlorine Pools in Houston, TX: Maintenance, Corrosion & Cost",
+    title: "Saltwater vs. Chlorine Pools in Houston, TX: Maintenance, Corrosion & Salt Cell Care",
     metaTitle: "Saltwater vs. Chlorine Pools in Houston, TX | M&T Pool Service",
     metaDescription:
-      "Comparing saltwater and traditional chlorine pools in Richmond, Katy, Sugar Land & Fulshear, TX: stone corrosion, cell cleaning, weekly chemistry & real upkeep costs.",
+      "Comparing saltwater and traditional chlorine pools in Richmond, Katy, Sugar Land & Fulshear, TX: stone corrosion, salt cell care, weekly chemistry & long-term upkeep.",
     category: "Water Chemistry & Clarity",
     readTime: "5 min read",
     publishedDate: "2026-12-27",
@@ -430,7 +473,13 @@ export const GUIDES: GuideItem[] = [
       {
         heading: "How a Saltwater Pool Actually Works (Yes, It Still Uses Chlorine)",
         paragraphs: [
-          "The biggest myth among new Texas pool owners is that a saltwater pool is chlorine-free. In reality, a salt chlorine generator (such as Pentair IntelliChlor, Hayward AquaRite, or Jandy AquaPure) uses electrolysis to convert dissolved pool salt (~3,000–3,500 ppm) into pure chlorine sanitizer automatically as water passes through the salt cell.",
+          [
+            "The biggest myth among new Texas pool owners is that a saltwater pool is chlorine-free. In reality, a salt chlorine generator (such as Pentair IntelliChlor, Hayward AquaRite, or Jandy AquaPure) uses electrolysis to convert dissolved pool salt into chlorine sanitizer automatically as water passes through the salt cell. The right salt level depends on the model: the ",
+            { label: "Pentair IntelliChlor manual", href: "https://www.pentair.com/content/dam/extranet/nam/pentair-pool/residential/sanitizers/intellichlor/intellichlor-installation-users-guide-ic15-ic20-ic40-ic60.pdf" },
+            " gives 3,600 ppm as ideal, and the ",
+            { label: "Hayward AquaRite manual", href: "https://hayward.com/media/akeneo_connector/asset_files/0/9/092623_RevD_53e4.pdf" },
+            " gives 3,200 ppm.",
+          ],
           "That steady, low-level chlorine generation produces silky-feeling water — which is why so many families in Cinco Ranch, Aliana, Cross Creek Ranch, and Riverstone prefer saltwater systems.",
         ],
       },
@@ -451,14 +500,36 @@ export const GUIDES: GuideItem[] = [
         ],
       },
       {
-        heading: "Real Maintenance Cost Comparison in Fort Bend & West Houston",
+        heading: "Handling Muriatic Acid Safely",
+        paragraphs: [
+          [
+            "Both kinds of pool may need muriatic acid to bring pH down, and it can cause severe injuries. The ",
+            { label: "CDC's pool chemical safety steps", href: "https://www.cdc.gov/mmwr/volumes/68/wr/mm6819a2.htm" },
+            " and the ",
+            { label: "Pentair IntelliChlor manual", href: "https://www.pentair.com/content/dam/extranet/nam/pentair-pool/residential/sanitizers/intellichlor/intellichlor-installation-users-guide-ic15-ic20-ic40-ic60.pdf" },
+            " agree on the basics:",
+          ],
+        ],
+        bullets: [
+          "Read the product label before every use and follow it for how much to add and how.",
+          "Wear chemical-resistant gloves and eye protection, and work where there is plenty of fresh air.",
+          "Always add acid to water. Never add water to acid, because it can react violently.",
+          "Never mix acid with chlorine or any other pool chemical. Acid and chlorine together can release toxic gas.",
+          "Keep it locked away from children and pets.",
+          "Cleaning a salt cell with acid is a separate job: power off first, and follow the cell's manual exactly, or leave it to a technician.",
+        ],
+      },
+      {
+        heading: "Long-Term Upkeep Compared in Fort Bend & West Houston",
         paragraphs: [
           [
             "M&T Pool Service maintains both chlorine and saltwater pools on month-to-month ",
             { label: "weekly pool maintenance", href: "/services/pool-maintenance/" },
             " plans with a detailed photo report after every visit (compare our ",
             { label: "pool service plans", href: "/pricing/" },
-            "). Over 5 years, saltwater owners buy less bulk chlorine week to week, but should plan for periodic salt cell inspections/cleanings and eventual salt cell replacement (Pentair, for example, designs its IntelliChlor cell for approximately 10,000 hours of operation) — and our ",
+            "). Over 5 years, saltwater owners buy less bulk chlorine week to week, but should plan for periodic salt cell inspections/cleanings and eventual salt cell replacement (",
+            { label: "Pentair", href: "https://www.pentair.com/content/dam/extranet/nam/pentair-pool/residential/sanitizers/intellichlor/intellichlor-installation-users-guide-ic15-ic20-ic40-ic60.pdf" },
+            ", for example, designs its IntelliChlor cell for approximately 10,000 hours of operation) — and our ",
             { label: "pool equipment repair", href: "/services/pool-repair/" },
             " team handles cell and control-board diagnostics when needed.",
           ],
@@ -479,6 +550,12 @@ export const GUIDES: GuideItem[] = [
         q: "Can M&T Pool Service repair or replace my Pentair, Hayward, or Jandy salt system?",
         a: "Yes — we diagnose salt cell error lights, flow switches, control boards, and replacements across Richmond, Katy, Sugar Land, Fulshear, Missouri City, Rosenberg, Stafford, and West Houston.",
       },
+    ],
+    sources: [
+      { label: "Pentair: IntelliChlor salt chlorine generator manual", href: "https://www.pentair.com/content/dam/extranet/nam/pentair-pool/residential/sanitizers/intellichlor/intellichlor-installation-users-guide-ic15-ic20-ic40-ic60.pdf" },
+      { label: "Hayward: AquaRite salt chlorine generator manual", href: "https://hayward.com/media/akeneo_connector/asset_files/0/9/092623_RevD_53e4.pdf" },
+      { label: "CDC: Pool chemical injuries and safety steps", href: "https://www.cdc.gov/mmwr/volumes/68/wr/mm6819a2.htm" },
+      { label: "CDC: Guidelines for keeping your pool safe and healthy", href: "https://www.cdc.gov/healthy-swimming/safety/what-you-can-do-to-stay-healthy-in-swimming-pools.html" },
     ],
     relatedServiceSlug: "pool-maintenance",
   },
@@ -504,6 +581,11 @@ export const GUIDES: GuideItem[] = [
         heading: "4 Common Pool Pump Problems We Can Often Repair Same Week",
         paragraphs: [
           [
+            "Safety first: before you open the pump lid, clear the basket, or touch anything on the motor, switch the pump off at the circuit breaker. A timer or keypad is not enough. The ",
+            { label: "Pentair IntelliFlo manual", href: "https://a.storyblok.com/f/97589/3f2e019fc3/intelliflo_variable_speed_installation_and_users_guide_english.pdf" },
+            " warns that working on a pump with the power connected can cause death or serious injury from electric shock. Leave wiring, capacitors, and motor work to a qualified professional.",
+          ],
+          [
             "Not every noisy or leaking pump needs a full replacement. Many equipment pad failures across Richmond, Katy, Sugar Land, and ",
             { label: "Houston, TX", href: "/areas/houston-tx/" },
             " are straightforward ",
@@ -523,7 +605,9 @@ export const GUIDES: GuideItem[] = [
         paragraphs: [
           "Since federal DOE efficiency regulations took effect, most older high-horsepower single-speed replacement motors are phased out anyway — and running an old 2 HP single-speed pump 8–10 hours a day in Greater Houston draws heavy electricity every month.",
           [
-            "Modern variable-speed pumps (such as Pentair IntelliFlo3, Hayward TriStar VS, or Jandy ePump) run more quietly at lower RPMs for longer filtration cycles. According to ENERGY STAR, certified in-ground pool pumps use up to 65% less energy than standard pool pumps. Whichever pump you have, keep up with regular ",
+            "Modern variable-speed pumps (such as Pentair IntelliFlo3, Hayward TriStar VS, or Jandy ePump) run more quietly at lower RPMs for longer filtration cycles. ",
+            { label: "ENERGY STAR", href: "https://www.energystar.gov/products/pool_pumps" },
+            " says certified in-ground pool pumps use 20% less energy than standard pool pumps. Your own savings depend on the pump you have now and on the speeds and hours you run. A new pump also has to be wired in by a licensed electrician or a qualified service professional, with the power off at the breaker. Whichever pump you have, keep up with regular ",
             { label: "DE and cartridge filter cleaning", href: "/services/filter-cleaning/" },
             ". If a failed pump already turned your water green, we can pair the fix with ",
             { label: "green-to-clean pool restoration", href: "/services/pool-restore/" },
@@ -551,6 +635,10 @@ export const GUIDES: GuideItem[] = [
         q: "Do you offer upfront repair estimates before replacing parts?",
         a: "Yes. We inspect your equipment pad, explain what failed and why, and give you a clear upfront quote before doing any work.",
       },
+    ],
+    sources: [
+      { label: "ENERGY STAR: Pool pumps", href: "https://www.energystar.gov/products/pool_pumps" },
+      { label: "Pentair: IntelliFlo variable-speed pump manual", href: "https://a.storyblok.com/f/97589/3f2e019fc3/intelliflo_variable_speed_installation_and_users_guide_english.pdf" },
     ],
     relatedServiceSlug: "pool-repair",
   },
@@ -601,7 +689,11 @@ export const GUIDES: GuideItem[] = [
           {
             heading: "High Total Alkalinity (TA)",
             paragraphs: [
-              "Total Alkalinity measures your water's ability to buffer pH changes. Pentair's IntelliChlor manual, for example, lists a target range of 80 to 120 ppm. When TA sits well above that range, the water resists staying at a lower pH and pulls pH back upward quickly after adjustments.",
+              [
+                "Total Alkalinity measures your water's ability to buffer pH changes. ",
+                { label: "Pentair's IntelliChlor manual", href: "https://www.pentair.com/content/dam/extranet/nam/pentair-pool/residential/sanitizers/intellichlor/intellichlor-installation-users-guide-ic15-ic20-ic40-ic60.pdf" },
+                ", for example, lists a target range of 80 to 120 ppm. When TA sits well above that range, the water resists staying at a lower pH and pulls pH back upward quickly after adjustments.",
+              ],
               "Distinguishing clue: pH rebounds within a day or two of lowering it while your test shows Total Alkalinity above 120 ppm.",
             ],
           },
@@ -626,7 +718,13 @@ export const GUIDES: GuideItem[] = [
       {
         heading: "Why High pH Matters for Chlorine and Pool Surfaces",
         paragraphs: [
-          "The CDC recommends keeping swimming pool pH between 7.0 and 7.8 (Pentair's IntelliChlor manual lists a slightly narrower 7.2 to 7.8). When pH climbs above 8.0, free chlorine becomes noticeably less effective at killing germs and preventing algae—even when your test shows chlorine is present.",
+          [
+            "The ",
+            { label: "CDC recommends", href: "https://www.cdc.gov/healthy-swimming/about/home-pool-and-hot-tub-water-treatment-and-testing.html" },
+            " keeping swimming pool pH between 7.0 and 7.8 (",
+            { label: "Pentair's IntelliChlor manual", href: "https://www.pentair.com/content/dam/extranet/nam/pentair-pool/residential/sanitizers/intellichlor/intellichlor-installation-users-guide-ic15-ic20-ic40-ic60.pdf" },
+            " lists a slightly narrower 7.2 to 7.8). When pH climbs above 8.0, free chlorine becomes noticeably less effective at killing germs and preventing algae—even when your test shows chlorine is present.",
+          ],
           "High pH paired with elevated calcium hardness or Total Alkalinity also pushes water into a scale-forming state, leading to hazy water, chalky white crust along waterline tile, and calcium buildup inside gas heaters and salt cells. On the other hand, letting pH fall below 7.0 makes water corrosive to plaster and metal equipment and increases eye and skin irritation.",
         ],
         images: [
@@ -647,8 +745,17 @@ export const GUIDES: GuideItem[] = [
         bullets: [
           "Test pH and Total Alkalinity together in bright natural daylight using an unexpired drop-based test kit (such as a Taylor kit) or fresh test strips. Note that very high chlorine levels (above 10 ppm) can distort phenol red pH indicators—follow your test kit's instructions for high-chlorine interference before acting on a reading.",
           "Check your water features and return jets: note whether a raised spa spillway, waterfall, or upward-angled return jet runs for most of the day.",
-          "Confirm your equipment manufacturer's chemical guidelines: for example, Pentair's IntelliChlor manual says never to use dry acid (sodium bisulfate) to adjust pH in arid areas with heavy evaporation and little fresh water added, because its by-products can build up and damage the salt cell.",
-          "Follow CDC pool chemical safety rules every time: never mix muriatic acid with chlorine or any other chemical (mixing can release toxic chlorine gas or trigger a violent reaction), read the product label completely, wear eye protection and chemical-resistant gloves, and store chemicals dry and out of reach of children.",
+          [
+            "Confirm your equipment manufacturer's chemical guidelines: for example, ",
+            { label: "Pentair's IntelliChlor manual", href: "https://www.pentair.com/content/dam/extranet/nam/pentair-pool/residential/sanitizers/intellichlor/intellichlor-installation-users-guide-ic15-ic20-ic40-ic60.pdf" },
+            " says never to use dry acid (sodium bisulfate) to adjust pH in arid areas with heavy evaporation and little fresh water added, because its by-products can build up and damage the salt cell.",
+          ],
+          "Always add acid to water, never water to acid. Adding water to acid can cause a violent reaction.",
+          [
+            "Follow the ",
+            { label: "CDC's pool chemical safety steps", href: "https://www.cdc.gov/mmwr/volumes/68/wr/mm6819a2.htm" },
+            " every time: never mix muriatic acid with chlorine or any other chemical (mixing can release toxic chlorine gas or trigger a violent reaction), read the product label completely, wear eye protection and chemical-resistant gloves, and store chemicals dry and out of reach of children.",
+          ],
         ],
       },
       {
@@ -701,6 +808,11 @@ export const GUIDES: GuideItem[] = [
         q: "Does heavy Houston rain raise or lower pool pH?",
         a: "Rainwater itself is mildly acidic, but heavy rainfall also aerates the water surface and washes organic debris and patio runoff into the pool, which can push pH either way depending on your starting alkalinity. Always test pH, Total Alkalinity, and chlorine after a storm before adding chemicals.",
       },
+    ],
+    sources: [
+      { label: "CDC: Home pool water treatment and testing", href: "https://www.cdc.gov/healthy-swimming/about/home-pool-and-hot-tub-water-treatment-and-testing.html" },
+      { label: "CDC: Pool chemical injuries and safety steps", href: "https://www.cdc.gov/mmwr/volumes/68/wr/mm6819a2.htm" },
+      { label: "Pentair: IntelliChlor salt chlorine generator manual", href: "https://www.pentair.com/content/dam/extranet/nam/pentair-pool/residential/sanitizers/intellichlor/intellichlor-installation-users-guide-ic15-ic20-ic40-ic60.pdf" },
     ],
     relatedServiceSlug: "pool-maintenance",
   },

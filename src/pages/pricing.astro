@@ -26,10 +26,6 @@ const pricingFaqs = [
     a: "No long-term lock-in contracts. Every weekly plan is straightforward month-to-month service across Richmond, Katy, Sugar Land, Fulshear, Missouri City, Rosenberg, Stafford, and West Houston.",
   },
   {
-    q: "What is included in a Pre-Purchase Pool Inspection?",
-    a: "Our 45-minute Pre-Purchase Pool Inspection evaluates the pool surface, tile, coping, pump, motor, filter pressure, heater operation, valves, salt cell, and visible equipment pad plumbing — delivered as a clear written digital report with photos, ideal for home buyers, sellers, and realtors.",
-  },
-  {
     q: "Can I book a one-time pool cleaning before a party or while on vacation?",
     a: "Yes! We offer One-Time and Vacation Pool Cleanings for clear, maintained pools (skimming, brushing, vacuuming, basket clearing, and water balancing). If a pool is green or neglected, text a photo to (321) 404-9902 for a free green-to-clean assessment.",
   },
@@ -73,13 +69,6 @@ const offerCatalogSchema = {
       name: "One-Time / Vacation / Party Pool Cleaning",
       description:
         "Single-visit or vacation pool cleaning and water balancing for clear residential pools.",
-      url: `${SITE.url}/pricing/`,
-    },
-    {
-      "@type": "Offer",
-      name: "Pre-Purchase Pool Inspection (Home Buyers & Realtors)",
-      description:
-        "Comprehensive residential pool & equipment inspection with written digital report and photos for buyers, sellers, and Fort Bend / Houston realtors.",
       url: `${SITE.url}/pricing/`,
     },
   ],
@@ -127,11 +116,6 @@ const oneTime = [
     link: { label: "Ask for a quote", href: "/#contact-us", event: "quote_click", location: "pricing_onetime" },
   },
   {
-    name: "Pre-purchase pool inspection",
-    desc: "Buying or selling a house? A 45-minute check of the pump, filter, heater, valves, salt cell, surface and visible leaks, with a written photo report.",
-    link: { label: "Schedule an inspection", href: "/#contact-us", event: "quote_click", location: "pricing_inspection" },
-  },
-  {
     name: "Green pools and repairs",
     desc: "Algae recovery, acid wash, pumps, heaters, valves and Pentair, Hayward or Jandy automation. Send a photo for a fast estimate.",
     link: { label: "WhatsApp us a photo", href: SITE.whatsappHref, event: "whatsapp_click", location: "pricing_repair" },
@@ -140,8 +124,8 @@ const oneTime = [
 ---
 
 <Layout
-  title="Pool Service Plans | Chemical-Only, Full Weekly, VIP & Inspections | Houston, TX | M&T Pool Service"
-  description="Flexible no-contract pool service plans in Richmond, Katy, Sugar Land, Fulshear & Houston, TX: Chemical-Only, Full Weekly, VIP + Filter Cleanings, One-Time Cleanings & Pre-Purchase Inspections. Free technician quote: (321) 404-9902."
+  title="Pool Service Plans | Chemical-Only, Full Weekly & VIP | Houston, TX | M&T Pool Service"
+  description="Flexible no-contract pool service plans in Richmond, Katy, Sugar Land, Fulshear & Houston, TX: Chemical-Only, Full Weekly, VIP + Filter Cleanings & One-Time Cleanings. Free technician quote: (321) 404-9902."
   breadcrumbs={breadcrumbs}
   extraSchemas={[offerCatalogSchema, faqSchema]}
 >
