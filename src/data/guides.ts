@@ -86,7 +86,7 @@ export const GUIDES: GuideItem[] = [
     category: "Houston Weather & Seasonal Care",
     readTime: "5 min read",
     publishedDate: "2026-12-26",
-    updatedDate: "2026-12-28",
+    updatedDate: "2026-12-30",
     heroImage: "/pool6.webp",
     heroImageWidth: 540,
     heroImageHeight: 960,
@@ -107,7 +107,7 @@ export const GUIDES: GuideItem[] = [
           "Do not wait until midnight when temperatures drop below freezing to check your equipment pad. Complete these basic checks at least 24 to 48 hours before freezing weather arrives in Fort Bend County or Houston:",
         ],
         bullets: [
-          "Check your automatic freeze-protection sensor (Pentair, Hayward, or Jandy) using your controller's manufacturer manual — confirm the pump switches on below 35–38°F and cycles between pool, spa, and water features.",
+          "Check your automatic freeze-protection sensor (Pentair, Hayward, or Jandy) using your controller's manufacturer manual — confirm the pump switches on before the air reaches freezing and cycles between pool, spa, and water features.",
           "Top off the pool water level to the middle of the skimmer tile so pumps do not draw air and lose prime overnight.",
           [
             "Clean skimmer and pump baskets and verify filter pressure is normal so water flows strongly through every line — if pressure is already elevated, schedule a ",
@@ -150,11 +150,11 @@ export const GUIDES: GuideItem[] = [
     faqs: [
       {
         q: "Should I turn my pool heater on during a Houston freeze?",
-        a: "In most Houston freezes, running your pool heater is not necessary and uses a large amount of gas or electricity. Keeping water circulating continuously through the plumbing and heater is usually enough to delay freezing during typical Texas cold snaps. Check your heater manufacturer's manual before running a gas unit or heat pump in freezing air — many heat pumps are not designed to operate efficiently below certain air temperatures — and ask a pool technician if you are unsure how your system should be set.",
+        a: "In most Houston freezes, running your pool heater is not necessary and uses a large amount of gas or electricity. Keeping water circulating continuously helps delay freezing in the plumbing, but the heater itself may need more: Pentair's MasterTemp manual, for example, says to shut the heater down and winterize it, which includes draining it, if air temperatures are expected to drop below freezing. Check your own heater's manual before a freeze — many heat pumps are not designed to operate efficiently below certain air temperatures — and ask a pool technician if you are unsure how your system should be set.",
       },
       {
         q: "What temperature should my pool freeze guard be set to in Texas?",
-        a: "We recommend setting automatic freeze protection between 36°F and 38°F so circulation begins before exposed above-ground pipes reach freezing.",
+        a: "Follow your controller's manual, because the adjustable range varies by model, and make sure circulation starts before the air reaches 32°F. Pentair's IntelliFlo variable-speed pump, for example, can be set from 40°F to 50°F and comes set at 40°F. Its manual also warns that this built-in feature protects the pump, not the rest of the pool.",
       },
       {
         q: "Do you repair freeze-cracked pool pipes and pumps in Richmond, Katy, and Sugar Land?",
@@ -173,19 +173,19 @@ export const GUIDES: GuideItem[] = [
     category: "Houston Weather & Seasonal Care",
     readTime: "5 min read",
     publishedDate: "2026-12-26",
-    updatedDate: "2026-12-26",
+    updatedDate: "2026-12-30",
     heroImage: "/photos/blue-tile-pool.webp",
     heroImageWidth: 916,
     heroImageHeight: 908,
     heroAlt: "Clear pool with blue waterline tile cared for in the Houston area",
     summary:
-      "After a Gulf Coast thunderstorm, hurricane, or summer pump failure, a crystal-blue Houston pool can turn dark emerald green in under 72 hours. Here is why it happens, how chemical green-to-clean works, and when draining is actually safe in Texas.",
+      "After a Gulf Coast thunderstorm, hurricane, or summer pump failure, a crystal-blue Houston pool can turn dark emerald green within days. Here is why it happens, how chemical green-to-clean works, and when draining is actually safe in Texas.",
     sections: [
       {
         heading: "Why Heavy Houston Rain Turns Pools Green So Fast",
         paragraphs: [
           "Rainwater itself does not contain algae, but heavy downpours in Richmond, Katy, Sugar Land, and West Houston wash massive loads of oak leaves, lawn fertilizer (phosphates), pollen, and soil straight off patios and roofs into your pool while diluting your sanitizer and cyanuric acid (stabilizer).",
-          "Combine zero free chlorine with 90°F+ Texas water temperatures and direct sunlight, and microscopic algae blooms double every few hours — turning water hazy teal on day one and opaque swamp-green by day three.",
+          "Combine zero free chlorine with 90°F+ Texas water temperatures and direct sunlight, and microscopic algae can spread quickly — turning clear water hazy and then opaque green within days.",
         ],
       },
       {
@@ -222,7 +222,7 @@ export const GUIDES: GuideItem[] = [
         heading: "How Long Does Recovery Take?",
         paragraphs: [
           [
-            "Most light-to-moderate green pools clear within 3 to 5 days; heavy swamp-green pools with thick floor debris typically take 5 to 7 days with multiple visits and filter cleanings. Once the water is clear, ",
+            "It depends on how much algae and debris is in the pool. Lightly green pools clear sooner; swamp-green pools with thick floor debris take longer and need multiple visits and filter cleanings. Once the water is clear, ",
             { label: "weekly pool maintenance", href: "/services/pool-maintenance/" },
             " keeps algae from returning. Want a fast quote? Text or WhatsApp a photo of your pool to (321) 404-9902 and we will tell you upfront whether chemical recovery or an acid wash makes more sense.",
           ],
@@ -333,7 +333,7 @@ export const GUIDES: GuideItem[] = [
     category: "Equipment & Filtration",
     readTime: "4 min read",
     publishedDate: "2026-12-26",
-    updatedDate: "2026-12-26",
+    updatedDate: "2026-12-30",
     heroImage: "/filter-beforeafter.webp",
     heroImageWidth: 720,
     heroImageHeight: 960,
@@ -345,7 +345,7 @@ export const GUIDES: GuideItem[] = [
         heading: "How DE and Cartridge Filters Differ",
         paragraphs: [
           "Nearly all modern residential pools in Richmond, Katy, Sugar Land, Fulshear, and West Houston use either a Cartridge filter (such as Pentair Clean & Clear Plus, Hayward SwimClear, or Jandy CL) or a Diatomaceous Earth (DE) filter (such as Pentair FNS Plus, Hayward Pro-Grid, or Jandy DEV).",
-          "Cartridge filters trap debris down to ~10–15 microns across four pleated polyester cartridges and require zero backwashing, making them popular in newer master-planned communities like Cross Creek Ranch, Aliana, and Harvest Green. DE filters coat internal fabric grids with diatomaceous earth powder to filter down to ~2–5 microns — ultra-fine clarity, with periodic backwashing plus full tear-down cleanings.",
+          "Cartridge filters trap debris down to about 10 microns (it varies by model) across four pleated polyester cartridges and require zero backwashing, making them popular in newer master-planned communities like Cross Creek Ranch, Aliana, and Harvest Green. DE filters coat internal fabric grids with diatomaceous earth powder to filter down to about 5 microns — finer filtration, with periodic backwashing plus full tear-down cleanings.",
         ],
       },
       {
@@ -386,7 +386,7 @@ export const GUIDES: GuideItem[] = [
           [
             "Simply hosing off the outside of a cartridge or backwashing a DE tank leaves oils, sunscreen, and compacted debris trapped deep inside. Our 5-step ",
             { label: "pool filter cleaning", href: "/services/filter-cleaning/" },
-            " process includes safe depressurization, full manifold/cartridge removal, inspection for torn pleats or cracked grids, deep pressure washing and degreasing, belly-band O-ring cleaning and lubrication, fresh DE recharge (for DE systems), and clean PSI verification — paired smoothly with ",
+            " process includes safe depressurization, full manifold/cartridge removal, inspection for torn pleats or cracked grids, thorough washing and degreasing, belly-band O-ring cleaning and lubrication, fresh DE recharge (for DE systems), and clean PSI verification — paired smoothly with ",
             { label: "weekly pool maintenance", href: "/services/pool-maintenance/" },
             ".",
           ],
@@ -396,11 +396,11 @@ export const GUIDES: GuideItem[] = [
     faqs: [
       {
         q: "How long do pool filter cartridges and DE grids last?",
-        a: "With regular 3–6 month cleanings and balanced water chemistry, quality filter cartridges typically last 3 to 5 years, and DE grids typically last 5 to 7 years before bands break or fabric tears.",
+        a: "The EPA's WaterSense program lists typical lifetimes of 2 to 4 years for filter cartridges and 2 to 3 years for DE grids. Actual life depends on the filter, your water chemistry, and how it is cleaned.",
       },
       {
         q: "Does backwashing a DE filter replace a full filter cleaning?",
-        a: "No. Backwashing only flushes loose debris and leaves compacted DE cake and body oils stuck between the grids. A full disassembly and wash is still needed twice a year.",
+        a: "No. Backwashing only flushes loose debris and leaves compacted DE cake and body oils stuck between the grids. A full disassembly and wash is still needed, and we recommend it at least twice a year in the Houston area.",
       },
       {
         q: "Do you clean Pentair, Hayward, and Jandy filters?",
@@ -419,7 +419,7 @@ export const GUIDES: GuideItem[] = [
     category: "Water Chemistry & Clarity",
     readTime: "5 min read",
     publishedDate: "2026-12-27",
-    updatedDate: "2026-12-27",
+    updatedDate: "2026-12-30",
     heroImage: "/pool2.webp",
     heroImageWidth: 540,
     heroImageHeight: 960,
@@ -431,7 +431,7 @@ export const GUIDES: GuideItem[] = [
         heading: "How a Saltwater Pool Actually Works (Yes, It Still Uses Chlorine)",
         paragraphs: [
           "The biggest myth among new Texas pool owners is that a saltwater pool is chlorine-free. In reality, a salt chlorine generator (such as Pentair IntelliChlor, Hayward AquaRite, or Jandy AquaPure) uses electrolysis to convert dissolved pool salt (~3,000–3,500 ppm) into pure chlorine sanitizer automatically as water passes through the salt cell.",
-          "That steady, low-level chlorine generation produces silky-feeling water with fewer harsh chloramine odors — which is why so many families in Cinco Ranch, Aliana, Cross Creek Ranch, and Riverstone prefer saltwater systems.",
+          "That steady, low-level chlorine generation produces silky-feeling water — which is why so many families in Cinco Ranch, Aliana, Cross Creek Ranch, and Riverstone prefer saltwater systems.",
         ],
       },
       {
@@ -442,9 +442,9 @@ export const GUIDES: GuideItem[] = [
         bullets: [
           "Constant pH Creep: Saltwater generators naturally push water pH upward every week, requiring consistent muriatic acid dosing so calcium scale does not build up on tile lines and inside the salt cell.",
           "Soft Natural Stone Coping: Porous Oklahoma flagstone and soft limestone coping can flake or pit over years of splash-out salt crystals if not properly sealed and rinsed after heavy swim days.",
-          "Heavy Rain Dilution: A 4-inch Houston storm can wash out salt and cyanuric acid (stabilizer) rapidly, forcing the cell to run at 100% output and shortening cell lifespan unless levels are rebalanced promptly.",
+          "Heavy Rain Dilution: A big Houston storm can dilute salt and cyanuric acid (stabilizer), so both should be tested afterward and rebalanced if needed.",
           [
-            "Winter Cold Water Cutoff: Most salt cells automatically stop generating chlorine when Houston pool water drops below ~52–55°F, meaning liquid chlorine must still be added manually during winter cold snaps (see our ",
+            "Winter Cold Water Cutoff: Most salt cells automatically stop generating chlorine when pool water drops below around 50–52°F, depending on the model, so liquid chlorine may need to be added by hand during winter cold snaps (see our ",
             { label: "Houston pool freeze protection guide", href: "/guides/houston-pool-freeze-protection/" },
             ").",
           ],
@@ -458,11 +458,11 @@ export const GUIDES: GuideItem[] = [
             { label: "weekly pool maintenance", href: "/services/pool-maintenance/" },
             " plans with a detailed photo report after every visit (compare our ",
             { label: "pool service plans", href: "/pricing/" },
-            "). Over 5 years, saltwater owners buy less bulk chlorine week to week, but should plan for periodic salt cell inspections/cleanings and eventual salt cell replacement every 3 to 5 years depending on brand and gallonage — and our ",
+            "). Over 5 years, saltwater owners buy less bulk chlorine week to week, but should plan for periodic salt cell inspections/cleanings and eventual salt cell replacement (Pentair, for example, designs its IntelliChlor cell for approximately 10,000 hours of operation) — and our ",
             { label: "pool equipment repair", href: "/services/pool-repair/" },
             " team handles cell and control-board diagnostics when needed.",
           ],
-          "Traditional chlorine pools have lower upfront equipment cost and zero salt corrosion risk on soft stone decking, making them a great fit for older established yards in Pecan Grove, First Colony, and Mission Bend.",
+          "Traditional chlorine pools have lower upfront equipment cost and a lower risk of salt damage to soft stone decking, making them a great fit for older established yards in Pecan Grove, First Colony, and Mission Bend.",
         ],
       },
     ],
@@ -492,7 +492,7 @@ export const GUIDES: GuideItem[] = [
     category: "Equipment & Filtration",
     readTime: "5 min read",
     publishedDate: "2026-12-27",
-    updatedDate: "2026-12-27",
+    updatedDate: "2026-12-30",
     heroImage: "/pool4.webp",
     heroImageWidth: 540,
     heroImageHeight: 960,
@@ -519,11 +519,11 @@ export const GUIDES: GuideItem[] = [
         ],
       },
       {
-        heading: "When Upgrading to a Variable-Speed Pump Pays for Itself in Texas",
+        heading: "When Upgrading to a Variable-Speed Pump Makes Sense in Texas",
         paragraphs: [
           "Since federal DOE efficiency regulations took effect, most older high-horsepower single-speed replacement motors are phased out anyway — and running an old 2 HP single-speed pump 8–10 hours a day in Greater Houston draws heavy electricity every month.",
           [
-            "Modern variable-speed pumps (such as Pentair IntelliFlo3, Hayward TriStar VS, or Jandy ePump) run whisper-quiet at lower RPMs for longer filtration cycles, cutting pool pump electricity usage by 50% to 75% on Texas electric bills while improving water clarity and reducing filter strain alongside regular ",
+            "Modern variable-speed pumps (such as Pentair IntelliFlo3, Hayward TriStar VS, or Jandy ePump) run more quietly at lower RPMs for longer filtration cycles. According to ENERGY STAR, certified in-ground pool pumps use up to 65% less energy than standard pool pumps. Whichever pump you have, keep up with regular ",
             { label: "DE and cartridge filter cleaning", href: "/services/filter-cleaning/" },
             ". If a failed pump already turned your water green, we can pair the fix with ",
             { label: "green-to-clean pool restoration", href: "/services/pool-restore/" },
@@ -541,7 +541,7 @@ export const GUIDES: GuideItem[] = [
     faqs: [
       {
         q: "How long can my pool go without a running pump in Houston summer heat?",
-        a: "In summer Texas temperatures (85–95°F+), stagnant pool water can start turning hazy or green in just 2 to 4 days. If your pump stops, brush daily and add liquid chlorine while waiting for fast repair.",
+        a: "In summer Texas temperatures (85–95°F+), stagnant pool water can start turning hazy or green within days. If your pump stops, brush daily and add liquid chlorine while waiting for fast repair.",
       },
       {
         q: "Which variable-speed pool pump brands do you install and repair?",
@@ -567,7 +567,7 @@ export const GUIDES: GuideItem[] = [
     category: "Water Chemistry & Clarity",
     readTime: "5 min read",
     publishedDate: "2026-12-28",
-    updatedDate: "2026-12-28",
+    updatedDate: "2026-12-30",
     draft: true,
     heroImage: "/guides/why-pool-ph-keeps-rising/cover.webp",
     heroImageWidth: 1152,
@@ -612,7 +612,7 @@ export const GUIDES: GuideItem[] = [
           {
             heading: "Curing plaster and alkaline fill water",
             paragraphs: [
-              "Freshly plastered or resurfaced gunite pools leach calcium hydroxide into the water while curing, causing sharp pH and alkalinity increases during startup and the first several months. Topping off heavy summer evaporation with alkaline tap water can also nudge pH upward over time. Liquid chlorine (sodium hypochlorite) raises pH when you add it, but most of that rise reverses as the chlorine is used up, so it is rarely the main cause of a steady climb.",
+              "Freshly plastered or resurfaced gunite pools leach calcium hydroxide into the water while curing, causing sharp pH and alkalinity increases during startup and the first few weeks. Topping off heavy summer evaporation with alkaline tap water can also nudge pH upward over time. Liquid chlorine (sodium hypochlorite) raises pH when you add it, but most of that rise reverses as the chlorine is used up, so it is rarely the main cause of a steady climb.",
               "Distinguishing clue: A recently resurfaced pool or frequent summer water top-offs.",
             ],
           },
@@ -651,7 +651,7 @@ export const GUIDES: GuideItem[] = [
         bullets: [
           "Test pH and Total Alkalinity together in bright natural daylight using an unexpired drop-based test kit (such as a Taylor kit) or fresh test strips. Note that very high chlorine levels (above 10 ppm) can distort phenol red pH indicators—follow your test kit's instructions for high-chlorine interference before acting on a reading.",
           "Check your water features and return jets: note whether a raised spa spillway, waterfall, or upward-angled return jet runs for most of the day.",
-          "Confirm your equipment manufacturer's chemical guidelines: for example, Pentair's IntelliChlor manual discourages using dry acid (sodium bisulfate) to lower pH because its by-products can build up and damage the salt cell.",
+          "Confirm your equipment manufacturer's chemical guidelines: for example, Pentair's IntelliChlor manual says never to use dry acid (sodium bisulfate) to adjust pH in arid areas with heavy evaporation and little fresh water added, because its by-products can build up and damage the salt cell.",
           "Follow CDC pool chemical safety rules every time: never mix muriatic acid with chlorine or any other chemical (mixing can release toxic chlorine gas or trigger a violent reaction), read the product label completely, wear eye protection and chemical-resistant gloves, and store chemicals dry and out of reach of children.",
         ],
       },
@@ -699,7 +699,7 @@ export const GUIDES: GuideItem[] = [
       },
       {
         q: "Should I use dry acid (sodium bisulfate) to lower pH in a saltwater pool?",
-        a: "Check your salt chlorine generator's owner's manual first. Pentair's IntelliChlor manual, for example, discourages dry acid because its by-products can build up and damage the salt cell, and it calls for muriatic acid to lower pH instead.",
+        a: "Check your salt chlorine generator's owner's manual first. Pentair's IntelliChlor manual, for example, says never to use dry acid in arid areas with heavy evaporation and little fresh water added, because its by-products can build up and damage the salt cell. It lists muriatic acid as the product for lowering pH.",
       },
       {
         q: "Does heavy Houston rain raise or lower pool pH?",
