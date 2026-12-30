@@ -21,7 +21,7 @@
 
 ## Core Services
 - [Weekly Pool Maintenance](https://mntpoolservice.com/services/pool-maintenance/): Weekly water chemistry testing (chlorine, pH, alkalinity, calcium hardness, stabilizer), skimming, emptying baskets, brushing walls/steps, vacuuming, visual equipment inspections, and a detailed weekly report with photos. No long-term contracts.
-- [Pool Filter Cleaning](https://mntpoolservice.com/services/filter-cleaning/): Deep cleaning for Pentair, Hayward, and Jandy cartridge and DE pool filters including safe shutdown, disassembly, grid/cartridge inspection, pressure washing & degreasing, O-ring lubrication, and flow verification.
+- [Pool Filter Cleaning](https://mntpoolservice.com/services/filter-cleaning/): Deep cleaning for Pentair, Hayward, and Jandy cartridge and DE pool filters including safe shutdown, disassembly, grid/cartridge inspection, hose washing & degreasing, O-ring lubrication, and flow verification.
 - [Pool Equipment Repair](https://mntpoolservice.com/services/pool-repair/): Fast diagnostics and repair for single-speed and variable-speed pool pumps, motors, gas/electric/heat-pump heaters, PVC plumbing & freeze leaks, smart automation systems (Pentair, Hayward, Jandy), and diverter/check valves.
 - [Green-to-Clean & Pool Restoration](https://mntpoolservice.com/services/pool-restore/): Full recovery for green or neglected pools including algae shock treatment, draining, acid washing, tile cleaning, plaster patching, and water rebalancing.
 

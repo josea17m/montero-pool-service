@@ -12,8 +12,8 @@ const steps = [
     desc: "We pull every cartridge or DE grid manifold and inspect for torn pleats, cracked manifolds, or worn standpipes that let dirt back into your pool.",
   },
   {
-    title: "Deep Pressure Washing & Degreasing",
-    desc: "We wash away trapped oils, sunscreen, pollen, and dead algae from every pleat and grid, with optional chemical degreasing for heavy buildup.",
+    title: "Deep Hose Washing & Degreasing",
+    desc: "We use a garden hose, not a pressure washer, to wash away trapped oils, sunscreen, pollen, and dead algae from every pleat and grid, with optional chemical degreasing for heavy buildup.",
   },
   {
     title: "O-Ring Cleaning & Lubrication",
@@ -53,7 +53,7 @@ const serviceSchema = {
   provider: { "@id": `${SITE.url}/#business` },
   areaServed: AREAS.map((a) => `${a.city}, ${a.state}`),
   description:
-    "Professional DE and cartridge pool filter cleaning in Richmond, Katy, Sugar Land, Fulshear, and Houston, TX including disassembly, grid inspection, deep pressure washing, O-ring lubrication, and flow verification.",
+    "Professional DE and cartridge pool filter cleaning in Richmond, Katy, Sugar Land, Fulshear, and Houston, TX including disassembly, grid inspection, deep hose washing, O-ring lubrication, and flow verification.",
 };
 
 const faqSchema = {
@@ -70,7 +70,7 @@ const faqSchema = {
 <ServicePage
   slug="filter-cleaning"
   metaTitle="DE & Cartridge Pool Filter Cleaning in Houston & Richmond, TX | M&T Pool Service"
-  metaDescription="Deep cartridge & DE pool filter cleaning in Richmond, Katy, Sugar Land, Fulshear & Houston, TX. Disassembly, inspection, pressure wash & O-ring lube. (321) 404-9902."
+  metaDescription="Deep cartridge & DE pool filter cleaning in Richmond, Katy, Sugar Land, Fulshear & Houston, TX. Disassembly, inspection, hose wash & O-ring lube. (321) 404-9902."
   schemas={[serviceSchema, faqSchema]}
   breadcrumbs={breadcrumbs}
   crumb="Filter cleaning"

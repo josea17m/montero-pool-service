@@ -222,7 +222,7 @@ export const GUIDES: GuideItem[] = [
         heading: "How Long Does Recovery Take?",
         paragraphs: [
           [
-            "It depends on how much algae and debris is in the pool. Lightly green pools clear sooner; swamp-green pools with thick floor debris take longer and need multiple visits and filter cleanings. Once the water is clear, ",
+            "In our experience, a typical green pool clears in about 3 to 5 days, and a heavy swamp-green pool in about 5 to 7 days with multiple visits and filter cleanings. The exact time depends on the condition of your pump and filter system, how many leaves fall into the pool during those days, and how much debris is on the floor. Once the water is clear, ",
             { label: "weekly pool maintenance", href: "/services/pool-maintenance/" },
             " keeps algae from returning. Want a fast quote? Text or WhatsApp a photo of your pool to (321) 404-9902 and we will tell you upfront whether chemical recovery or an acid wash makes more sense.",
           ],

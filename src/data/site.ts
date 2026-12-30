@@ -109,7 +109,7 @@ export const SERVICES: ServiceItem[] = [
     name: "Pool Filter Cleaning",
     shortName: "Filter Cleaning",
     description:
-      "Deep cartridge and DE filter disassembly, pressure washing, degreasing, O-ring lubrication, and flow verification.",
+      "Deep cartridge and DE filter disassembly, hose washing, degreasing, O-ring lubrication, and flow verification.",
     image: "/filter-beforeafter.webp",
     updatedDate: "2026-12-28",
   },
