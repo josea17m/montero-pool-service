@@ -90,7 +90,7 @@ export const GUIDES: GuideItem[] = [
     heroImage: "/pool6.webp",
     heroImageWidth: 540,
     heroImageHeight: 960,
-    heroAlt: "Residential pool equipment pad and water circulation protected for a Houston winter freeze",
+    heroAlt: "Backyard pool with a raised spa spillway and a submerged tile platform under a cloudy sky",
     summary:
       "Every few winters, a hard Texas freeze catches Greater Houston homeowners off guard and cracks exposed PVC manifolds, pump housings, and heater headers. Here is a practical freeze-preparation guide for homeowners across Houston, Richmond, Katy, Sugar Land, and Fulshear.",
     sections: [
@@ -576,7 +576,7 @@ export const GUIDES: GuideItem[] = [
     summary:
       "A practical troubleshooting guide to why swimming pool pH keeps drifting upward, what to check in your test results, and when to bring in a pool technician.",
     quickAnswer:
-      "Pool pH most often keeps rising because water aeration releases dissolved carbon dioxide (CO2), a saltwater chlorine generator adds alkaline byproducts during electrolysis, Total Alkalinity (TA) is running high, or new plaster and alkaline fill water are pushing water chemistry upward. The exact driver varies from pool to pool, so testing pH and Total Alkalinity together is the best first step before making any adjustment.",
+      "Pool pH most often keeps rising because water aeration releases dissolved carbon dioxide (CO2), a saltwater chlorine generator drives off more CO2 as it runs, Total Alkalinity (TA) is running high, or new plaster and alkaline fill water are pushing water chemistry upward. The exact driver varies from pool to pool, so testing pH and Total Alkalinity together is the best first step before making any adjustment.",
     sections: [
       {
         heading: "What Causes Pool pH to Keep Rising?",
@@ -595,7 +595,7 @@ export const GUIDES: GuideItem[] = [
             heading: "Saltwater chlorine generators",
             paragraphs: [
               [
-                "Saltwater systems such as Pentair IntelliChlor or Hayward AquaRite convert dissolved salt into chlorine through electrolysis. That reaction naturally generates alkaline byproducts that nudge pH upward week after week (see our ",
+                "Saltwater systems such as Pentair IntelliChlor or Hayward AquaRite convert dissolved salt into chlorine through electrolysis. The cell also releases tiny hydrogen bubbles, which help carry dissolved CO2 out of the water, so pH tends to creep upward week after week (see our ",
                 { label: "saltwater vs. chlorine pools comparison", href: "/guides/saltwater-vs-chlorine-pool-houston-tx/" },
                 ").",
               ],
@@ -605,15 +605,15 @@ export const GUIDES: GuideItem[] = [
           {
             heading: "High Total Alkalinity (TA)",
             paragraphs: [
-              "Total Alkalinity measures your water's ability to buffer pH changes. Equipment manuals from Pentair and Hayward generally list a typical target range of 80 to 120 ppm. When TA sits well above that range, the water resists staying at a lower pH and pulls pH back upward quickly after adjustments.",
+              "Total Alkalinity measures your water's ability to buffer pH changes. Pentair's IntelliChlor manual, for example, lists a target range of 80 to 120 ppm. When TA sits well above that range, the water resists staying at a lower pH and pulls pH back upward quickly after adjustments.",
               "Distinguishing clue: pH rebounds within a day or two of lowering it while your test shows Total Alkalinity above 120 ppm.",
             ],
           },
           {
-            heading: "Curing plaster, alkaline fill water, and sanitizer choice",
+            heading: "Curing plaster and alkaline fill water",
             paragraphs: [
-              "Freshly plastered or resurfaced gunite pools leach calcium hydroxide into the water while curing, causing sharp pH and alkalinity increases during startup and the first several months. Topping off heavy summer evaporation with alkaline tap water or sanitizing with high-pH liquid chlorine (sodium hypochlorite) can also nudge pH upward over time.",
-              "Distinguishing clue: A recently resurfaced pool, frequent summer water top-offs, or heavy liquid-chlorine use during hot stretches.",
+              "Freshly plastered or resurfaced gunite pools leach calcium hydroxide into the water while curing, causing sharp pH and alkalinity increases during startup and the first several months. Topping off heavy summer evaporation with alkaline tap water can also nudge pH upward over time. Liquid chlorine (sodium hypochlorite) raises pH when you add it, but most of that rise reverses as the chlorine is used up, so it is rarely the main cause of a steady climb.",
+              "Distinguishing clue: A recently resurfaced pool or frequent summer water top-offs.",
             ],
           },
         ],
@@ -630,7 +630,7 @@ export const GUIDES: GuideItem[] = [
       {
         heading: "Why High pH Matters for Chlorine and Pool Surfaces",
         paragraphs: [
-          "The CDC recommends keeping swimming pool pH between 7.0 and 7.8 (and major equipment manuals from Pentair and Hayward recommend 7.2 to 7.8, with 7.4 to 7.6 ideal). When pH climbs above 8.0, free chlorine becomes noticeably less effective at killing germs and preventing algae—even when your test shows chlorine is present.",
+          "The CDC recommends keeping swimming pool pH between 7.0 and 7.8 (Pentair's IntelliChlor manual lists a slightly narrower 7.2 to 7.8). When pH climbs above 8.0, free chlorine becomes noticeably less effective at killing germs and preventing algae—even when your test shows chlorine is present.",
           "High pH paired with elevated calcium hardness or Total Alkalinity also pushes water into a scale-forming state, leading to hazy water, chalky white crust along waterline tile, and calcium buildup inside gas heaters and salt cells. On the other hand, letting pH fall below 7.0 makes water corrosive to plaster and metal equipment and increases eye and skin irritation.",
         ],
         images: [
@@ -651,7 +651,7 @@ export const GUIDES: GuideItem[] = [
         bullets: [
           "Test pH and Total Alkalinity together in bright natural daylight using an unexpired drop-based test kit (such as a Taylor kit) or fresh test strips. Note that very high chlorine levels (above 10 ppm) can distort phenol red pH indicators—follow your test kit's instructions for high-chlorine interference before acting on a reading.",
           "Check your water features and return jets: note whether a raised spa spillway, waterfall, or upward-angled return jet runs for most of the day.",
-          "Confirm your equipment manufacturer's chemical guidelines: for example, Pentair IntelliChlor and Hayward AquaRite manuals caution against using dry acid (sodium bisulfate) to lower pH in saltwater pools because sulfate buildup can damage salt cells and plaster surfaces.",
+          "Confirm your equipment manufacturer's chemical guidelines: for example, Pentair's IntelliChlor manual discourages using dry acid (sodium bisulfate) to lower pH because its by-products can build up and damage the salt cell.",
           "Follow CDC pool chemical safety rules every time: never mix muriatic acid with chlorine or any other chemical (mixing can release toxic chlorine gas or trigger a violent reaction), read the product label completely, wear eye protection and chemical-resistant gloves, and store chemicals dry and out of reach of children.",
         ],
       },
@@ -699,7 +699,7 @@ export const GUIDES: GuideItem[] = [
       },
       {
         q: "Should I use dry acid (sodium bisulfate) to lower pH in a saltwater pool?",
-        a: "Check your salt chlorine generator's owner's manual first. Both Pentair IntelliChlor and Hayward AquaRite manuals caution against relying on dry acid in saltwater pools because sulfate byproducts can accumulate and damage the salt cell or plaster over time.",
+        a: "Check your salt chlorine generator's owner's manual first. Pentair's IntelliChlor manual, for example, discourages dry acid because its by-products can build up and damage the salt cell, and it calls for muriatic acid to lower pH instead.",
       },
       {
         q: "Does heavy Houston rain raise or lower pool pH?",
