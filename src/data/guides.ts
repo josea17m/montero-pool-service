@@ -554,9 +554,6 @@ export const GUIDES: GuideItem[] = [
     ],
     relatedServiceSlug: "pool-repair",
   },
-  // DRAFT ONLY: Visible in local `npm run dev` with Draft banner + noindex.
-  // Excluded from production builds, listings, services, homepage, and sitemap
-  // until Jose reviews and removes `draft: true`.
   {
     slug: "why-pool-ph-keeps-rising",
     href: "/guides/why-pool-ph-keeps-rising/",
@@ -566,9 +563,8 @@ export const GUIDES: GuideItem[] = [
       "Learn common reasons pool pH keeps rising, what to check in your water tests, and when to call a pool technician in Houston or Richmond.",
     category: "Water Chemistry & Clarity",
     readTime: "5 min read",
-    publishedDate: "2026-12-28",
+    publishedDate: "2026-12-30",
     updatedDate: "2026-12-30",
-    draft: true,
     heroImage: "/guides/why-pool-ph-keeps-rising/cover.webp",
     heroImageWidth: 1152,
     heroImageHeight: 864,
