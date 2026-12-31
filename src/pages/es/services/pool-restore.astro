@@ -1,7 +1,7 @@
 ---
 import ServicePage from "../../../components/ServicePage.astro";
 import BeforeAfter from "../../../components/BeforeAfter.astro";
-import { SITE, AREAS } from "../../../data/site";
+import { SITE, AREAS, areaPlace } from "../../../data/site";
 
 const steps = [
   {
@@ -53,7 +53,7 @@ const serviceSchema = {
   name: "Recuperación de piscinas verdes y restauración",
   serviceType: "Recuperación de piscinas con algas y lavado ácido",
   provider: { "@id": `${SITE.url}/#business` },
-  areaServed: AREAS.map((a) => `${a.city}, ${a.state}`),
+  areaServed: AREAS.map(areaPlace),
   description:
     "Recuperación de piscinas verdes con algas, lavado ácido, limpieza de azulejo y restauración de plaster en Richmond, Katy, Sugar Land, Fulshear y Houston, TX.",
 };

@@ -1,6 +1,6 @@
 ---
 import ServicePage from "../../../components/ServicePage.astro";
-import { SITE, AREAS } from "../../../data/site";
+import { SITE, AREAS, areaPlace } from "../../../data/site";
 
 const steps = [
   {
@@ -52,7 +52,7 @@ const serviceSchema = {
   name: "Limpieza de filtros de piscina",
   serviceType: "Limpieza profunda de filtros DE y de cartucho",
   provider: { "@id": `${SITE.url}/#business` },
-  areaServed: AREAS.map((a) => `${a.city}, ${a.state}`),
+  areaServed: AREAS.map(areaPlace),
   description:
     "Limpieza profesional de filtros DE y de cartucho en Richmond, Katy, Sugar Land, Fulshear y Houston, TX: desarmado, inspección de rejillas, lavado profundo con manguera, lubricación de O-rings y comprobación del flujo.",
 };

@@ -1,7 +1,7 @@
 ---
 import ServicePage from "../../components/ServicePage.astro";
 import BeforeAfter from "../../components/BeforeAfter.astro";
-import { SITE, AREAS } from "../../data/site";
+import { SITE, AREAS, areaPlace } from "../../data/site";
 
 const steps = [
   {
@@ -52,7 +52,7 @@ const serviceSchema = {
   name: "Green-to-Clean & Pool Restoration",
   serviceType: "Green Pool Algae Recovery & Acid Wash Restoration",
   provider: { "@id": `${SITE.url}/#business` },
-  areaServed: AREAS.map((a) => `${a.city}, ${a.state}`),
+  areaServed: AREAS.map(areaPlace),
   description:
     "Green-to-clean pool algae recovery, acid washing, tile cleaning, and plaster restoration in Richmond, Katy, Sugar Land, Fulshear, and Houston, TX.",
 };

@@ -1,7 +1,7 @@
 ---
 import ServicePage from "../../components/ServicePage.astro";
 import VisitReport from "../../components/VisitReport.astro";
-import { SITE, AREAS } from "../../data/site";
+import { SITE, AREAS, areaPlace } from "../../data/site";
 
 const steps = [
   {
@@ -52,7 +52,7 @@ const serviceSchema = {
   name: "Weekly Pool Maintenance",
   serviceType: "Swimming Pool Cleaning & Maintenance",
   provider: { "@id": `${SITE.url}/#business` },
-  areaServed: AREAS.map((a) => `${a.city}, ${a.state}`),
+  areaServed: AREAS.map(areaPlace),
   description:
     "Weekly residential pool maintenance in Richmond, Katy, Sugar Land, Fulshear, and Houston, TX including water testing, chemical balancing, skimming, brushing, vacuuming, and equipment checks.",
 };

@@ -1,5 +1,5 @@
 ---
-import { SITE, AREAS } from "../data/site";
+import { SITE, AREAS, areaPlace } from "../data/site";
 import { getServices } from "../data/localized";
 import { localize, type Lang } from "../lib/i18n";
 
@@ -62,7 +62,7 @@ const profiles = [
         <h2 class="foot-title">{isEs ? "Dónde trabajamos" : "Where we work"}</h2>
         <ul class="foot-list">
           {AREAS.map((area) => (
-            <li><a href={localize(area.href, lang)} data-track-event="area_click" data-track-location="footer" class="foot-link">{area.city}, {area.state}</a></li>
+            <li><a href={localize(area.href, lang)} data-track-event="area_click" data-track-location="footer" class="foot-link">{areaPlace(area)}</a></li>
           ))}
         </ul>
       </div>

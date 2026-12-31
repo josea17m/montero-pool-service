@@ -1,6 +1,6 @@
 ---
 import ServicePage from "../../../components/ServicePage.astro";
-import { SITE, AREAS } from "../../../data/site";
+import { SITE, AREAS, areaPlace } from "../../../data/site";
 
 const steps = [
   {
@@ -52,7 +52,7 @@ const serviceSchema = {
   name: "Revisión del sistema de la piscina y reparación de fugas",
   serviceType: "Diagnóstico del sistema de la piscina y reparación de fugas de tubería",
   provider: { "@id": `${SITE.url}/#business` },
-  areaServed: AREAS.map((a) => `${a.city}, ${a.state}`),
+  areaServed: AREAS.map(areaPlace),
   description:
     "Revisión del sistema de piscinas residenciales en Richmond, Katy, Sugar Land, Fulshear y Houston, TX: encontramos qué falla en la bomba, el filtro, el calentador, el sistema de sal o la automatización, y reparamos válvulas y fugas en tubería de PVC.",
 };

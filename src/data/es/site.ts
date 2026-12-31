@@ -240,4 +240,56 @@ export const AREAS_ES: Record<string, AreaText> = {
       },
     ],
   },
+  "memorial-houston-tx": {
+    county: "Harris County",
+    title: "Servicio y Limpieza de Piscinas en Memorial, Houston, TX | M&T Pool Service",
+    metaDescription:
+      "Limpieza semanal de piscinas y albercas, filtros y revisión del sistema en Memorial, Houston, TX (77024, 77079). Llama o escribe al (321) 404-9902.",
+    heroSubtitle:
+      "Mantenimiento semanal, limpieza de filtros y revisión del sistema para casas de Memorial, desde Memorial Bend hasta Nottingham Forest.",
+    localIntro:
+      "M&T Pool Service cuida piscinas de patio en Memorial, en el lado oeste de Houston, incluidos Memorial Bend, Frostwood, Fonn Villas, Nottingham Forest, Wilchester, Gaywood y Rustling Pines. Cada semana medimos y balanceamos el agua, sacamos hojas, cepillamos, vaciamos las canastas y aspiramos según haga falta, y después te mandamos un reporte con fotos. Sin contratos largos.",
+    climateNote:
+      "Memorial es una de las zonas arboladas de Houston, y los árboles altos junto a Buffalo Bayou dejan caer hojas, polen y ramitas en el agua. Si se quedan ahí, llenan las canastas, frenan el paso del agua y pueden manchar el fondo. Sacar hojas cada semana y tener el filtro limpio evita que se acumulen, y después de una tormenta fuerte hay que volver a medir el agua.",
+    faqs: [
+      {
+        q: "¿Qué partes de Memorial cubren?",
+        a: "Atendemos casas en Memorial Bend, Frostwood, Fonn Villas, Nottingham Forest, Wilchester, Gaywood y Rustling Pines, en los códigos postales 77024 y 77079. Si tu calle queda cerca y no está en la lista, llama o manda un mensaje al (321) 404-9902 y te decimos.",
+      },
+      {
+        q: "Mi patio tiene muchos árboles. ¿Basta con el servicio semanal?",
+        a: "Para la mayoría de las piscinas, sí. En cada visita limpiamos la superficie, vaciamos las canastas del skimmer y de la bomba, cepillamos y aspiramos según haga falta. Cuando los árboles sueltan muchas hojas, ayuda que vacíes tú la canasta del skimmer entre visitas para que el agua siga circulando.",
+      },
+      {
+        q: "¿Pueden revisar una bomba o un calentador que dejó de funcionar en Memorial?",
+        a: "Sí. Revisamos bombas, filtros, calentadores, sistemas de sal, válvulas y controles de automatización, encontramos el problema y te lo explicamos en palabras sencillas. También reparamos fugas de tubería.",
+      },
+    ],
+  },
+  "pearland-tx": {
+    county: "Brazoria County, Harris County y Fort Bend County",
+    title: "Servicio y Limpieza de Piscinas en Pearland, TX | M&T Pool Service",
+    metaDescription:
+      "Limpieza semanal de piscinas y albercas, filtros y revisión del sistema en Pearland, TX (Shadow Creek Ranch, Silverlake, 77584 y 77581). (321) 404-9902.",
+    heroSubtitle:
+      "Mantenimiento semanal, limpieza de filtros y revisión del sistema para casas de Pearland, desde Shadow Creek Ranch hasta Silverlake.",
+    localIntro:
+      "M&T Pool Service cuida piscinas de patio en Pearland, TX, incluidos Shadow Creek Ranch, Silverlake, Southern Trails, West Oaks, Sunset Meadows y The Lakes at Highland Glen. Cada semana medimos y balanceamos el agua, sacamos hojas, cepillamos, vaciamos las canastas y aspiramos según haga falta, y después te mandamos un reporte con fotos. Sin contratos largos.",
+    climateNote:
+      "Pearland es plano, tiene suelo de arcilla y drena hacia Clear Creek, así que un aguacero fuerte del Golfo puede dejar los patios empapados. En la piscina, esa lluvia diluye el cloro y el estabilizador, sube el nivel del agua y arrastra tierra y hojas. Medir el agua cada semana, y otra vez después de una tormenta fuerte, ayuda a frenar las algas antes de que se instalen.",
+    faqs: [
+      {
+        q: "¿Qué vecindarios de Pearland, TX atienden?",
+        a: "Atendemos casas en Shadow Creek Ranch, Silverlake, Southern Trails, West Oaks, Sunset Meadows y The Lakes at Highland Glen, en los códigos postales 77581 y 77584. Si tu calle queda cerca y no está en la lista, llama o manda un mensaje al (321) 404-9902 y te decimos.",
+      },
+      {
+        q: "Mi piscina se puso verde después de una tormenta. ¿La pueden recuperar en Pearland?",
+        a: "Sí. La recuperación incluye tratamiento contra las algas, cepillado, limpieza del filtro y balance de seguimiento hasta que el agua vuelve a estar clara y balanceada.",
+      },
+      {
+        q: "¿Atienden piscinas de sal en Pearland?",
+        a: "Sí. Damos mantenimiento a piscinas de cloro y de sal. En las de sal también revisamos la celda, el nivel de sal y el pH, y si el sistema no está produciendo cloro encontramos el problema.",
+      },
+    ],
+  },
 };

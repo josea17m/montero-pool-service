@@ -1,5 +1,5 @@
 ---
-import { AREAS, SITE } from "../data/site";
+import { AREAS, SITE, areaPlace } from "../data/site";
 import { localize, type Lang } from "../lib/i18n";
 
 interface Props {
@@ -22,7 +22,7 @@ const isEs = lang === "es";
       {AREAS.map((area) => (
         <li class="border-b border-ink/20">
           <a href={localize(area.href, lang)} data-track-event="area_click" data-track-location="home_areas_grid" class="block py-4 md:py-5 title-md text-ink hover:text-pool hover:underline decoration-sun decoration-[3px] underline-offset-[0.25em]">
-            {area.city}<span class="sr-only">, {area.state}</span>
+            {area.city}<span class="sr-only">{areaPlace(area).slice(area.city.length)}</span>
           </a>
         </li>
       ))}

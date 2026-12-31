@@ -139,6 +139,8 @@ export interface AreaItem {
   slug: string;
   href: string;
   city: string;
+  /** Set when the area is a neighborhood of a larger city */
+  within?: string;
   state: string;
   county: string;
   updatedDate: string;
@@ -150,6 +152,11 @@ export interface AreaItem {
   localIntro: string;
   climateNote: string;
   faqs: Array<{ q: string; a: string }>;
+}
+
+/** "Katy, TX", or "Memorial, Houston, TX" for a neighborhood */
+export function areaPlace({ city, within, state }: AreaItem): string {
+  return [city, within, state].filter(Boolean).join(", ");
 }
 
 export const AREAS: AreaItem[] = [
@@ -479,10 +486,91 @@ export const AREAS: AreaItem[] = [
       },
     ],
   },
+  {
+    slug: "memorial-houston-tx",
+    href: "/areas/memorial-houston-tx/",
+    city: "Memorial",
+    within: "Houston",
+    state: "TX",
+    county: "Harris County",
+    updatedDate: "2026-12-30",
+    zips: ["77024", "77079"],
+    neighborhoods: [
+      "Memorial Bend",
+      "Frostwood",
+      "Fonn Villas",
+      "Nottingham Forest",
+      "Wilchester",
+      "Gaywood",
+      "Rustling Pines",
+    ],
+    title: "Pool Service & Cleaning in Memorial, Houston, TX | M&T Pool Service",
+    metaDescription:
+      "Weekly pool cleaning, filter cleaning, green-to-clean recovery & system checks in Memorial, Houston, TX (77024, 77079). Call or text (321) 404-9902.",
+    heroSubtitle:
+      "Weekly pool maintenance, filter cleaning, and system checks for Memorial homes, from Memorial Bend to Nottingham Forest.",
+    localIntro:
+      "M&T Pool Service looks after backyard pools in Memorial, on the west side of Houston, including Memorial Bend, Frostwood, Fonn Villas, Nottingham Forest, Wilchester, Gaywood, and Rustling Pines. Each week we test and balance the water, skim, brush, empty the baskets, and vacuum as needed, then send you a report with photos. No long-term contracts.",
+    climateNote:
+      "Memorial is one of Houston's wooded areas, and tall trees along Buffalo Bayou mean leaves, pollen, and twigs in the water. When they sit there, they fill the baskets, slow the water flow, and can stain the floor. Weekly skimming and a clean filter keep that from building up, and after a big storm the water needs a fresh test.",
+    faqs: [
+      {
+        q: "Which parts of Memorial do you cover?",
+        a: "We serve homes in Memorial Bend, Frostwood, Fonn Villas, Nottingham Forest, Wilchester, Gaywood, and Rustling Pines, in ZIP codes 77024 and 77079. If your street is nearby and not on the list, call or text (321) 404-9902 and we will tell you.",
+      },
+      {
+        q: "My yard has a lot of trees. Is weekly service enough?",
+        a: "For most pools, yes. On each visit we skim the surface, empty the skimmer and pump baskets, brush, and vacuum as needed. When the trees are dropping heavily, it helps to empty the skimmer basket yourself between visits so the water keeps moving.",
+      },
+      {
+        q: "Can you check a pool pump or heater that stopped working in Memorial?",
+        a: "Yes. We check pumps, filters, heaters, salt systems, valves, and automation controls, find the problem, and explain it to you in plain words. We also repair plumbing leaks.",
+      },
+    ],
+  },
+  {
+    slug: "pearland-tx",
+    href: "/areas/pearland-tx/",
+    city: "Pearland",
+    state: "TX",
+    county: "Brazoria, Harris & Fort Bend Counties",
+    updatedDate: "2026-12-30",
+    zips: ["77581", "77584"],
+    neighborhoods: [
+      "Shadow Creek Ranch",
+      "Silverlake",
+      "Southern Trails",
+      "West Oaks",
+      "Sunset Meadows",
+      "The Lakes at Highland Glen",
+    ],
+    title: "Pool Service & Cleaning in Pearland, TX | M&T Pool Service",
+    metaDescription:
+      "Weekly pool cleaning, filter cleaning, green-to-clean recovery & system checks in Pearland, TX (Shadow Creek Ranch, Silverlake, 77584 & 77581). (321) 404-9902.",
+    heroSubtitle:
+      "Weekly pool maintenance, filter cleaning, and system checks for Pearland homes, from Shadow Creek Ranch to Silverlake.",
+    localIntro:
+      "M&T Pool Service takes care of backyard pools in Pearland, TX, including Shadow Creek Ranch, Silverlake, Southern Trails, West Oaks, Sunset Meadows, and The Lakes at Highland Glen. Each week we test and balance the water, skim, brush, empty the baskets, and vacuum as needed, then send you a report with photos. No long-term contracts.",
+    climateNote:
+      "Pearland is flat, sits on clay soil, and drains toward Clear Creek, so a hard Gulf rain can leave yards soaked. In the pool, that rain dilutes the chlorine and stabilizer, raises the water level, and washes in dirt and leaves. Testing the water every week, and again after a big storm, helps stop algae before it takes hold.",
+    faqs: [
+      {
+        q: "Which Pearland, TX neighborhoods do you service?",
+        a: "We serve homes in Shadow Creek Ranch, Silverlake, Southern Trails, West Oaks, Sunset Meadows, and The Lakes at Highland Glen, in ZIP codes 77581 and 77584. If your street is nearby and not on the list, call or text (321) 404-9902 and we will tell you.",
+      },
+      {
+        q: "My pool turned green after a storm. Can you clear it in Pearland?",
+        a: "Yes. Our green-to-clean recovery includes algae treatment, brushing, filter cleaning, and follow-up balancing until the water is clear and balanced.",
+      },
+      {
+        q: "Do you look after saltwater pools in Pearland?",
+        a: "Yes. We maintain chlorine and saltwater pools. With salt, we also check the cell, the salt level, and the pH, and if the system is not making chlorine we find the problem.",
+      },
+    ],
+  },
 ];
 
 export const ADDITIONAL_CITIES = [
-  "Pearland, TX",
   "Meadows Place, TX",
   "Bellaire, TX",
   "West University, TX",

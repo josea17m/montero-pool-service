@@ -1,6 +1,6 @@
 ---
 import ServicePage from "../../components/ServicePage.astro";
-import { SITE, AREAS } from "../../data/site";
+import { SITE, AREAS, areaPlace } from "../../data/site";
 
 const steps = [
   {
@@ -51,7 +51,7 @@ const serviceSchema = {
   name: "Pool System Checks & Leak Repair",
   serviceType: "Swimming Pool System Diagnosis & Plumbing Leak Repair",
   provider: { "@id": `${SITE.url}/#business` },
-  areaServed: AREAS.map((a) => `${a.city}, ${a.state}`),
+  areaServed: AREAS.map(areaPlace),
   description:
     "Residential pool system checks in Richmond, Katy, Sugar Land, Fulshear, and Houston, TX: we find what is wrong with the pump, filter, heater, salt system, or automation, and repair PVC plumbing leaks and valves.",
 };

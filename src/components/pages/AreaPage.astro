@@ -5,7 +5,7 @@ import CtaBand from "../CtaBand.astro";
 import Faq from "../Faq.astro";
 import AreaLinks from "../AreaLinks.astro";
 import Icon from "../Icon.astro";
-import { SITE, AREAS, type AreaItem } from "../../data/site";
+import { SITE, AREAS, areaPlace, type AreaItem } from "../../data/site";
 import { getServices } from "../../data/localized";
 import { localize, type Lang } from "../../lib/i18n";
 
@@ -15,7 +15,7 @@ interface Props {
 }
 
 const { area, lang = "en" } = Astro.props;
-const place = `${area.city}, ${area.state}`;
+const place = areaPlace(area);
 
 const t =
   lang === "es"
@@ -68,6 +68,8 @@ const HERO_PHOTOS = [
   { src: "/photos/backyard-shade-trees.webp", width: 900, height: 1600, position: "50% 50%" },
   { src: "/pool9.webp", width: 540, height: 960, position: "50% 35%" },
   { src: "/pool4.webp", width: 540, height: 960, position: "50% 35%" },
+  { src: "/pool.webp", width: 540, height: 960, position: "50% 45%" },
+  { src: "/pool2.webp", width: 540, height: 960, position: "50% 45%" },
 ];
 const photo = HERO_PHOTOS[AREAS.findIndex((a) => a.slug === area.slug) % HERO_PHOTOS.length];
 
@@ -83,7 +85,7 @@ const areaServiceSchema = {
   serviceType: t.schemaType,
   provider: { "@id": `${SITE.url}/#business` },
   areaServed: {
-    "@type": "City",
+    "@type": area.within ? "Place" : "City",
     name: place,
     containedInPlace: {
       "@type": "State",

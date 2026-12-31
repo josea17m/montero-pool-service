@@ -1,7 +1,7 @@
 ---
 import ServicePage from "../../../components/ServicePage.astro";
 import VisitReport from "../../../components/VisitReport.astro";
-import { SITE, AREAS } from "../../../data/site";
+import { SITE, AREAS, areaPlace } from "../../../data/site";
 
 const steps = [
   {
@@ -53,7 +53,7 @@ const serviceSchema = {
   name: "Mantenimiento semanal de piscinas",
   serviceType: "Limpieza y mantenimiento de piscinas y albercas",
   provider: { "@id": `${SITE.url}/#business` },
-  areaServed: AREAS.map((a) => `${a.city}, ${a.state}`),
+  areaServed: AREAS.map(areaPlace),
   description:
     "Mantenimiento semanal de piscinas residenciales en Richmond, Katy, Sugar Land, Fulshear y Houston, TX: prueba del agua, balance químico, limpieza de superficie, cepillado, aspirado y revisión del equipo.",
 };
